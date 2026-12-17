@@ -364,6 +364,17 @@ def run(output_dir: Path) -> dict[str, Any]:
         "validation_summary.json": {
             "phase": "6",
             "decision": "NO-GO",
+            "validation_settings": {
+                "symbolic_arithmetic": "exact SymPy simplification",
+                "phase5_source_experiment": "V5-EXP-012",
+                "phase5_source_grid_points": 401,
+                "chi_recompute_absolute_tolerance": 2.0e-12,
+                "hamiltonian_absolute_bound": 3.0e-11,
+                "effective_energy_absolute_bound": 1.0e-12,
+                "radial_momentum_absolute_bound": 1.0e-12,
+                "time_step": "NOT_APPLICABLE",
+                "radial_evolution_method": "NOT_IMPLEMENTED",
+            },
             "validations": {
                 "covariant_audit": covariant["overall_gate"],
                 "phase5_initial_data_reproduction": {
