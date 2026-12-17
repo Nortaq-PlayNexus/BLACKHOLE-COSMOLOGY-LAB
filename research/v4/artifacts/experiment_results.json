@@ -1,0 +1,1902 @@
+{
+  "artifacts": [
+    "experiment_results.json",
+    "independent_derivation.json",
+    "parameter_manifest.json",
+    "reproduction_command.txt",
+    "sha256_manifest.json",
+    "v4_background_comparison.png",
+    "v4_exp_001.csv",
+    "v4_exp_001.npz",
+    "v4_exp_002.csv",
+    "v4_exp_002.npz",
+    "v4_exp_003.csv",
+    "v4_exp_003.npz",
+    "v4_exp_004.csv",
+    "v4_exp_004.npz",
+    "v4_exp_005_spin_scaling.csv",
+    "v4_exp_006_invalid.csv",
+    "v4_exp_006_invalid.npz",
+    "v4_exp_006_valid.csv",
+    "v4_exp_006_valid.npz",
+    "v4_exp_007_closed.csv",
+    "v4_exp_007_closed.npz",
+    "v4_exp_007_flat.csv",
+    "v4_exp_007_flat.npz",
+    "v4_exp_008_dop853.csv",
+    "v4_exp_008_dop853.npz",
+    "v4_exp_008_radau.csv",
+    "v4_exp_008_radau.npz",
+    "v4_exp_008_rk45.csv",
+    "v4_exp_008_rk45.npz",
+    "v4_exp_008_tolerance_0.csv",
+    "v4_exp_008_tolerance_0.npz",
+    "v4_exp_008_tolerance_1.csv",
+    "v4_exp_008_tolerance_1.npz",
+    "v4_exp_008_tolerance_2.csv",
+    "v4_exp_008_tolerance_2.npz",
+    "v4_exp_009_center_profile.csv",
+    "v4_exp_012_stress.csv",
+    "v4_exp_012_stress.npz"
+  ],
+  "experiments": [
+    {
+      "artifacts": [
+        "v4_exp_001.csv",
+        "v4_exp_001.npz"
+      ],
+      "classification": "MODEL_BOUNDARY_REACHED",
+      "conservation_residuals": {
+        "max_exact_identity": 0.0,
+        "max_finite_difference": 4.774657658760714e+29
+      },
+      "constraint_residuals": {
+        "initial_absolute": 0.0,
+        "max_absolute": 40733.26668739319,
+        "max_relative": 4.073310076816753e-06
+      },
+      "experiment_id": "V4-EXP-001",
+      "failure_reason": "positive_scale_factor_floor_reached",
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.0,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.1193662073189215,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.0
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 1.0,
+          "lower": 0.0,
+          "upper": 1.0
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "DOP853",
+      "solver_summary": {
+        "atol": 1e-12,
+        "bounce": null,
+        "classification": "MODEL_BOUNDARY_REACHED",
+        "end_time": 0.9999999999535725,
+        "failure_reason": "positive_scale_factor_floor_reached",
+        "final_scale_factor": 1e-05,
+        "final_velocity": -100000.20366112604,
+        "finite_solution": true,
+        "floor_event_times": [
+          0.9999999999535725
+        ],
+        "floor_reached": true,
+        "initial_constraint": {
+          "absolute": 0.0,
+          "accepted": true,
+          "relative": 0.0,
+          "scale": 1.0
+        },
+        "initial_scale_factor": 1.0,
+        "initial_velocity": 0.0,
+        "max_conservation_residual_exact": 0.0,
+        "max_conservation_residual_fd": 4.774657658760714e+29,
+        "max_constraint_residual": 40733.26668739319,
+        "max_relative_conservation_residual_fd": 0.9999999999999599,
+        "max_relative_constraint_residual": 4.073310076816753e-06,
+        "message": "A termination event occurred.",
+        "method": "DOP853",
+        "nfev": 4178,
+        "rtol": 1e-10,
+        "sample_count": 2001,
+        "solver_status": 1,
+        "start_time": 0.0,
+        "success": true,
+        "warnings": [
+          "relative finite-difference conservation residual is elevated"
+        ]
+      },
+      "time_interval": {
+        "actual_end": 0.9999999999535725,
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": [
+        "relative finite-difference conservation residual is elevated"
+      ]
+    },
+    {
+      "artifacts": [
+        "v4_exp_002.csv",
+        "v4_exp_002.npz"
+      ],
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "conservation_residuals": {
+        "max_exact_identity": 0.0,
+        "max_finite_difference": 1834.7639769652233
+      },
+      "constraint_residuals": {
+        "initial_absolute": 0.0,
+        "max_absolute": 2.2157079726525808e-08,
+        "max_relative": 4.041944901039871e-09
+      },
+      "experiment_id": "V4-EXP-002",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.038984840061683804,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.12055986939211072,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.0011936620731892147
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.9801,
+          "lower": 0.10000000000000005,
+          "upper": 1.0
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "DOP853",
+      "solver_summary": {
+        "atol": 1e-12,
+        "bounce": {
+          "acceleration": 989.9999998592998,
+          "contraction_before": true,
+          "expansion_after": true,
+          "positive_acceleration": true,
+          "scale_factor": 0.10000000000201865,
+          "time": 1.0159935450293314,
+          "velocity": -9.170442183403793e-14
+        },
+        "classification": "BOUNCE_LOCAL_CANDIDATE",
+        "end_time": 2.0,
+        "failure_reason": null,
+        "final_scale_factor": 0.9994934007377679,
+        "final_velocity": 0.03168305035245379,
+        "finite_solution": true,
+        "floor_event_times": [],
+        "floor_reached": false,
+        "initial_constraint": {
+          "absolute": 0.0,
+          "accepted": true,
+          "relative": 0.0,
+          "scale": 1.0
+        },
+        "initial_scale_factor": 1.0,
+        "initial_velocity": 0.0,
+        "max_conservation_residual_exact": 0.0,
+        "max_conservation_residual_fd": 1834.7639769652233,
+        "max_constraint_residual": 2.2157079726525808e-08,
+        "max_relative_conservation_residual_fd": 0.14065544491308082,
+        "max_relative_constraint_residual": 4.041944901039871e-09,
+        "message": "The solver successfully reached the end of the integration interval.",
+        "method": "DOP853",
+        "nfev": 1571,
+        "rtol": 1e-10,
+        "sample_count": 2001,
+        "solver_status": 0,
+        "start_time": 0.0,
+        "success": true,
+        "warnings": [
+          "relative finite-difference conservation residual is elevated"
+        ]
+      },
+      "time_interval": {
+        "actual_end": 2.0,
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": [
+        "relative finite-difference conservation residual is elevated"
+      ]
+    },
+    {
+      "artifacts": [
+        "v4_exp_003.csv",
+        "v4_exp_003.npz"
+      ],
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "conservation_residuals": {
+        "max_exact_identity": 0.0,
+        "max_finite_difference": 0.014426531026789036
+      },
+      "constraint_residuals": {
+        "initial_absolute": 1.1102230246251565e-16,
+        "max_absolute": 1.7022938614275063e-09,
+        "max_relative": 5.631930796391923e-10
+      },
+      "experiment_id": "V4-EXP-003",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "DOP853",
+      "solver_summary": {
+        "atol": 1e-12,
+        "bounce": {
+          "acceleration": 28.460498943477997,
+          "contraction_before": true,
+          "expansion_after": true,
+          "positive_acceleration": true,
+          "scale_factor": 0.31622776601390873,
+          "time": 1.1047747327107067,
+          "velocity": 2.4147350785597155e-15
+        },
+        "classification": "BOUNCE_LOCAL_CANDIDATE",
+        "end_time": 2.0,
+        "failure_reason": null,
+        "final_scale_factor": 0.9800710890786979,
+        "final_velocity": 0.19184583842374145,
+        "finite_solution": true,
+        "floor_event_times": [],
+        "floor_reached": false,
+        "initial_constraint": {
+          "absolute": 1.1102230246251565e-16,
+          "accepted": true,
+          "relative": 1.1102230246251565e-16,
+          "scale": 1.0
+        },
+        "initial_scale_factor": 1.0,
+        "initial_velocity": 0.0,
+        "max_conservation_residual_exact": 0.0,
+        "max_conservation_residual_fd": 0.014426531026789036,
+        "max_constraint_residual": 1.7022938614275063e-09,
+        "max_relative_conservation_residual_fd": 0.003427396025286189,
+        "max_relative_constraint_residual": 5.631930796391923e-10,
+        "message": "The solver successfully reached the end of the integration interval.",
+        "method": "DOP853",
+        "nfev": 935,
+        "rtol": 1e-10,
+        "sample_count": 2001,
+        "solver_status": 0,
+        "start_time": 0.0,
+        "success": true,
+        "warnings": [
+          "relative finite-difference conservation residual is elevated"
+        ]
+      },
+      "time_interval": {
+        "actual_end": 2.0,
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": [
+        "relative finite-difference conservation residual is elevated"
+      ]
+    },
+    {
+      "artifacts": [
+        "v4_exp_004.csv",
+        "v4_exp_004.npz"
+      ],
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "conservation_residuals": {
+        "max_exact_identity": 0.0,
+        "max_finite_difference": 7.5942909470543e-07
+      },
+      "constraint_residuals": {
+        "initial_absolute": 1.1102230246251565e-16,
+        "max_absolute": 1.01421981923977e-10,
+        "max_relative": 9.346617110370471e-11
+      },
+      "experiment_id": "V4-EXP-004",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.27566444771089604,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.17904931097838225,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.059683103659460765
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.24999999999999956,
+          "lower": 0.7071067811865477,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "DOP853",
+      "solver_summary": {
+        "atol": 1e-12,
+        "bounce": {
+          "acceleration": 1.414213562453545,
+          "contraction_before": true,
+          "expansion_after": true,
+          "positive_acceleration": true,
+          "scale_factor": 0.7071067811828907,
+          "time": 1.350643881052841,
+          "velocity": 2.0816681711721685e-16
+        },
+        "classification": "BOUNCE_LOCAL_CANDIDATE",
+        "end_time": 2.0,
+        "failure_reason": null,
+        "final_scale_factor": 0.8813552161813747,
+        "final_velocity": 0.31998574023235365,
+        "finite_solution": true,
+        "floor_event_times": [],
+        "floor_reached": false,
+        "initial_constraint": {
+          "absolute": 1.1102230246251565e-16,
+          "accepted": true,
+          "relative": 1.1102230246251565e-16,
+          "scale": 1.0
+        },
+        "initial_scale_factor": 1.0,
+        "initial_velocity": 0.0,
+        "max_conservation_residual_exact": 0.0,
+        "max_conservation_residual_fd": 7.5942909470543e-07,
+        "max_constraint_residual": 1.01421981923977e-10,
+        "max_relative_conservation_residual_fd": 7.5942909470543e-07,
+        "max_relative_constraint_residual": 9.346617110370471e-11,
+        "message": "The solver successfully reached the end of the integration interval.",
+        "method": "DOP853",
+        "nfev": 479,
+        "rtol": 1e-10,
+        "sample_count": 2001,
+        "solver_status": 0,
+        "start_time": 0.0,
+        "success": true,
+        "warnings": []
+      },
+      "time_interval": {
+        "actual_end": 2.0,
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": []
+    },
+    {
+      "artifacts": [
+        "v4_exp_005_spin_scaling.csv"
+      ],
+      "classification": "PASS",
+      "conservation_residuals": "not_applicable",
+      "constraint_residuals": "not_applicable",
+      "details": {
+        "expected_power_laws": {
+          "number_density": -3.0,
+          "raw_density": -4.0,
+          "spin_correction": -6.0,
+          "spin_density_squared": -6.0
+        },
+        "sample_count": 5
+      },
+      "experiment_id": "V4-EXP-005",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "not_applicable",
+      "time_interval": "not_applicable",
+      "tolerances": "not_applicable",
+      "warnings": []
+    },
+    {
+      "artifacts": [
+        "v4_exp_006_valid.csv",
+        "v4_exp_006_valid.npz",
+        "v4_exp_006_invalid.csv",
+        "v4_exp_006_invalid.npz"
+      ],
+      "classification": "PASS",
+      "conservation_residuals": {
+        "valid_max": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 0.04005118827447518
+        }
+      },
+      "constraint_residuals": {
+        "invalid_initial": {
+          "absolute": 0.00041142341106525926,
+          "accepted": false,
+          "relative": 0.00034114135782756716,
+          "scale": 1.2060203244932173
+        },
+        "valid_initial": {
+          "absolute": 0.0,
+          "accepted": true,
+          "relative": 0.0,
+          "scale": 1.205608901082152
+        }
+      },
+      "details": {
+        "invalid_classification": "INCONSISTENT_INITIAL_DATA",
+        "invalid_record": {
+          "artifacts": [
+            "v4_exp_006_invalid.csv",
+            "v4_exp_006_invalid.npz"
+          ],
+          "classification": "INCONSISTENT_INITIAL_DATA",
+          "conservation_residuals": {
+            "max_exact_identity": null,
+            "max_finite_difference": null
+          },
+          "constraint_residuals": {
+            "initial_absolute": 0.00041142341106525926,
+            "max_absolute": null,
+            "max_relative": null
+          },
+          "experiment_id": "V4-EXP-006-invalid",
+          "failure_reason": "initial_constraint_residual_exceeds_tolerance",
+          "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+          "parameter_set": {
+            "curvature_k": 1.0,
+            "initial": {
+              "scale_factor": 0.9,
+              "time": 0.0,
+              "velocity": -0.4538946182686212
+            },
+            "matter": {
+              "a_ref": 1.0,
+              "hbar_times_c": 1.0,
+              "kappa": 25.132741228718345,
+              "number_density_ref": 0.12328088881229997,
+              "radiation_w": 0.3333333333333333,
+              "raw_density_ref": 0.13130282805081364,
+              "spin_alpha": 0.7853981633974483,
+              "spin_correction_ref": 0.011936620731892151
+            },
+            "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+            "surface_R": 0.7853981633974483,
+            "turning_points": {
+              "discriminant": 0.8099999999999998,
+              "lower": 0.3162277660168379,
+              "upper": 0.9999999999999999
+            },
+            "units": {
+              "G": 1.0,
+              "c": 1.0,
+              "geometrized": true,
+              "hbar": 1.0,
+              "physical_calibration": false
+            }
+          },
+          "solver": "DOP853",
+          "solver_summary": {
+            "atol": 1e-12,
+            "bounce": null,
+            "classification": "INCONSISTENT_INITIAL_DATA",
+            "end_time": null,
+            "failure_reason": "initial_constraint_residual_exceeds_tolerance",
+            "final_scale_factor": null,
+            "final_velocity": null,
+            "finite_solution": true,
+            "floor_event_times": [],
+            "floor_reached": false,
+            "initial_constraint": {
+              "absolute": 0.00041142341106525926,
+              "accepted": false,
+              "relative": 0.00034114135782756716,
+              "scale": 1.2060203244932173
+            },
+            "initial_scale_factor": null,
+            "initial_velocity": null,
+            "max_conservation_residual_exact": null,
+            "max_conservation_residual_fd": null,
+            "max_constraint_residual": null,
+            "max_relative_conservation_residual_fd": null,
+            "max_relative_constraint_residual": null,
+            "message": "initial state failed the closed Friedmann constraint audit",
+            "method": "DOP853",
+            "nfev": 0,
+            "rtol": 1e-10,
+            "sample_count": 0,
+            "solver_status": -2,
+            "start_time": null,
+            "success": false,
+            "warnings": []
+          },
+          "time_interval": {
+            "actual_end": null,
+            "requested_end": 2.0,
+            "start": 0.0
+          },
+          "tolerances": {
+            "atol": 1e-12,
+            "rtol": 1e-10
+          },
+          "warnings": []
+        },
+        "invalid_rejected": true,
+        "valid_classification": "BOUNCE_LOCAL_CANDIDATE"
+      },
+      "experiment_id": "V4-EXP-006",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 0.9,
+          "time": 0.0,
+          "velocity": -0.4534411770915297
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "DOP853",
+      "time_interval": {
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": []
+    },
+    {
+      "artifacts": [
+        "v4_exp_007_closed.csv",
+        "v4_exp_007_closed.npz",
+        "v4_exp_007_flat.csv",
+        "v4_exp_007_flat.npz"
+      ],
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "closed": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 5.022624586947799e-05
+        },
+        "flat": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 0.02530870050920697
+        }
+      },
+      "constraint_residuals": {
+        "closed": {
+          "initial_absolute": 1.1102230246251565e-16,
+          "max_absolute": 2.8383984052027245e-10,
+          "max_relative": 2.1177346013889703e-10
+        },
+        "flat": {
+          "initial_absolute": 1.1102230246251565e-16,
+          "max_absolute": 1.9945347595751173e-09,
+          "max_relative": 1.4090124622612166e-09
+        }
+      },
+      "details": {
+        "closed_classification": "NO_BOUNCE",
+        "flat_classification": "BOUNCE_LOCAL_CANDIDATE",
+        "flat_radial_geometry": "NOT_APPLICABLE"
+      },
+      "experiment_id": "V4-EXP-007",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "closed": {
+          "curvature_k": 1.0,
+          "initial": {
+            "scale_factor": 1.0,
+            "time": 0.0,
+            "velocity": 0.0
+          },
+          "matter": {
+            "a_ref": 1.0,
+            "hbar_times_c": 1.0,
+            "kappa": 25.132741228718345,
+            "number_density_ref": 0.12328088881229997,
+            "radiation_w": 0.3333333333333333,
+            "raw_density_ref": 0.13130282805081364,
+            "spin_alpha": 0.7853981633974483,
+            "spin_correction_ref": 0.011936620731892151
+          },
+          "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+          "surface_R": 0.7853981633974483,
+          "turning_points": {
+            "discriminant": 0.8099999999999998,
+            "lower": 0.3162277660168379,
+            "upper": 0.9999999999999999
+          },
+          "units": {
+            "G": 1.0,
+            "c": 1.0,
+            "geometrized": true,
+            "hbar": 1.0,
+            "physical_calibration": false
+          }
+        },
+        "flat": {
+          "curvature_k": 0.0,
+          "initial": {
+            "scale_factor": 1.0,
+            "time": 0.0,
+            "velocity": -1.0
+          },
+          "matter": {
+            "a_ref": 1.0,
+            "hbar_times_c": 1.0,
+            "kappa": 25.132741228718345,
+            "number_density_ref": 0.12328088881229997,
+            "radiation_w": 0.3333333333333333,
+            "raw_density_ref": 0.13130282805081364,
+            "spin_alpha": 0.7853981633974483,
+            "spin_correction_ref": 0.011936620731892151
+          },
+          "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+          "surface_R": 0.7853981633974483,
+          "turning_points": {
+            "discriminant": null,
+            "lower": null,
+            "upper": null
+          },
+          "units": {
+            "G": 1.0,
+            "c": 1.0,
+            "geometrized": true,
+            "hbar": 1.0,
+            "physical_calibration": false
+          }
+        }
+      },
+      "solver": "DOP853",
+      "time_interval": {
+        "requested_end": 0.8,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "warnings": [
+        "closed radial geometry is not applied to the k=0 background limit"
+      ]
+    },
+    {
+      "artifacts": [
+        "v4_exp_008_dop853.csv",
+        "v4_exp_008_dop853.npz",
+        "v4_exp_008_rk45.csv",
+        "v4_exp_008_rk45.npz",
+        "v4_exp_008_radau.csv",
+        "v4_exp_008_radau.npz",
+        "v4_exp_008_tolerance_0.csv",
+        "v4_exp_008_tolerance_0.npz",
+        "v4_exp_008_tolerance_1.csv",
+        "v4_exp_008_tolerance_1.npz",
+        "v4_exp_008_tolerance_2.csv",
+        "v4_exp_008_tolerance_2.npz"
+      ],
+      "classification": "BOUNCE_CONFIRMED_WITHIN_MODEL",
+      "conservation_residuals": {
+        "DOP853": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 0.014426531026789036
+        },
+        "RK45": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 0.014426549782164955
+        },
+        "Radau": {
+          "max_exact_identity": 0.0,
+          "max_finite_difference": 0.014426550420822082
+        }
+      },
+      "constraint_residuals": {
+        "DOP853": {
+          "initial_absolute": 1.1102230246251565e-16,
+          "max_absolute": 1.7022938614275063e-09,
+          "max_relative": 5.631930796391923e-10
+        },
+        "RK45": {
+          "initial_absolute": 1.1102230246251565e-16,
+          "max_absolute": 2.9070625906513214e-09,
+          "max_relative": 1.0220627085096356e-09
+        },
+        "Radau": {
+          "initial_absolute": 1.1102230246251565e-16,
+          "max_absolute": 1.378714920008406e-10,
+          "max_relative": 5.0419128863816693e-11
+        }
+      },
+      "details": {
+        "solver_assessment": {
+          "bounce_scale_max": 0.3162277660165725,
+          "bounce_scale_min": 0.31622776601254,
+          "bounce_scale_spread": 4.032496558892262e-12,
+          "bounce_time_max": 1.1047747327107067,
+          "bounce_time_min": 1.1047747326923019,
+          "bounce_time_spread": 1.8404833213025995e-11,
+          "candidate_count": 3,
+          "classification": "BOUNCE_CONFIRMED_WITHIN_MODEL",
+          "confirmed": true,
+          "reason": "solver_and_event_agreement",
+          "scale_tolerance": 2e-05,
+          "solver_count": 3,
+          "time_tolerance": 2e-05
+        },
+        "solver_records": {
+          "DOP853": {
+            "artifacts": [
+              "v4_exp_008_dop853.csv",
+              "v4_exp_008_dop853.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.014426531026789036
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 1.7022938614275063e-09,
+              "max_relative": 5.631930796391923e-10
+            },
+            "experiment_id": "V4-EXP-008-DOP853",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "DOP853",
+            "solver_summary": {
+              "atol": 1e-12,
+              "bounce": {
+                "acceleration": 28.460498943477997,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.31622776601390873,
+                "time": 1.1047747327107067,
+                "velocity": 2.4147350785597155e-15
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800710890786979,
+              "final_velocity": 0.19184583842374145,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.014426531026789036,
+              "max_constraint_residual": 1.7022938614275063e-09,
+              "max_relative_conservation_residual_fd": 0.003427396025286189,
+              "max_relative_constraint_residual": 5.631930796391923e-10,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "DOP853",
+              "nfev": 935,
+              "rtol": 1e-10,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-12,
+              "rtol": 1e-10
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          },
+          "RK45": {
+            "artifacts": [
+              "v4_exp_008_rk45.csv",
+              "v4_exp_008_rk45.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.014426549782164955
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 2.9070625906513214e-09,
+              "max_relative": 1.0220627085096356e-09
+            },
+            "experiment_id": "V4-EXP-008-RK45",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "RK45",
+            "solver_summary": {
+              "atol": 1e-12,
+              "bounce": {
+                "acceleration": 28.460498944395052,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.31622776601254,
+                "time": 1.1047747326923019,
+                "velocity": 1.1449174941446927e-16
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800710891870431,
+              "final_velocity": 0.19184583862848778,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.014426549782164955,
+              "max_constraint_residual": 2.9070625906513214e-09,
+              "max_relative_conservation_residual_fd": 0.0034273954592830558,
+              "max_relative_constraint_residual": 1.0220627085096356e-09,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "RK45",
+              "nfev": 1388,
+              "rtol": 1e-10,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-12,
+              "rtol": 1e-10
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          },
+          "Radau": {
+            "artifacts": [
+              "v4_exp_008_radau.csv",
+              "v4_exp_008_radau.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.014426550420822082
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 1.378714920008406e-10,
+              "max_relative": 5.0419128863816693e-11
+            },
+            "experiment_id": "V4-EXP-008-Radau",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "Radau",
+            "solver_summary": {
+              "atol": 1e-12,
+              "bounce": {
+                "acceleration": 28.460498941693277,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.3162277660165725,
+                "time": 1.10477473270408,
+                "velocity": 5.915407053080912e-16
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800710890517129,
+              "final_velocity": 0.19184583836221872,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.014426550420822082,
+              "max_constraint_residual": 1.378714920008406e-10,
+              "max_relative_conservation_residual_fd": 0.003427395772506392,
+              "max_relative_constraint_residual": 5.0419128863816693e-11,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "Radau",
+              "nfev": 8756,
+              "rtol": 1e-10,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-12,
+              "rtol": 1e-10
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          }
+        },
+        "tolerance_records": [
+          {
+            "artifacts": [
+              "v4_exp_008_tolerance_0.csv",
+              "v4_exp_008_tolerance_0.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.01443029386757999
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 1.1146746099477411e-06,
+              "max_relative": 3.6942401270619183e-07
+            },
+            "experiment_id": "V4-EXP-008-tolerance-0",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "DOP853",
+            "solver_summary": {
+              "atol": 1e-09,
+              "bounce": {
+                "acceleration": 28.46050067207652,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.316227763433911,
+                "time": 1.1047747380506694,
+                "velocity": -2.4424906541753444e-15
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800711169655523,
+              "final_velocity": 0.19184589850295963,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.01443029386757999,
+              "max_constraint_residual": 1.1146746099477411e-06,
+              "max_relative_conservation_residual_fd": 0.0034273950614479576,
+              "max_relative_constraint_residual": 3.6942401270619183e-07,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "DOP853",
+              "nfev": 458,
+              "rtol": 1e-07,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-09,
+              "rtol": 1e-07
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          },
+          {
+            "artifacts": [
+              "v4_exp_008_tolerance_1.csv",
+              "v4_exp_008_tolerance_1.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.014426603193811616
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 1.5996634239456853e-08,
+              "max_relative": 5.315155282977473e-09
+            },
+            "experiment_id": "V4-EXP-008-tolerance-1",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "DOP853",
+            "solver_summary": {
+              "atol": 1e-11,
+              "bounce": {
+                "acceleration": 28.460498964470204,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.31622776598257707,
+                "time": 1.1047747328042978,
+                "velocity": 3.0531133177191805e-16
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800710894342474,
+              "final_velocity": 0.19184583923410137,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.014426603193811616,
+              "max_constraint_residual": 1.5996634239456853e-08,
+              "max_relative_conservation_residual_fd": 0.00342739587891272,
+              "max_relative_constraint_residual": 5.315155282977473e-09,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "DOP853",
+              "nfev": 707,
+              "rtol": 1e-09,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-11,
+              "rtol": 1e-09
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          },
+          {
+            "artifacts": [
+              "v4_exp_008_tolerance_2.csv",
+              "v4_exp_008_tolerance_2.npz"
+            ],
+            "classification": "BOUNCE_LOCAL_CANDIDATE",
+            "conservation_residuals": {
+              "max_exact_identity": 0.0,
+              "max_finite_difference": 0.014426547816263735
+            },
+            "constraint_residuals": {
+              "initial_absolute": 1.1102230246251565e-16,
+              "max_absolute": 2.1158808038990173e-10,
+              "max_relative": 6.994654687196284e-11
+            },
+            "experiment_id": "V4-EXP-008-tolerance-2",
+            "failure_reason": null,
+            "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+            "parameter_set": {
+              "curvature_k": 1.0,
+              "initial": {
+                "scale_factor": 1.0,
+                "time": 0.0,
+                "velocity": 0.0
+              },
+              "matter": {
+                "a_ref": 1.0,
+                "hbar_times_c": 1.0,
+                "kappa": 25.132741228718345,
+                "number_density_ref": 0.12328088881229997,
+                "radiation_w": 0.3333333333333333,
+                "raw_density_ref": 0.13130282805081364,
+                "spin_alpha": 0.7853981633974483,
+                "spin_correction_ref": 0.011936620731892151
+              },
+              "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+              "surface_R": 0.7853981633974483,
+              "turning_points": {
+                "discriminant": 0.8099999999999998,
+                "lower": 0.3162277660168379,
+                "upper": 0.9999999999999999
+              },
+              "units": {
+                "G": 1.0,
+                "c": 1.0,
+                "geometrized": true,
+                "hbar": 1.0,
+                "physical_calibration": false
+              }
+            },
+            "solver": "DOP853",
+            "solver_summary": {
+              "atol": 1e-13,
+              "bounce": {
+                "acceleration": 28.46049894167453,
+                "contraction_before": true,
+                "expansion_after": true,
+                "positive_acceleration": true,
+                "scale_factor": 0.31622776601660046,
+                "time": 1.1047747327046034,
+                "velocity": 7.077671781985373e-16
+              },
+              "classification": "BOUNCE_LOCAL_CANDIDATE",
+              "end_time": 2.0,
+              "failure_reason": null,
+              "final_scale_factor": 0.9800710890539175,
+              "final_velocity": 0.19184583836725358,
+              "finite_solution": true,
+              "floor_event_times": [],
+              "floor_reached": false,
+              "initial_constraint": {
+                "absolute": 1.1102230246251565e-16,
+                "accepted": true,
+                "relative": 1.1102230246251565e-16,
+                "scale": 1.0
+              },
+              "initial_scale_factor": 1.0,
+              "initial_velocity": 0.0,
+              "max_conservation_residual_exact": 0.0,
+              "max_conservation_residual_fd": 0.014426547816263735,
+              "max_constraint_residual": 2.1158808038990173e-10,
+              "max_relative_conservation_residual_fd": 0.0034273960269758375,
+              "max_relative_constraint_residual": 6.994654687196284e-11,
+              "message": "The solver successfully reached the end of the integration interval.",
+              "method": "DOP853",
+              "nfev": 1160,
+              "rtol": 1e-11,
+              "sample_count": 2001,
+              "solver_status": 0,
+              "start_time": 0.0,
+              "success": true,
+              "warnings": [
+                "relative finite-difference conservation residual is elevated"
+              ]
+            },
+            "time_interval": {
+              "actual_end": 2.0,
+              "requested_end": 2.0,
+              "start": 0.0
+            },
+            "tolerances": {
+              "atol": 1e-13,
+              "rtol": 1e-11
+            },
+            "warnings": [
+              "relative finite-difference conservation residual is elevated"
+            ]
+          }
+        ]
+      },
+      "experiment_id": "V4-EXP-008",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": [
+        "DOP853",
+        "RK45",
+        "Radau"
+      ],
+      "time_interval": {
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "solver_comparison": {
+          "atol": 1e-12,
+          "rtol": 1e-10
+        },
+        "tolerance_sweep": [
+          [
+            "DOP853",
+            {
+              "atol": 1e-09,
+              "rtol": 1e-07
+            }
+          ],
+          [
+            "DOP853",
+            {
+              "atol": 1e-11,
+              "rtol": 1e-09
+            }
+          ],
+          [
+            "DOP853",
+            {
+              "atol": 1e-13,
+              "rtol": 1e-11
+            }
+          ]
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "artifacts": [
+        "v4_exp_009_center_profile.csv"
+      ],
+      "classification": "PASS",
+      "conservation_residuals": "not_applicable",
+      "constraint_residuals": "not_applicable",
+      "details": {
+        "center_areal_radius": 0.0,
+        "near_center_areal_to_proper_ratio": 0.9999993587322158,
+        "one_patch_upper_bound": 1.5707963267948966,
+        "surface_R": 0.7853981633974483
+      },
+      "experiment_id": "V4-EXP-009",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "not_applicable",
+      "time_interval": "not_applicable",
+      "tolerances": "not_applicable",
+      "warnings": []
+    },
+    {
+      "artifacts": [],
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": "not_applicable",
+      "constraint_residuals": "not_applicable",
+      "details": {
+        "surface_geometry": {
+          "anti_trapped": false,
+          "apparent_horizon_indicator": -0.5000000000000001,
+          "areal_radius": 0.7071067811865476,
+          "compactness": 0.4999999999999999,
+          "gradient_norm": -0.5000000000000001,
+          "ingoing_expansion": -2.0,
+          "misner_sharp_mass": 0.17677669529663692,
+          "outgoing_expansion": 2.0,
+          "proper_radial_distance": 0.7853981633974483,
+          "radial_areal_derivative": 0.7071067811865476,
+          "radial_coordinate": 0.7853981633974483,
+          "radial_metric_coefficient": 1.0,
+          "scale_factor": 1.0,
+          "spatial_scalar_curvature": 6.0,
+          "trapped": false,
+          "velocity": 0.0
+        },
+        "surface_source": {
+          "effective_density": 0.11936620731892149,
+          "effective_pressure": 0.03183098861837906,
+          "number_density": 0.12328088881229997,
+          "raw_density": 0.13130282805081364,
+          "raw_pressure": 0.043767609350271214,
+          "spin_correction": 0.011936620731892151,
+          "spin_density_squared": 0.0018997721932938335
+        },
+        "thin_shell": "NOT_SPECIFIED",
+        "vacuum_exterior_matching": "UNRESOLVED"
+      },
+      "experiment_id": "V4-EXP-010",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "not_applicable",
+      "time_interval": "not_applicable",
+      "tolerances": "not_applicable",
+      "warnings": [
+        "homogeneous pressure is nonzero at the proposed finite surface",
+        "no exterior or Riemann-Cartan junction condition is implemented"
+      ]
+    },
+    {
+      "artifacts": [],
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": "not_applicable",
+      "constraint_residuals": "not_applicable",
+      "details": {
+        "apparent_horizon_crossing_detected": true,
+        "apparent_horizon_indicator_max": 0.512498398835151,
+        "apparent_horizon_indicator_min": -0.4999999999999999,
+        "event_horizon": "NOT_IMPLEMENTED",
+        "sampled_future_trapped_count": 256,
+        "surface_R": 0.7853981633974483
+      },
+      "experiment_id": "V4-EXP-011",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "not_applicable",
+      "time_interval": "not_applicable",
+      "tolerances": "not_applicable",
+      "warnings": [
+        "local apparent-horizon diagnostic is not a global event-horizon result"
+      ]
+    },
+    {
+      "artifacts": [
+        "v4_exp_012_stress.csv",
+        "v4_exp_012_stress.npz"
+      ],
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "conservation_residuals": {
+        "max_exact_identity": 0.0,
+        "max_finite_difference": 4.860226240441939e-07
+      },
+      "constraint_residuals": {
+        "initial_absolute": 1.1102230246251565e-16,
+        "max_absolute": 7.629452625224076e-13,
+        "max_relative": 6.78680131489354e-13
+      },
+      "experiment_id": "V4-EXP-012",
+      "failure_reason": null,
+      "model_version": "V4-HOMOGENEOUS-EC-RSF-1",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.27566444771089604,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.17904931097838225,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.059683103659460765
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.24999999999999956,
+          "lower": 0.7071067811865477,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      },
+      "solver": "Radau",
+      "solver_summary": {
+        "atol": 1e-13,
+        "bounce": {
+          "acceleration": 1.4142135623757974,
+          "contraction_before": true,
+          "expansion_after": true,
+          "positive_acceleration": true,
+          "scale_factor": 0.7071067811864247,
+          "time": 1.3506438810476706,
+          "velocity": 7.567731163948821e-17
+        },
+        "classification": "BOUNCE_LOCAL_CANDIDATE",
+        "end_time": 2.0,
+        "failure_reason": null,
+        "final_scale_factor": 0.8813552161796927,
+        "final_velocity": 0.3199857402219474,
+        "finite_solution": true,
+        "floor_event_times": [],
+        "floor_reached": false,
+        "initial_constraint": {
+          "absolute": 1.1102230246251565e-16,
+          "accepted": true,
+          "relative": 1.1102230246251565e-16,
+          "scale": 1.0
+        },
+        "initial_scale_factor": 1.0,
+        "initial_velocity": 0.0,
+        "max_conservation_residual_exact": 0.0,
+        "max_conservation_residual_fd": 4.860226240441939e-07,
+        "max_constraint_residual": 7.629452625224076e-13,
+        "max_relative_conservation_residual_fd": 4.860226240441939e-07,
+        "max_relative_constraint_residual": 6.78680131489354e-13,
+        "message": "The solver successfully reached the end of the integration interval.",
+        "method": "Radau",
+        "nfev": 7519,
+        "rtol": 1e-11,
+        "sample_count": 2501,
+        "solver_status": 0,
+        "start_time": 0.0,
+        "success": true,
+        "warnings": []
+      },
+      "time_interval": {
+        "actual_end": 2.0,
+        "requested_end": 2.0,
+        "start": 0.0
+      },
+      "tolerances": {
+        "atol": 1e-13,
+        "rtol": 1e-11
+      },
+      "warnings": []
+    }
+  ],
+  "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+  "unit_policy": {
+    "geometrized": true,
+    "interpretation": "normalized demonstration parameters only",
+    "physical_SI_calibration": false
+  }
+}

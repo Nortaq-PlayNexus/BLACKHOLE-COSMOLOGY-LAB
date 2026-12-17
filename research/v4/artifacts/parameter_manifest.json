@@ -1,0 +1,474 @@
+{
+  "alpha_spin": 0.7853981633974483,
+  "experiments": [
+    {
+      "classification": "MODEL_BOUNDARY_REACHED",
+      "experiment_id": "V4-EXP-001",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.0,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.1193662073189215,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.0
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 1.0,
+          "lower": 0.0,
+          "upper": 1.0
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "experiment_id": "V4-EXP-002",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.038984840061683804,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.12055986939211072,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.0011936620731892147
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.9801,
+          "lower": 0.10000000000000005,
+          "upper": 1.0
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "experiment_id": "V4-EXP-003",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "experiment_id": "V4-EXP-004",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.27566444771089604,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.17904931097838225,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.059683103659460765
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.24999999999999956,
+          "lower": 0.7071067811865477,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS",
+      "experiment_id": "V4-EXP-005",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS",
+      "experiment_id": "V4-EXP-006",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 0.9,
+          "time": 0.0,
+          "velocity": -0.4534411770915297
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V4-EXP-007",
+      "parameter_set": {
+        "closed": {
+          "curvature_k": 1.0,
+          "initial": {
+            "scale_factor": 1.0,
+            "time": 0.0,
+            "velocity": 0.0
+          },
+          "matter": {
+            "a_ref": 1.0,
+            "hbar_times_c": 1.0,
+            "kappa": 25.132741228718345,
+            "number_density_ref": 0.12328088881229997,
+            "radiation_w": 0.3333333333333333,
+            "raw_density_ref": 0.13130282805081364,
+            "spin_alpha": 0.7853981633974483,
+            "spin_correction_ref": 0.011936620731892151
+          },
+          "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+          "surface_R": 0.7853981633974483,
+          "turning_points": {
+            "discriminant": 0.8099999999999998,
+            "lower": 0.3162277660168379,
+            "upper": 0.9999999999999999
+          },
+          "units": {
+            "G": 1.0,
+            "c": 1.0,
+            "geometrized": true,
+            "hbar": 1.0,
+            "physical_calibration": false
+          }
+        },
+        "flat": {
+          "curvature_k": 0.0,
+          "initial": {
+            "scale_factor": 1.0,
+            "time": 0.0,
+            "velocity": -1.0
+          },
+          "matter": {
+            "a_ref": 1.0,
+            "hbar_times_c": 1.0,
+            "kappa": 25.132741228718345,
+            "number_density_ref": 0.12328088881229997,
+            "radiation_w": 0.3333333333333333,
+            "raw_density_ref": 0.13130282805081364,
+            "spin_alpha": 0.7853981633974483,
+            "spin_correction_ref": 0.011936620731892151
+          },
+          "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+          "surface_R": 0.7853981633974483,
+          "turning_points": {
+            "discriminant": null,
+            "lower": null,
+            "upper": null
+          },
+          "units": {
+            "G": 1.0,
+            "c": 1.0,
+            "geometrized": true,
+            "hbar": 1.0,
+            "physical_calibration": false
+          }
+        }
+      }
+    },
+    {
+      "classification": "BOUNCE_CONFIRMED_WITHIN_MODEL",
+      "experiment_id": "V4-EXP-008",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS",
+      "experiment_id": "V4-EXP-009",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V4-EXP-010",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V4-EXP-011",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.13130282805081364,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.8099999999999998,
+          "lower": 0.3162277660168379,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    },
+    {
+      "classification": "BOUNCE_LOCAL_CANDIDATE",
+      "experiment_id": "V4-EXP-012",
+      "parameter_set": {
+        "curvature_k": 1.0,
+        "initial": {
+          "scale_factor": 1.0,
+          "time": 0.0,
+          "velocity": 0.0
+        },
+        "matter": {
+          "a_ref": 1.0,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.27566444771089604,
+          "radiation_w": 0.3333333333333333,
+          "raw_density_ref": 0.17904931097838225,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.059683103659460765
+        },
+        "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+        "surface_R": 0.7853981633974483,
+        "turning_points": {
+          "discriminant": 0.24999999999999956,
+          "lower": 0.7071067811865477,
+          "upper": 0.9999999999999999
+        },
+        "units": {
+          "G": 1.0,
+          "c": 1.0,
+          "geometrized": true,
+          "hbar": 1.0,
+          "physical_calibration": false
+        }
+      }
+    }
+  ],
+  "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+  "reference_effective_density": 0.1193662073189215,
+  "surface_R": 0.7853981633974483
+}
