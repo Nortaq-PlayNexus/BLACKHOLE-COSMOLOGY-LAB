@@ -86,4 +86,3 @@ Nothing in this phase establishes:
 * a vacuum exterior;
 * a baby-universe interpretation; or
 * observational viability.
-

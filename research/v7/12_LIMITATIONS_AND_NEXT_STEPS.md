@@ -76,4 +76,3 @@ full generic Weyssenhoff solver: NO-GO
 explicit statistical-moment theory: CONDITIONAL-GO
 collapse computation: not authorized
 ```
-

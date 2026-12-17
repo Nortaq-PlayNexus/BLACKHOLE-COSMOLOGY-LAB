@@ -63,4 +63,3 @@ heat-flux conservation equations, and the reduced-model principal symbol.
 common macroscopic flow for all microscopic spins, fixed spin variance per
 fermion, no selective boundary polarization, and the reduced hyperbolic
 domain.
-

@@ -153,4 +153,3 @@ once an equation-of-state parameter and admissible data are chosen. They are
 not an automatic reduction of every Weyssenhoff ensemble. The full model
 remains open because the source moments, derivative stress, and boundary
 variables are not fixed by `q(n_f)` alone.
-

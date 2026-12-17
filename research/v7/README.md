@@ -1,8 +1,8 @@
 # Phase 7 — covariant spin-fluid closure and theoretical validation
 
-**Branch:** `research/v7-spin-fluid-closure`  
-**Starting HEAD:** `aad6b6dbc8f98b5008a29f3a715d3f4f18e597a9`  
-**Scope:** `research/v7/` only  
+**Branch:** `research/v7-spin-fluid-closure`
+**Starting HEAD:** `aad6b6dbc8f98b5008a29f3a715d3f4f18e597a9`
+**Scope:** `research/v7/` only
 **Solver:** not implemented
 
 ## Mission
@@ -80,4 +80,3 @@ python -m pytest research/v7/tests -q
 ```
 
 No command in this phase runs a time-evolution simulation.
-

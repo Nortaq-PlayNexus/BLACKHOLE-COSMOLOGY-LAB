@@ -51,4 +51,3 @@ second moment, and the linear derivative stress has zero ensemble mean.
 | Is the reduced model locally hyperbolic? | Only inside the domain `W!=0` and `0<=c_spin^2<=1`; the full Einstein-gauge theorem is not supplied here. |
 | Is a numerical collapse solver built? | No, by design. |
 | Is a black hole/bounce/baby-universe claim established? | No. |
-

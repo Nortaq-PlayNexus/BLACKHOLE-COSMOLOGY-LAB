@@ -189,4 +189,3 @@ The phase therefore does not claim a vacuum match without those data.
 | Spherical symmetry alone preserves isotropy | **NO-GO** |
 | A boundary cannot inject polarization | **UNRESOLVED without boundary data** |
 | The result closes every generic Weyssenhoff action or kinetic model | **NO-GO** |
-

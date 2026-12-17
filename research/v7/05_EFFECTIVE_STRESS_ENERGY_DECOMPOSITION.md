@@ -204,4 +204,3 @@ flux and anisotropic stress. The scalar random-spin source is a consistent
 ensemble mean only after the transport and averaging hypotheses are
 declared. A solver using `Q=0` and `p_r=p_t` without those hypotheses would
 be a phenomenological surrogate, not a reconstruction.
-

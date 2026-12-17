@@ -169,4 +169,3 @@ refined:
 
 This refinement justifies a conditional theoretical model but does not
 justify relabelling every scalar trajectory as a generic Weyssenhoff solution.
-

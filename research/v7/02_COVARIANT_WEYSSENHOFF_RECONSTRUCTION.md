@@ -185,4 +185,3 @@ to zero unless an averaging/transport assumption is added.
 
 The covariant reconstruction therefore supports a reduced model, but does not
 license a generic inhomogeneous Weyssenhoff solver.
-

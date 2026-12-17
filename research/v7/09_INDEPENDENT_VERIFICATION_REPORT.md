@@ -103,4 +103,3 @@ not prove:
 * a global boundary/exterior match;
 * constraint propagation for a numerical gauge system; or
 * a collapse, bounce, horizon, or singularity-avoidance trajectory.
-

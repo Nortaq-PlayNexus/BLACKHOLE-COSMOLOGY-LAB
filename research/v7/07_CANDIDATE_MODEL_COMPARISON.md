@@ -155,4 +155,3 @@ assumptions. Model D has the same equations after reduction but lacks the
 spin argument and must be labelled as a surrogate. Model A remains
 unresolved in its generic form, and Model C is a possible route to resolve
 the microscopic assumptions rather than a result already in hand.
-

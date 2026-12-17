@@ -96,4 +96,3 @@ It will not:
 All new paths remain below `research/v7/`. Historical phases, production
 packages, tests outside Phase 7, and `research/zenodo/` must remain byte-for-
 byte unchanged.
-

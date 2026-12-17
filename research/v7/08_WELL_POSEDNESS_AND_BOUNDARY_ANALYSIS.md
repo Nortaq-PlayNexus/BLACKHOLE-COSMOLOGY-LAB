@@ -158,4 +158,3 @@ Theoretical closure has advanced from the Phase 6 blanket unresolved status
 to a conditional reduced model. Boundary compatibility and a complete
 gauge-fixed Einstein initial-value formulation remain necessary before any
 collapse solver.
-
