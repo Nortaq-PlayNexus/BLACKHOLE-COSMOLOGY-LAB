@@ -1,0 +1,183 @@
+{
+  "algorithm": "sha256",
+  "file_count": 35,
+  "files": [
+    {
+      "bytes": 3508,
+      "path": "research/v9/00_INITIALIZATION_AND_SCOPE.md",
+      "sha256": "9c048c42744fbeab112c9b1c3fdbf9060a90e14b05afc55d2183aa2695ec0eec"
+    },
+    {
+      "bytes": 5106,
+      "path": "research/v9/01_PHASE8_RECONSTRUCTION.md",
+      "sha256": "8884076e3bb44053e00b715304dc71e91a9d6bd78729fc93e7d63feb8629321b"
+    },
+    {
+      "bytes": 6720,
+      "path": "research/v9/02_CAUSAL_BOUND_DERIVATION.md",
+      "sha256": "d5d99f88bcf79f8f99b86fce21ef9ec56830740d45483ff7a54dfa728a4a1320"
+    },
+    {
+      "bytes": 5740,
+      "path": "research/v9/03_BOUNCE_CONDITION_DERIVATION.md",
+      "sha256": "c8e75b8e7c7747fea2ca71568fd0a168a408848cb075953bbe42c6efb488834b"
+    },
+    {
+      "bytes": 5332,
+      "path": "research/v9/04_PARAMETER_SPACE_ANALYSIS.md",
+      "sha256": "082cbedeb6578950e85666e8a9d73a7afdecaa93580bd83494d9020c0f0ec6d7"
+    },
+    {
+      "bytes": 5106,
+      "path": "research/v9/05_EQUATION_OF_STATE_INVESTIGATION.md",
+      "sha256": "4743e1ebcd87aa0c7dbdaa3a01e7b01ad61647a66420589259974dd9bc308227"
+    },
+    {
+      "bytes": 5734,
+      "path": "research/v9/06_CAUSALITY_AND_ENERGY_CONDITIONS.md",
+      "sha256": "610f46eb9884c58d6ff61434f7ac70a61b48a55f1e1a04d3a2849d8d25978937"
+    },
+    {
+      "bytes": 6865,
+      "path": "research/v9/07_ALTERNATIVE_SPIN_MODELS.md",
+      "sha256": "64a4c604690f7dfaadaedc14b2ba9c18ebb0280f8672494540f3e8d2b6122d66"
+    },
+    {
+      "bytes": 6241,
+      "path": "research/v9/08_ALTERNATIVE_BOUNCE_CONDITIONS.md",
+      "sha256": "4ee1803b49fe4d100806f95222cd4f5183c0c67ccb18c47fb251c24f930f7007"
+    },
+    {
+      "bytes": 5211,
+      "path": "research/v9/09_CURVATURE_AND_SINGULARITY_ANALYSIS.md",
+      "sha256": "db7077d45c693d047218d7e030adcd30cd1a9568261aec07a7439c5dd0cba34f"
+    },
+    {
+      "bytes": 5625,
+      "path": "research/v9/10_INDEPENDENT_VERIFICATION.md",
+      "sha256": "657229e7b4fae9318c494980c2b03e08788c15c2595e6e1bf0e86f500f8497c7"
+    },
+    {
+      "bytes": 5633,
+      "path": "research/v9/11_FINAL_SCIENTIFIC_DECISION.md",
+      "sha256": "565c8137fd3c393a730f504280dacaac9fb58e2006002f0e6577baffeaa91f71"
+    },
+    {
+      "bytes": 5063,
+      "path": "research/v9/12_LIMITATIONS_AND_NEXT_STEPS.md",
+      "sha256": "a08bb864b8fd5cb672498a81bb2b0aafbf20b0d70c2550c30b769ee314176aba"
+    },
+    {
+      "bytes": 82,
+      "path": "research/v9/__init__.py",
+      "sha256": "7d9e4b5240a68d3b27d0bdd17ac1f43a0d2b07d7dd43ac884edb5a9d099d8791"
+    },
+    {
+      "bytes": 7248,
+      "path": "research/v9/artifacts/independent_phase9_audit.json",
+      "sha256": "95599739916540953268f27d66b06fd5d613d2c55c7ba30dadff67e71cf35808"
+    },
+    {
+      "bytes": 34008,
+      "path": "research/v9/artifacts/parameter_space.json",
+      "sha256": "201d0e7243c10b5881748bf02004026d31cefe8c30f4d5a011c09eb0e84aa7c3"
+    },
+    {
+      "bytes": 12698,
+      "path": "research/v9/artifacts/parameter_space.svg",
+      "sha256": "4f521187d47185c2fde918d41d97d971fc48e6fbb23813e022a1847705254403"
+    },
+    {
+      "bytes": 3309,
+      "path": "research/v9/artifacts/phase9_results.json",
+      "sha256": "96673903c8a748091af4173d6147d14100a666f51917b94fe42831be0ca0134c"
+    },
+    {
+      "bytes": 333,
+      "path": "research/v9/artifacts/reproduction_command.txt",
+      "sha256": "75711aab38602f0d7f4fbaa0fe01cff38eb334daaf95378f0aa045f839871bfd"
+    },
+    {
+      "bytes": 597,
+      "path": "research/v9/artifacts/software_environment.json",
+      "sha256": "888e9b53dc2eeb3b19414964147af0bff568d057d16a010aeb885609d0522781"
+    },
+    {
+      "bytes": 17514,
+      "path": "research/v9/artifacts/source_bibliography.json",
+      "sha256": "55cfee3ee3ef63b550a6b10aed8021bb14f3024a2b033a87a1a5db4bdb55e86d"
+    },
+    {
+      "bytes": 80,
+      "path": "research/v9/engine/__init__.py",
+      "sha256": "40ec81583c1013122dbe6826536d2a087b3fc87bc5849ee8a8cebc877f2ee30c"
+    },
+    {
+      "bytes": 18193,
+      "path": "research/v9/engine/parameter_space.py",
+      "sha256": "266fb243abda52c220c278fb8f1c9d624508e1e9b84a4c54f46737158a03bc69"
+    },
+    {
+      "bytes": 491,
+      "path": "research/v9/engine/README.md",
+      "sha256": "41072a4e1aadba54001d4750c9f096713792fb2eccc7acadf2afd3a1d4b20b7b"
+    },
+    {
+      "bytes": 22834,
+      "path": "research/v9/experiments/phase9_investigation_register.json",
+      "sha256": "60776fc497947d302a122921c05198b147469f39961511bb2892e2bdcf147cbc"
+    },
+    {
+      "bytes": 783,
+      "path": "research/v9/experiments/README.md",
+      "sha256": "cc9ecbd6f41579833645315922581eab0563eb79e00c529448691c300a473e8c"
+    },
+    {
+      "bytes": 5378,
+      "path": "research/v9/README.md",
+      "sha256": "8a9a2ce0c499f1445eb4ce585b291079b2e67333d9a69cfa4548e929e4891f2e"
+    },
+    {
+      "bytes": 17241,
+      "path": "research/v9/sources/bibliography.json",
+      "sha256": "bd48bb99c857ca6591bc599aaa8ee53aa7ab6761e5d02ff6f48fc69b30e9ba8a"
+    },
+    {
+      "bytes": 915,
+      "path": "research/v9/sources/README.md",
+      "sha256": "5aa15ea9b6f66d05edcdb85f8ae8d85d37d9788ba39a02c62f1efc8193d24df5"
+    },
+    {
+      "bytes": 21,
+      "path": "research/v9/tests/__init__.py",
+      "sha256": "aa9d6cadb1d6622ebb6bd0a477befa03b709328d9039e7cf1959c09e9b4a66e3"
+    },
+    {
+      "bytes": 5289,
+      "path": "research/v9/tests/test_phase9.py",
+      "sha256": "fa63437431801c11716535d09e5ec2c37fbff4789daeb019e17a6994e30f25cf"
+    },
+    {
+      "bytes": 50,
+      "path": "research/v9/validation/__init__.py",
+      "sha256": "4e1ceb6634a803593549a46a7f55c58fe31ab95062fd06563eeb9d9551433300"
+    },
+    {
+      "bytes": 10487,
+      "path": "research/v9/validation/run_phase9_validation.py",
+      "sha256": "ae229425caf2d12d574bcf611481f07fd052186bcad39278fbe56504bc28c7f2"
+    },
+    {
+      "bytes": 53,
+      "path": "research/v9/verification/__init__.py",
+      "sha256": "c9884561a8e496df5dfb9127d287af37b61e2fc1416a97bcca51873d4fb60b7d"
+    },
+    {
+      "bytes": 19361,
+      "path": "research/v9/verification/independent_phase9_audit.py",
+      "sha256": "983108c697da72e5cd63af6c5e904581636a255e1e5fb8e883ceb537f77ec307"
+    }
+  ],
+  "manifest_id": "V9-SHA256-001",
+  "root": "."
+}

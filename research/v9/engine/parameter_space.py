@@ -270,6 +270,30 @@ def parameter_grid() -> dict[str, Any]:
     regions: dict[str, int] = {}
     for row in rows:
         regions[row["region"]] = regions.get(row["region"], 0) + 1
+    region_codes = {
+        "causal": "C",
+        "gradient_instability": "G",
+        "principal_symbol_degenerate": "D",
+        "ghost_acausal": "A",
+        "causal_but_ghost": "H",
+        "negative_spin_unphysical": "N",
+        "superluminal": "S",
+        "other": "?",
+    }
+    region_map = [
+        {
+            "w": w,
+            "codes": "".join(
+                region_codes[classify(w, x)["region"]] for x in x_grid
+            ),
+        }
+        for w in w_grid
+    ]
+    representative_rows = [
+        classify(w, x)
+        for w in (0.0, 1.0 / 3.0, 0.5, 2.0 / 3.0, 1.0)
+        for x in (0.0, 1.0 / 9.0, 2.0 / 9.0, 1.0 / 3.0, 0.5, 2.0 / 3.0, 1.0, 1.2)
+    ]
     return {
         "model": "V9-SELECTED-WEYSSENHOFF-REDUCED",
         "definitions": {
@@ -280,8 +304,10 @@ def parameter_grid() -> dict[str, Any]:
             "bounce_threshold": "x > (1+3*w)/4",
         },
         "grid": {"w_min": 0.0, "w_max": 1.0, "w_count": len(w_grid), "x_min": 0.0, "x_max": 1.2, "x_count": len(x_grid)},
+        "region_code_key": {code: region for region, code in region_codes.items()},
         "region_counts": regions,
-        "rows": rows,
+        "region_map": region_map,
+        "representative_rows": representative_rows,
         "eos_table": eos_table(),
         "dirac_table": dirac_table(),
         "closed_turn_table": closed_turn_table(),

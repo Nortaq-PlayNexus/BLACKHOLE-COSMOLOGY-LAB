@@ -129,8 +129,8 @@ Closed curvature therefore does not remove the incompatibility.
 
 The engine writes:
 
-* `artifacts/parameter_space.json` — all scanned values, tables and region
-  counts;
+* `artifacts/parameter_space.json` — a compact region map, representative
+  rows, tables and region counts;
 * `artifacts/parameter_space.svg` — a self-contained two-panel diagram.
 
 The upper panel plots `w` against `x`.  The green curve is the causal bound;

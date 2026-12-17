@@ -1,0 +1,1095 @@
+{
+  "closed_turn_table": [
+    {
+      "gap_y_bounce_max_minus_causal_min": -0.25,
+      "interpretation": "closed curvature does not remove the incompatibility",
+      "overlap_possible": false,
+      "w": 0.0,
+      "y_bounce_max": 0.75,
+      "y_causal_min": 1.0,
+      "y_range_from_nonnegative_q": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "gap_y_bounce_max_minus_causal_min": -0.2777777777777778,
+      "interpretation": "closed curvature does not remove the incompatibility",
+      "overlap_possible": false,
+      "w": 0.3333333333333333,
+      "y_bounce_max": 0.5,
+      "y_causal_min": 0.7777777777777778,
+      "y_range_from_nonnegative_q": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "gap_y_bounce_max_minus_causal_min": -0.25,
+      "interpretation": "closed curvature does not remove the incompatibility",
+      "overlap_possible": false,
+      "w": 0.5,
+      "y_bounce_max": 0.375,
+      "y_causal_min": 0.625,
+      "y_range_from_nonnegative_q": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "gap_y_bounce_max_minus_causal_min": -0.19444444444444453,
+      "interpretation": "closed curvature does not remove the incompatibility",
+      "overlap_possible": false,
+      "w": 0.6666666666666666,
+      "y_bounce_max": 0.25,
+      "y_causal_min": 0.44444444444444453,
+      "y_range_from_nonnegative_q": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "gap_y_bounce_max_minus_causal_min": 0.0,
+      "interpretation": "closed curvature does not remove the incompatibility",
+      "overlap_possible": false,
+      "w": 1.0,
+      "y_bounce_max": 0.0,
+      "y_causal_min": 0.0,
+      "y_range_from_nonnegative_q": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "contraction_scaling": {
+    "consequence_for_0<=w<1": "a trajectory beginning in the causal domain must leave it before reaching the positive-acceleration threshold",
+    "during_contraction": {
+      "0<=w<1": "x increases as a decreases",
+      "w=1": "x is constant",
+      "w>1": "x decreases as a decreases"
+    },
+    "logarithmic_derivative": "d ln x / d ln a = -3*(1-w)",
+    "radiation_example": "x(a)=x0*(a0/a)^2",
+    "ratio_scaling": "x=q/rho proportional to a^(-3*(1-w))",
+    "raw_density_scaling": "rho proportional to a^(-3*(1+w))",
+    "spin_correction_scaling": "q proportional to a^(-6)"
+  },
+  "definitions": {
+    "W_over_rho": "(1+w)-2*x",
+    "bounce_threshold": "x > (1+3*w)/4",
+    "causal_bound": "x <= w*(1+w)/2 with W>0",
+    "sound_speed_squared": "(w*(1+w)-2*x)/((1+w)-2*x)",
+    "x": "q/rho"
+  },
+  "dirac_table": [
+    {
+      "acceleration_coefficient_at_x_D_0": 1.0,
+      "causal_interval_x_D": [
+        0.0,
+        0.5
+      ],
+      "causal_positive_acceleration_window": null,
+      "exotic_window_only": false,
+      "interpretation": "no positive acceleration for nonnegative w",
+      "positive_acceleration_requires_x_D_less_than": -0.5,
+      "positive_acceleration_window_exists": false,
+      "regular_bounce_possible": false,
+      "w": 0.0
+    },
+    {
+      "acceleration_coefficient_at_x_D_0": 2.0,
+      "causal_interval_x_D": [
+        0.0,
+        0.33333333333333337
+      ],
+      "causal_positive_acceleration_window": null,
+      "exotic_window_only": false,
+      "interpretation": "no positive acceleration for nonnegative w",
+      "positive_acceleration_requires_x_D_less_than": -1.0,
+      "positive_acceleration_window_exists": false,
+      "regular_bounce_possible": false,
+      "w": 0.3333333333333333
+    },
+    {
+      "acceleration_coefficient_at_x_D_0": 2.5,
+      "causal_interval_x_D": [
+        0.0,
+        0.25
+      ],
+      "causal_positive_acceleration_window": null,
+      "exotic_window_only": false,
+      "interpretation": "no positive acceleration for nonnegative w",
+      "positive_acceleration_requires_x_D_less_than": -1.25,
+      "positive_acceleration_window_exists": false,
+      "regular_bounce_possible": false,
+      "w": 0.5
+    },
+    {
+      "acceleration_coefficient_at_x_D_0": 4.0,
+      "causal_interval_x_D": [
+        0.0,
+        0.0
+      ],
+      "causal_positive_acceleration_window": null,
+      "exotic_window_only": false,
+      "interpretation": "no positive acceleration for nonnegative w",
+      "positive_acceleration_requires_x_D_less_than": -2.0,
+      "positive_acceleration_window_exists": false,
+      "regular_bounce_possible": false,
+      "w": 1.0
+    },
+    {
+      "acceleration_coefficient_at_x_D_0": -0.5,
+      "causal_interval_x_D": [
+        0.25,
+        0.75
+      ],
+      "causal_positive_acceleration_window": null,
+      "exotic_window_only": false,
+      "interpretation": "no causal positive-acceleration window",
+      "positive_acceleration_requires_x_D_less_than": 0.25,
+      "positive_acceleration_window_exists": false,
+      "regular_bounce_possible": false,
+      "w": -0.5
+    }
+  ],
+  "eos_table": [
+    {
+      "W_over_rho_at_threshold": 0.5,
+      "bounce_threshold_x": 0.25,
+      "boundary_meeting": false,
+      "causal_bound_x": 0.0,
+      "contraction_scaling_exponent_for_x": -3.0,
+      "energy_conditions_at_threshold": {
+        "null": true,
+        "strong_equality": true,
+        "weak": true
+      },
+      "gap_threshold_minus_bound": 0.25,
+      "interpretation": "no x satisfies both the causal bound and positive acceleration",
+      "label": "dust",
+      "sound_speed_squared_at_threshold": -1.0,
+      "strict_overlap_possible": true,
+      "w": 0.0
+    },
+    {
+      "W_over_rho_at_threshold": 0.33333333333333337,
+      "bounce_threshold_x": 0.5,
+      "boundary_meeting": false,
+      "causal_bound_x": 0.2222222222222222,
+      "contraction_scaling_exponent_for_x": -2.0,
+      "energy_conditions_at_threshold": {
+        "null": true,
+        "strong_equality": true,
+        "weak": true
+      },
+      "gap_threshold_minus_bound": 0.2777777777777778,
+      "interpretation": "no x satisfies both the causal bound and positive acceleration",
+      "label": "radiation",
+      "sound_speed_squared_at_threshold": -1.6666666666666665,
+      "strict_overlap_possible": true,
+      "w": 0.3333333333333333
+    },
+    {
+      "W_over_rho_at_threshold": 0.25,
+      "bounce_threshold_x": 0.625,
+      "boundary_meeting": false,
+      "causal_bound_x": 0.375,
+      "contraction_scaling_exponent_for_x": -1.5,
+      "energy_conditions_at_threshold": {
+        "null": true,
+        "strong_equality": true,
+        "weak": true
+      },
+      "gap_threshold_minus_bound": 0.25,
+      "interpretation": "no x satisfies both the causal bound and positive acceleration",
+      "label": "soft matter",
+      "sound_speed_squared_at_threshold": -2.0,
+      "strict_overlap_possible": true,
+      "w": 0.5
+    },
+    {
+      "W_over_rho_at_threshold": 0.16666666666666669,
+      "bounce_threshold_x": 0.75,
+      "boundary_meeting": false,
+      "causal_bound_x": 0.5555555555555555,
+      "contraction_scaling_exponent_for_x": -1.0,
+      "energy_conditions_at_threshold": {
+        "null": true,
+        "strong_equality": true,
+        "weak": true
+      },
+      "gap_threshold_minus_bound": 0.19444444444444445,
+      "interpretation": "no x satisfies both the causal bound and positive acceleration",
+      "label": "stiff-ish matter",
+      "sound_speed_squared_at_threshold": -2.333333333333333,
+      "strict_overlap_possible": true,
+      "w": 0.6666666666666666
+    },
+    {
+      "W_over_rho_at_threshold": 0.0,
+      "bounce_threshold_x": 1.0,
+      "boundary_meeting": true,
+      "causal_bound_x": 1.0,
+      "contraction_scaling_exponent_for_x": -0.0,
+      "energy_conditions_at_threshold": {
+        "null": false,
+        "strong_equality": true,
+        "weak": false
+      },
+      "gap_threshold_minus_bound": 0.0,
+      "interpretation": "bounds meet only at the degenerate W=0 boundary",
+      "label": "stiff matter",
+      "sound_speed_squared_at_threshold": null,
+      "strict_overlap_possible": false,
+      "w": 1.0
+    }
+  ],
+  "grid": {
+    "w_count": 51,
+    "w_max": 1.0,
+    "w_min": 0.0,
+    "x_count": 121,
+    "x_max": 1.2,
+    "x_min": 0.0
+  },
+  "model": "V9-SELECTED-WEYSSENHOFF-REDUCED",
+  "region_code_key": {
+    "?": "other",
+    "A": "ghost_acausal",
+    "C": "causal",
+    "D": "principal_symbol_degenerate",
+    "G": "gradient_instability",
+    "H": "causal_but_ghost",
+    "N": "negative_spin_unphysical",
+    "S": "superluminal"
+  },
+  "region_counts": {
+    "causal": 2161,
+    "causal_but_ghost": 20,
+    "ghost_acausal": 2275,
+    "gradient_instability": 1664,
+    "principal_symbol_degenerate": 51
+  },
+  "region_map": [
+    {
+      "codes": "CGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.0
+    },
+    {
+      "codes": "CCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.02
+    },
+    {
+      "codes": "CCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.04
+    },
+    {
+      "codes": "CCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.06
+    },
+    {
+      "codes": "CCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.08
+    },
+    {
+      "codes": "CCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.1
+    },
+    {
+      "codes": "CCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.12
+    },
+    {
+      "codes": "CCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.14
+    },
+    {
+      "codes": "CCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.16
+    },
+    {
+      "codes": "CCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.18
+    },
+    {
+      "codes": "CCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.2
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.22
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.24
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.26
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.28
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.3
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.32
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.34
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.36
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.38
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.4
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.42
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.44
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.46
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.48
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.5
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.52
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.54
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.56
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.58
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.6
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.62
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.64
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.66
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.68
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.7
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.72
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.74
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.76
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.78
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.8
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.82
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.84
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.86
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.88
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.9
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGGGDAAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.92
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGGGDAAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.94
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGGGDAAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.96
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCGDAAAAAAAAAAAAAAAAAAAAA",
+      "w": 0.98
+    },
+    {
+      "codes": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDHHHHHHHHHHHHHHHHHHHH",
+      "w": 1.0
+    }
+  ],
+  "representative_rows": [
+    {
+      "W_over_rho": 1.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.0,
+      "w": 0.0,
+      "within_causal_bound": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 0.7777777777777778,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -0.2857142857142857,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 0.1111111111111111
+    },
+    {
+      "W_over_rho": 0.5555555555555556,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -0.7999999999999999,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 0.33333333333333337,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "gradient_instability",
+      "sound_speed_squared": -1.9999999999999998,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 0.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "principal_symbol_degenerate",
+      "sound_speed_squared": null,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": -0.33333333333333326,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 4.000000000000001,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": -1.0,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 2.0,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -1.4,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": false
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 1.7142857142857144,
+      "w": 0.0,
+      "within_causal_bound": false,
+      "x": 1.2
+    },
+    {
+      "W_over_rho": 1.3333333333333333,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.3333333333333333,
+      "w": 0.3333333333333333,
+      "within_causal_bound": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 1.1111111111111112,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.19999999999999998,
+      "w": 0.3333333333333333,
+      "within_causal_bound": true,
+      "x": 0.1111111111111111
+    },
+    {
+      "W_over_rho": 0.8888888888888888,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.0,
+      "w": 0.3333333333333333,
+      "within_causal_bound": true,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 0.6666666666666666,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -0.3333333333333333,
+      "w": 0.3333333333333333,
+      "within_causal_bound": false,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 0.33333333333333326,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -1.6666666666666672,
+      "w": 0.3333333333333333,
+      "within_causal_bound": false,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": 0.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "principal_symbol_degenerate",
+      "sound_speed_squared": null,
+      "w": 0.3333333333333333,
+      "within_causal_bound": false,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": -0.6666666666666667,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 2.333333333333333,
+      "w": 0.3333333333333333,
+      "within_causal_bound": false,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -1.0666666666666667,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": false
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 1.8333333333333333,
+      "w": 0.3333333333333333,
+      "within_causal_bound": false,
+      "x": 1.2
+    },
+    {
+      "W_over_rho": 1.5,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.5,
+      "w": 0.5,
+      "within_causal_bound": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 1.2777777777777777,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.4130434782608696,
+      "w": 0.5,
+      "within_causal_bound": true,
+      "x": 0.1111111111111111
+    },
+    {
+      "W_over_rho": 1.0555555555555556,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.2894736842105263,
+      "w": 0.5,
+      "within_causal_bound": true,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 0.8333333333333334,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.10000000000000003,
+      "w": 0.5,
+      "within_causal_bound": true,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 0.5,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -0.5,
+      "w": 0.5,
+      "within_causal_bound": false,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": 0.16666666666666674,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "gradient_instability",
+      "sound_speed_squared": -3.4999999999999982,
+      "w": 0.5,
+      "within_causal_bound": false,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": -0.5,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 2.5,
+      "w": 0.5,
+      "within_causal_bound": false,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -0.8999999999999999,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": false
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 1.8333333333333335,
+      "w": 0.5,
+      "within_causal_bound": false,
+      "x": 1.2
+    },
+    {
+      "W_over_rho": 1.6666666666666665,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.6666666666666666,
+      "w": 0.6666666666666666,
+      "within_causal_bound": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 1.4444444444444442,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.6153846153846154,
+      "w": 0.6666666666666666,
+      "within_causal_bound": true,
+      "x": 0.1111111111111111
+    },
+    {
+      "W_over_rho": 1.222222222222222,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.5454545454545454,
+      "w": 0.6666666666666666,
+      "within_causal_bound": true,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 0.9999999999999999,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.44444444444444436,
+      "w": 0.6666666666666666,
+      "within_causal_bound": true,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 0.6666666666666665,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 0.16666666666666644,
+      "w": 0.6666666666666666,
+      "within_causal_bound": true,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": 0.33333333333333326,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "gradient_instability",
+      "sound_speed_squared": -0.6666666666666671,
+      "w": 0.6666666666666666,
+      "within_causal_bound": false,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": -0.3333333333333335,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": true
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 2.666666666666666,
+      "w": 0.6666666666666666,
+      "within_causal_bound": false,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -0.7333333333333334,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": false
+      },
+      "positive_acceleration": true,
+      "region": "ghost_acausal",
+      "sound_speed_squared": 1.7575757575757576,
+      "w": 0.6666666666666666,
+      "within_causal_bound": false,
+      "x": 1.2
+    },
+    {
+      "W_over_rho": 2.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 1.7777777777777777,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.1111111111111111
+    },
+    {
+      "W_over_rho": 1.5555555555555556,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 1.3333333333333335,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 1.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": 0.6666666666666667,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "causal",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": true,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": 0.0,
+      "energy_conditions": {
+        "dominant": true,
+        "null": true,
+        "strong": true,
+        "weak": true
+      },
+      "positive_acceleration": false,
+      "region": "principal_symbol_degenerate",
+      "sound_speed_squared": null,
+      "w": 1.0,
+      "within_causal_bound": false,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -0.3999999999999999,
+      "energy_conditions": {
+        "dominant": false,
+        "null": false,
+        "strong": false,
+        "weak": false
+      },
+      "positive_acceleration": true,
+      "region": "causal_but_ghost",
+      "sound_speed_squared": 1.0,
+      "w": 1.0,
+      "within_causal_bound": false,
+      "x": 1.2
+    }
+  ],
+  "summary": {
+    "anisotropic_effective_matter": "CONDITIONAL: can evade only by introducing underived new fields",
+    "causal_condition_is_energy_condition": false,
+    "causal_condition_origin": "reduced matter principal symbol: real and subluminal characteristic speeds",
+    "dirac_regular_bounce_for_nonnegative_w": false,
+    "kinetic_spin_hydrodynamics": "BLOCKED: no selected closed causal constitutive model",
+    "radiation_bounce_threshold": 0.5,
+    "radiation_causal_bound": 0.2222222222222222,
+    "radiation_gap": 0.2777777777777778,
+    "radiation_sound_speed_squared_at_threshold": -1.6666666666666665,
+    "strict_overlap_for_0<=w<1": false,
+    "w_equals_1_status": "bounds meet only at the degenerate W=0 boundary"
+  }
+}

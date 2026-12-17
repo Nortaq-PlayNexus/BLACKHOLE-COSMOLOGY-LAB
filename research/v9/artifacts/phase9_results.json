@@ -1,0 +1,76 @@
+{
+  "branch": "research/v9-causal-bounce-investigation",
+  "claims": {
+    "alternative_physically_defensible_bounce_established": false,
+    "baby_universe_evidence": false,
+    "bounce_threshold_reconstructed": true,
+    "causal_bound_reconstructed": true,
+    "genuinely_incompatible_for_0<=w<1": true,
+    "regular_bounce_established": false
+  },
+  "decision": "A",
+  "decision_name": "ORIGINAL_MODEL_BOUNCE_CONDITION_INCOMPATIBLE",
+  "environment": {
+    "pip_check_output": "transformers 4.57.6 has requirement huggingface-hub<1.0,>=0.34.0, but you have huggingface-hub 1.33.0.",
+    "pip_check_returncode": 1,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "experiments": {
+    "experiment_count": 17,
+    "path": "research/v9/experiments/phase9_investigation_register.json",
+    "status": "PASS",
+    "status_counts": {
+      "BLOCKED": 2,
+      "CONDITIONAL": 6,
+      "PASS": 9
+    }
+  },
+  "independent_audit": {
+    "check_count": 27,
+    "failed_checks": [],
+    "scope": "symbolic matter-block, homogeneous acceleration, parameter-space, Dirac-branch, center, and local curvature identities only; no spacetime integration or collapse solver",
+    "status": "PASS"
+  },
+  "parameter_space": {
+    "anisotropic_effective_matter": "CONDITIONAL: can evade only by introducing underived new fields",
+    "causal_condition_is_energy_condition": false,
+    "causal_condition_origin": "reduced matter principal symbol: real and subluminal characteristic speeds",
+    "dirac_regular_bounce_for_nonnegative_w": false,
+    "kinetic_spin_hydrodynamics": "BLOCKED: no selected closed causal constitutive model",
+    "radiation_bounce_threshold": 0.5,
+    "radiation_causal_bound": 0.2222222222222222,
+    "radiation_gap": 0.2777777777777778,
+    "radiation_sound_speed_squared_at_threshold": -1.6666666666666665,
+    "strict_overlap_for_0<=w<1": false,
+    "w_equals_1_status": "bounds meet only at the degenerate W=0 boundary"
+  },
+  "phase": 9,
+  "preservation": {
+    "phase8_head_expected": "5c7a13a",
+    "phase8_manifest": {
+      "file_count": 31,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v8\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "status": "PASS",
+    "tracked_diff_outside_research_v9": [],
+    "untracked_or_modified_outside_research_v9_and_zenodo": [],
+    "zenodo_byte_preservation": {
+      "file_count": 14,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\phase7_zenodo_pre_hashes.json",
+      "status": "PASS"
+    }
+  },
+  "reproduction": {
+    "audit_command": "python research/v9/verification/independent_phase9_audit.py --output research/v9/artifacts/independent_phase9_audit.json",
+    "parameter_space_command": "python research/v9/engine/parameter_space.py --output-dir research/v9/artifacts",
+    "tests_command": "python -m pytest research/v9/tests -q",
+    "validation_command": "python research/v9/validation/run_phase9_validation.py --output-dir research/v9/artifacts"
+  },
+  "solver_implemented": false,
+  "starting_head": "5c7a13a",
+  "trajectory_artifacts": []
+}

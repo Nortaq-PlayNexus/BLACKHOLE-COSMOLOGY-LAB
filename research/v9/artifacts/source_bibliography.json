@@ -1,0 +1,253 @@
+{
+  "bibliography_id": "V9-SOURCES-001",
+  "convention_rule": "A source is not treated as a project equation until signature, index placement, torsion definition and spin normalization are recorded. Source claims are kept distinct from independently derived results.",
+  "external_sources": [
+    {
+      "citation": "Hehl, F. W., von der Heyde, P., Kerlick, G. D. (1974), General relativity with spin and torsion and its deviations from Einstein's theory, Physical Review D 10, 1066.",
+      "conventions": "Source-specific spin normalization; not transplanted into the project coefficient.",
+      "does_not_establish": "The project's coefficient, the causal domain of the reduced model, or a baby-universe mechanism.",
+      "establishes": "Spin couples to torsion and quadratic spin terms can produce gravitational repulsion in a spin fluid.",
+      "id": "S1",
+      "inspected_material": "Foundational Weyssenhoff/random-spin spin-fluid result as recorded in the Phase 3 and Phase 7 registers; not re-fetched in Phase 9.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Historical provenance for Model A.",
+      "url": "https://doi.org/10.1103/PhysRevD.10.1066"
+    },
+    {
+      "citation": "Pop\u0142awski, N. (2012), Nonsingular, Big-Bounce Cosmology from Spinor-Torsion Coupling, arXiv:1111.4595v2, Physical Review D 85, 107502.",
+      "conventions": "Uses c=hbar=k_B=1, (+---) cosmology, alpha=9*kappa/16 for the Dirac branch, and the spin-fluid comparison alpha=kappa/32.",
+      "does_not_establish": "A regular positive-acceleration bounce, the project's Weyssenhoff coefficient, or a black-hole-to-universe junction.",
+      "establishes": "The Dirac-spinor reduction has a negative density correction and positive pressure correction; its averaged source enhances the strong energy condition; the paper's claimed bounce is a cusp with discontinuous expansion scalar.",
+      "id": "S2",
+      "inspected_material": "Eq. (1) Cartan equation; Eq. (2) torsion-eliminated correction; Eqs. (3)-(9) Dirac spin tensor and combined source; Eq. (10) averaged correction; Eqs. (11)-(14) Friedmann equations and conservation; Eqs. (15)-(19) nonmonotonic a(T) and cusp; Eq. (23) stationary temperature.",
+      "inspection_status": "RE_INSPECTED_IN_PHASE_9",
+      "phase9_use": "Model B and the distinction between a cusp and a regular turn.",
+      "url": "https://arxiv.org/html/1111.4595v2"
+    },
+    {
+      "citation": "Pop\u0142awski, N. (2016), Universe in a black hole in Einstein-Cartan gravity, arXiv:1410.3881v2, The Astrophysical Journal 832 (2), 96.",
+      "conventions": "c=1 natural units, closed FLRW k=1, random-spin-fluid source rho_eff=rho-alpha*n_f^2, p_eff=p-alpha*n_f^2, alpha=kappa*(hbar*c)^2/32.",
+      "does_not_establish": "Causality or hyperbolicity of the effective matter, an inhomogeneous bounce, a regular Riemann-Cartan continuation, or a proven baby universe. The paper's black-hole interior interpretation is a scenario built on a homogeneous reduction, not a junction theorem.",
+      "establishes": "The homogeneous random-spin-fluid reduction has a formal turning point where rho_eff=0 in the flat limit and a_ddot>0 there; the paper discusses a nonsingular oscillatory closed universe and a black-hole interior interpretation.",
+      "id": "S3",
+      "inspected_material": "Sec. 2 Cartan and combined equations; Sec. 3 spin-fluid tensor and Eqs. (4)-(9); Sec. 4 Friedmann Eqs. (10)-(12), conservation Eq. (12), a*T relation Eqs. (13)-(15); Sec. 5 turning-point Eqs. (17)-(21) and acceleration Eq. (19); Sec. 6 particle-production extension.",
+      "inspection_status": "RE_INSPECTED_IN_PHASE_9",
+      "phase9_use": "Primary Model A source and literature comparison.",
+      "url": "https://arxiv.org/html/1410.3881v2"
+    },
+    {
+      "citation": "Cubero, D. and Pop\u0142awski, N. (2020), arXiv:1906.11824v1.",
+      "conventions": "Dirac-spinor branch with p_eff=p+alpha*n_f^2 and alpha=9*kappa/16.",
+      "does_not_establish": "That its pressure sign can be copied into the Weyssenhoff closure.",
+      "establishes": "The positive-pressure branch requires its own thermodynamic evolution law.",
+      "id": "S4",
+      "inspected_material": "Eqs. (4)-(7) Dirac effective source and first law; Eqs. (9)-(12) thermodynamic evolution, as recorded in the Phase 3 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Model B context.",
+      "url": "https://arxiv.org/html/1906.11824v1"
+    },
+    {
+      "citation": "Pop\u0142awski, N. (2021), Gravitational collapse of a fluid with torsion into a universe in a black hole, arXiv:2008.02136v2.",
+      "conventions": "Random-spin-fluid branch; Tolman comoving coordinates; closed homogeneous specialization.",
+      "does_not_establish": "A general inhomogeneous regular bounce, a causal matter domain, or a completed exterior/junction.",
+      "establishes": "A homogeneous closed-FLRW specialization with a formal spin-supported turning point.",
+      "id": "S5",
+      "inspected_material": "Eq. (1) negative-both spin-fluid source; Eqs. (2)-(14) Tolman metric and field equations; Eqs. (21), (25)-(30) closed homogeneous specialization, as recorded in the Phase 4 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Historical Model A collapse reference.",
+      "url": "https://arxiv.org/html/2008.02136v2"
+    },
+    {
+      "citation": "Brechet, S. D., Hobson, M. P., and Lasenby, A. N. (2007), Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1.",
+      "conventions": "(+---), torsion Q and spin S notation; own normalization, not equated to project s.",
+      "does_not_establish": "That the derivative terms average to zero without explicit ensemble assumptions.",
+      "establishes": "The Weyssenhoff derivative spin stress contains heat-flux, anisotropy, acceleration and shear couplings, and the spin obeys a separate transport equation.",
+      "id": "S6",
+      "inspected_material": "Sec. 2 Eqs. (1)-(17); Sec. 3 Eqs. (18)-(29); Sec. 5.4 Eqs. (97), (100)-(103); Sec. 8, as recorded in the Phase 6 and Phase 7 registers.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Shows what the scalar q reduction omits.",
+      "url": "https://arxiv.org/abs/0706.2367"
+    },
+    {
+      "citation": "Arkuszewski, W., Kopczy\u0144ski, W., and Ponomariev, V. N. (1975), Matching conditions in the Einstein-Cartan theory of gravitation, Communications in Mathematical Physics 45, 183-190.",
+      "conventions": "Source-specific junction formalism.",
+      "does_not_establish": "A selected exterior for this collapse model.",
+      "establishes": "Matching in Einstein-Cartan theory requires torsion/spin jump data and is not automatic.",
+      "id": "S7",
+      "inspected_material": "Einstein-Cartan matching framework as recorded in the Phase 5 and Phase 7 registers.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Boundary and global-completion limits.",
+      "url": "https://doi.org/10.1007/BF01629248"
+    },
+    {
+      "citation": "Bressange, G. F. (2000), On the extension of the concept of Thin Shells to the Einstein-Cartan Theory, Classical and Quantum Gravity 17, 2509.",
+      "conventions": "Alternative junction prescription.",
+      "does_not_establish": "A unique physical boundary condition.",
+      "establishes": "A thin shell can carry torsion/spin-related surface data.",
+      "id": "S8",
+      "inspected_material": "Distributional thin-shell framework as recorded in the Phase 5 and Phase 7 registers.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Alternative boundary formalisms.",
+      "url": "https://doi.org/10.1088/0264-9381/17/13/304"
+    },
+    {
+      "citation": "Khakshournia, S. and Mansouri, R. (2020), Revisiting the Israel junction conditions in Einstein-Cartan gravity, arXiv:2006.04044v1.",
+      "conventions": "G=c=1; torsion convention differs from S2/S3 by normalization.",
+      "does_not_establish": "A universal exterior match.",
+      "establishes": "The junction conditions depend on the assumed torsion discontinuity and surface sources.",
+      "id": "S9",
+      "inspected_material": "Sec. 2 Eqs. (1)-(6); Sec. 3 Eqs. (8)-(25), as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Global-completion limitations.",
+      "url": "https://arxiv.org/html/2006.04044v1"
+    },
+    {
+      "citation": "Luz, P. and Mena, F. C. (2025), Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1.",
+      "conventions": "G=c=1; torsion S_[alpha beta]^gamma.",
+      "does_not_establish": "A closure of the Weyssenhoff matter or a global trapped-region evolution.",
+      "establishes": "A local geometric Cauchy result for prescribed sufficiently regular matter.",
+      "id": "S10",
+      "inspected_material": "Sec. 2 Eqs. (1)-(12); Sec. 3 Eqs. (29)-(30); Secs. 4-5 and the theorem in Sec. 5.4, as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Separates geometric well-posedness from matter closure.",
+      "url": "https://arxiv.org/html/2505.22590v1"
+    },
+    {
+      "citation": "Florkowski, W., Friman, B., Jaiswal, A., and Speranza, E. (2018), Relativistic fluid dynamics with spin, Physical Review C 97, 041901, arXiv:1705.00587.",
+      "conventions": "Spin hydrodynamics, not ECSK Weyssenhoff.",
+      "does_not_establish": "A closed cosmological model or the project's q(n_f) coefficient.",
+      "establishes": "A framework in which spin density and polarization transport can be discussed.",
+      "id": "S11",
+      "inspected_material": "Spin-hydrodynamic framework as recorded in the Phase 7 register; not re-fetched in Phase 9.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Model C context.",
+      "url": "https://arxiv.org/abs/1705.00587"
+    },
+    {
+      "citation": "Speranza, E. (2019), arXiv:1901.00352v1.",
+      "conventions": "Separate spin-hydrodynamic branch.",
+      "does_not_establish": "A selected closure for this project.",
+      "establishes": "Further spin-polarization/dissipative framework context.",
+      "id": "S12",
+      "inspected_material": "Spin-hydrodynamic context as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Model C context.",
+      "url": "https://arxiv.org/abs/1901.00352"
+    },
+    {
+      "citation": "Obukhov, Y. N. and Korotky, V. A. (1987), The Weyssenhoff fluid in Einstein-Cartan theory, Classical and Quantum Gravity 4, 1633-1657.",
+      "conventions": "Source-specific variational normalization.",
+      "does_not_establish": "The selected project coefficient without conversion.",
+      "establishes": "The Weyssenhoff constitutive origin and the need for an equation-of-state closure.",
+      "id": "S13",
+      "inspected_material": "Variational ideal spinning-fluid formulation as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Model A constitutive context.",
+      "url": "https://doi.org/10.1088/0264-9381/4/6/021"
+    },
+    {
+      "citation": "Ray, J. R. and Smalley, L. L. (1987), Equation-of-state spinning fluids in the Einstein-Cartan theory, Physical Review D 35, 1185-1188.",
+      "conventions": "Source-specific spinning-fluid formulation.",
+      "does_not_establish": "A unique thermodynamic law for the selected model.",
+      "establishes": "The equation of state is additional closure data.",
+      "id": "S14",
+      "inspected_material": "Variational equation-of-state alternatives as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Shows why p=w*rho is a declared assumption.",
+      "url": "https://doi.org/10.1103/PhysRevD.35.1185"
+    },
+    {
+      "citation": "de Oliveira, H. P. (1993), Spinning fluids in the Einstein-Cartan theory: A variational formulation, General Relativity and Gravitation 25, 473-481.",
+      "conventions": "Separate formulation.",
+      "does_not_establish": "Which one is physically selected.",
+      "establishes": "There are multiple inequivalent spinning-fluid variational formulations.",
+      "id": "S15",
+      "inspected_material": "Alternative variational formulation as recorded in the Phase 7 register.",
+      "inspection_status": "RECORDED_FROM_PRIOR_REGISTER",
+      "phase9_use": "Model comparison caveat.",
+      "url": "https://doi.org/10.1007/BF00756966"
+    }
+  ],
+  "metadata_corrections": [
+    {
+      "id": "S3",
+      "issue": "The Phase 7 register cites arXiv:1410.3881v2 as 'Cosmology with Torsion: An Alternative to Cosmic Inflation'. The HTML inspected in Phase 9 presents the title 'Universe in a black hole in Einstein-Cartan gravity' (The Astrophysical Journal 832 (2), 96 (2016)).",
+      "resolution": "Retain the arXiv identifier and the inspected equations, but do not repeat the unconfirmed alternate title. The source is the random-spin-fluid reduction used by the project."
+    }
+  ],
+  "phase": 9,
+  "project_sources": [
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 3 source-convention reconciliation.",
+      "does_not_establish": "A unique action-level selection of either branch.",
+      "establishes": "The random-spin/Weyssenhoff and Dirac-spinor branches have different pressure signs and coefficients and must not be merged.",
+      "id": "P3-01",
+      "path": "research/v3/01_SOURCE_CONVENTION_RECONCILIATION.md",
+      "phase9_use": "Separates Model A and Model B."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 3 independent Einstein-Cartan derivation.",
+      "does_not_establish": "A covariant inhomogeneous Weyssenhoff closure.",
+      "establishes": "The selected coefficient q=kappa*(hbar*c)^2*n_f^2/32 and the homogeneous effective identities.",
+      "id": "P3-02",
+      "path": "research/v3/02_INDEPENDENT_EC_DERIVATION.md",
+      "phase9_use": "Primary project derivation of the selected source."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 4 homogeneous Tolman-Einstein-Cartan model specification.",
+      "does_not_establish": "An inhomogeneous bounce or an exterior match.",
+      "establishes": "The homogeneous closed-FLRW reference equations and the limits of their interpretation.",
+      "id": "P4-01",
+      "path": "research/v4/00_MODEL_SPECIFICATION.md",
+      "phase9_use": "Homogeneous acceleration and curvature reference."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 5 covariant spherical equations.",
+      "does_not_establish": "A dynamical evolution system.",
+      "establishes": "The general spherical metric identities and initial-slice diagnostics.",
+      "id": "P5-01",
+      "path": "research/v5/01_COVARIANT_EQUATIONS.md",
+      "phase9_use": "Geometry for alternative bounce definitions."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 6 covariant equation audit.",
+      "does_not_establish": "A complete matter closure.",
+      "establishes": "The spin derivative-stress and closure deficit of the full Weyssenhoff problem.",
+      "id": "P6-01",
+      "path": "research/v6/01_COVARIANT_EQUATION_AUDIT.md",
+      "phase9_use": "Limits on what the scalar q reduction represents."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 spherical closure and conservation.",
+      "does_not_establish": "A coupled gauge-fixed Einstein-matter IVP.",
+      "establishes": "The reduced equations, general source conservation identities and the conditional statistical closure.",
+      "id": "P7-02",
+      "path": "research/v7/06_SPHERICAL_CLOSURE_AND_CONSERVATION.md",
+      "phase9_use": "Primary reduced equations."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 well-posedness and boundary analysis.",
+      "does_not_establish": "Full Einstein-Cartan characteristic speeds or boundary data.",
+      "establishes": "The local matter principal symbol and the necessary local domain W!=0, 0<=c_s^2<=1.",
+      "id": "P7-03",
+      "path": "research/v7/08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md",
+      "phase9_use": "Starting point for the causal-bound audit."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 8 final scientific decision.",
+      "does_not_establish": "That the reduced inequalities are the whole physical problem.",
+      "establishes": "The scoped NO-GO for a Phase 8 dynamical solver.",
+      "id": "P8-01",
+      "path": "research/v8/11_FINAL_SCIENTIFIC_DECISION.md",
+      "phase9_use": "Starting decision to be audited, not assumed."
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 8 bounce analysis.",
+      "does_not_establish": "A dynamical bounce or full coupled characteristics.",
+      "establishes": "The displayed reduced sound speed and the causal-bound versus acceleration-threshold comparison.",
+      "id": "P8-02",
+      "path": "research/v8/06_BOUNCE_ANALYSIS.md",
+      "phase9_use": "The two inequalities under independent reconstruction."
+    }
+  ]
+}

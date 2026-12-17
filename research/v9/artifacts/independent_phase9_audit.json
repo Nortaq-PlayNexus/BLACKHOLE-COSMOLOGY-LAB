@@ -1,0 +1,184 @@
+{
+  "audit_id": "V9-INDEPENDENT-SYMBOLIC-001",
+  "checks": {
+    "W_positive_under_causal_bound": {
+      "note": "W>0 follows from the causal bound for 0<=w<1",
+      "pass": true,
+      "residual": "-rho*w*(w + 1) - rho*(1 - w)*(w + 1) + rho*(w + 1)",
+      "status": "PASS"
+    },
+    "acceleration_from_constraint_and_conservation": {
+      "note": "differentiating H^2+k/a^2=kappa*rho/3 and using rho_dot=-3H(rho+p) gives a_ddot/a=-(kappa/6)(rho+3p)",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "acoustic_speed_from_symbol": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "causal_bound_stricter_than_null_and_strong": {
+      "note": "for 0<=w<1 the causal bound is stricter than both NEC and SEC",
+      "pass": true,
+      "residual": [
+        "-w*(w + 1)/2 + w/2 + 1/2",
+        "-w*(w + 1)/2 + 3*w/4 + 1/4"
+      ],
+      "status": "PASS"
+    },
+    "center_transverse_expansion": {
+      "note": "a central areal turn requires R1_dot=0 with R1>0; R1=0 would be a caustic, not a regular center",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "closed_turn_causal_and_bounce_ranges_do_not_overlap": {
+      "note": "for 0<=w<1, the causal lower bound on y exceeds the bounce upper bound",
+      "pass": true,
+      "residual": "-w*(w + 1)/2 + 3*w/4 + 1/4",
+      "status": "PASS"
+    },
+    "dirac_acceleration_positive_for_nonnegative_w": {
+      "note": "the coefficient of -kappa*rho/6 is positive, so a''<0 for w>=0 and q_D>=0",
+      "pass": true,
+      "residual": "3*w + 2*x_D + 1",
+      "status": "PASS"
+    },
+    "dirac_branch_principal_determinant": {
+      "note": "p_eff=p+q_D and rho_eff=rho-q_D give W_D=(1+w)rho",
+      "pass": true,
+      "residual": "lambda*(w + 1)*(-lambda**2*rho + 2*q_D + rho*w) - lambda*(-lambda**2*rho*(w + 1) + (2*q_D + rho*w)*(w + 1))",
+      "status": "PASS"
+    },
+    "dirac_branch_sound_speed": {
+      "pass": true,
+      "residual": "2*q_D/rho + w - (2*q_D + rho*w)/rho",
+      "status": "PASS"
+    },
+    "effective_continuity_identity": {
+      "note": "raw rho plus number conservation plus q proportional to n^2 gives effective continuity",
+      "pass": true,
+      "residual": "Theta*c**2*hbar**2*kappa*n**2/16 + Theta*rho*(-w - 1) + Theta*(-c**2*hbar**2*kappa*n**2/16 + rho*(w + 1))",
+      "status": "PASS"
+    },
+    "effective_density_at_threshold": {
+      "note": "the threshold alone is not a turning point: rho_eff is positive for w<1",
+      "pass": true,
+      "residual": "-rho*(3 - 3*w)/4 - rho*(3*w + 1)/4 + rho",
+      "status": "PASS"
+    },
+    "energy_condition_boundaries": {
+      "note": "WEC x<=1, NEC x<=(1+w)/2, SEC x<=(1+3w)/4, DEC adds the NEC for 0<=w<=1",
+      "pass": true,
+      "residual": [
+        "0",
+        "rho*(1/2 - w/2) + rho*(w/2 - 1/2)",
+        "rho*(3/4 - 3*w/4) + 3*rho*(w/4 - 1/4)",
+        "-rho*(1 - w) + rho*(1 - x) - rho*(w - x)",
+        "0"
+      ],
+      "status": "PASS"
+    },
+    "flat_turn_sound_speed": {
+      "note": "a flat turning point has rho_eff=0, W=(w-1)rho<0, and c_s^2=w+2>1 for w>=0",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "flrw_Gtt_from_metric": {
+      "note": "G^t_t=3*(H^2+k/a^2) in the project signature",
+      "pass": true,
+      "residual": "-3*k/a(t)**2 + 3*(k*N(t)**2 + Derivative(a(t), t)**2)/(N(t)**2*a(t)**2) - 3*Derivative(a(t), t)**2/(N(t)**2*a(t)**2)",
+      "status": "PASS"
+    },
+    "flrw_curvature_at_turning_point": {
+      "note": "finite values at one instant are necessary but not sufficient for a regular spacetime",
+      "pass": true,
+      "residual": [
+        "0",
+        "-4*kappa**2*rho_eff**2/3 - kappa**2*(3*p_eff + rho_eff)**2/3 + kappa**2*(4*rho_eff**2 + (3*p_eff + rho_eff)**2)/3"
+      ],
+      "status": "PASS"
+    },
+    "isotropic_second_moment_contraction": {
+      "note": "the random-spin second moment has the declared scalar magnitude",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "no_overlap_for_0_le_w_lt_1": {
+      "note": "the gap is strictly positive exactly on 0<=w<1",
+      "pass": true,
+      "residual": "Interval.Ropen(0, 1)",
+      "status": "PASS"
+    },
+    "particle_number_transport": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "principal_determinant_general_q_of_n": {
+      "note": "for general q(n), the symbol retains the q-dependence of W and the n*q_prime term",
+      "pass": true,
+      "residual": "-lambda*(lambda**2*(2*q - rho*(w + 1)) + n*q_prime*(w - 1) - 2*q*w + rho*w*(w + 1)) - lambda*(-2*lambda**2*q + lambda**2*rho*w + lambda**2*rho - n*q_prime*w + n*q_prime + 2*q*w - rho*w**2 - rho*w)",
+      "status": "PASS"
+    },
+    "principal_determinant_selected_weyssenhoff": {
+      "note": "q_prime=2*alpha*n is required by q=alpha*n^2",
+      "pass": true,
+      "residual": "-lambda*(-c**2*hbar**2*kappa*n**2/16 + lambda**2*(c**2*hbar**2*kappa*n**2/16 - rho*(w + 1)) + rho*w*(w + 1)) + lambda*(c**2*hbar**2*kappa*lambda**2*n**2 - c**2*hbar**2*kappa*n**2 - 16*lambda**2*rho*w - 16*lambda**2*rho + 16*rho*w**2 + 16*rho*w)/16",
+      "status": "PASS"
+    },
+    "selected_spin_coefficient": {
+      "note": "q=kappa*s^2/4 and s^2=(hbar*c*n_f)^2/8 imply q=kappa*(hbar*c)^2*n_f^2/32",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "sound_speed_at_bounce_threshold": {
+      "note": "for w<1, c_s^2=-(1+2w) at x=(1+3w)/4; this is negative for w>=0",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "sound_speed_reality_equivalence": {
+      "note": "with W>0, c_s^2>=0 is equivalent to q<=w*(1+w)*rho/2",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "sound_speed_subluminality_equivalence": {
+      "note": "with W>0, c_s^2<=1 is equivalent to w<=1, independent of q",
+      "pass": true,
+      "residual": "rho*w*(w + 1) - rho*(w - 1)*(w + 1) - rho*(w + 1)",
+      "status": "PASS"
+    },
+    "spin_correction_transport": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "threshold_minus_causal_bound": {
+      "pass": true,
+      "residual": "-w*(w + 1)/2 + 3*w/4 - (1 - w)*(2*w + 1)/4 + 1/4",
+      "status": "PASS"
+    },
+    "x_scaling_during_contraction": {
+      "note": "for 0<=w<1, dx/da<0, so x increases as a decreases",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    }
+  },
+  "failed_checks": [],
+  "imports_historical_validation": false,
+  "independent": true,
+  "interpretation": "The selected reduced inequalities are internally consistent and the causal bound precedes the positive-acceleration threshold for 0<=w<1. This does not establish a dynamical collapse or bounce.",
+  "phase": 9,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "scope": "symbolic matter-block, homogeneous acceleration, parameter-space, Dirac-branch, center, and local curvature identities only; no spacetime integration or collapse solver",
+  "solver_implemented": false,
+  "status": "PASS"
+}

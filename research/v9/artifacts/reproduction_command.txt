@@ -1,0 +1,4 @@
+python research/v9/verification/independent_phase9_audit.py --output research/v9/artifacts/independent_phase9_audit.json
+python research/v9/engine/parameter_space.py --output-dir research/v9/artifacts
+python research/v9/validation/run_phase9_validation.py --output-dir research/v9/artifacts
+python -m pytest research/v9/tests -q

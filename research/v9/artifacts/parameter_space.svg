@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480.0" y="30.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold">Phase 9 parameter space: causal bound versus bounce threshold</text>
+<text x="480.0" y="52.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal">Selected Weyssenhoff reduced matter block; no collapse solver</text>
+<rect x="90.0" y="100.0" width="470.0" height="380.0" fill="#fbfbfd" opacity="1.0"/>
+<line x1="90.0" y1="100.0" x2="90.0" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="90.0" y="498.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0.00</text>
+<line x1="207.5" y1="100.0" x2="207.5" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="207.5" y="498.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0.20</text>
+<line x1="325.0" y1="100.0" x2="325.0" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="325.0" y="498.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0.40</text>
+<line x1="442.5" y1="100.0" x2="442.5" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="442.5" y="498.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0.60</text>
+<line x1="560.0" y1="100.0" x2="560.0" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="560.0" y="498.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0.80</text>
+<line x1="90.0" y1="480.0" x2="560.0" y2="480.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="484.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0.0</text>
+<line x1="90.0" y1="404.0" x2="560.0" y2="404.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="408.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0.2</text>
+<line x1="90.0" y1="328.0" x2="560.0" y2="328.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="332.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0.4</text>
+<line x1="90.0" y1="252.0" x2="560.0" y2="252.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="256.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0.6</text>
+<line x1="90.0" y1="176.0" x2="560.0" y2="176.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="180.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0.8</text>
+<line x1="90.0" y1="100.0" x2="560.0" y2="100.0" stroke="#d9d9e3" stroke-width="1"/>
+<text x="80.0" y="104.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal">1.0</text>
+<line x1="90.0" y1="480.0" x2="560.0" y2="480.0" stroke="#333333" stroke-width="1.5"/>
+<line x1="90.0" y1="100.0" x2="90.0" y2="480.0" stroke="#333333" stroke-width="1.5"/>
+<text x="325.0" y="522.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal">x = q / rho</text>
+<text x="22" y="290.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle" transform="rotate(-90 22 290.0)">w = p / rho</text>
+<polygon points="90.0,480.0 92.5,476.8 95.0,473.7 97.5,470.5 100.1,467.3 102.7,464.2 105.4,461.0 108.1,457.8 110.9,454.7 113.7,451.5 116.5,448.3 119.4,445.2 122.3,442.0 125.3,438.8 128.3,435.7 131.3,432.5 134.4,429.3 137.5,426.2 140.7,423.0 143.9,419.8 147.1,416.7 150.4,413.5 153.7,410.3 157.1,407.2 160.5,404.0 163.9,400.8 167.4,397.7 171.0,394.5 174.5,391.3 178.1,388.2 181.8,385.0 185.5,381.8 189.2,378.7 193.0,375.5 196.8,372.3 200.7,369.2 204.6,366.0 208.5,362.8 212.5,359.7 216.5,356.5 220.6,353.3 224.7,350.2 228.8,347.0 233.0,343.8 237.2,340.7 241.5,337.5 245.8,334.3 250.1,331.2 254.5,328.0 258.9,324.8 263.4,321.7 267.9,318.5 272.5,315.3 277.0,312.2 281.7,309.0 286.3,305.8 291.1,302.7 295.8,299.5 300.6,296.3 305.4,293.2 310.3,290.0 315.2,286.8 320.2,283.7 325.2,280.5 330.2,277.3 335.3,274.2 340.4,271.0 345.6,267.8 350.8,264.7 356.0,261.5 361.3,258.3 366.6,255.2 372.0,252.0 377.4,248.8 382.9,245.7 388.3,242.5 393.9,239.3 399.4,236.2 405.0,233.0 410.7,229.8 416.4,226.7 422.1,223.5 427.9,220.3 433.7,217.2 439.6,214.0 445.5,210.8 451.4,207.7 457.4,204.5 463.4,201.3 469.4,198.2 475.5,195.0 481.7,191.8 487.9,188.7 494.1,185.5 500.4,182.3 506.7,179.2 513.0,176.0 519.4,172.8 525.8,169.7 532.3,166.5 538.8,163.3 545.3,160.2 551.9,157.0 558.6,153.8 565.2,150.7 571.9,147.5 578.7,144.3 585.5,141.2 592.3,138.0 599.2,134.8 606.1,131.7 613.1,128.5 620.1,125.3 627.1,122.2 634.2,119.0 641.3,115.8 648.5,112.7 655.7,109.5 662.9,106.3 670.2,103.2 677.5,100.0 677.5,100.0 673.8,103.2 670.2,106.3 666.5,109.5 662.8,112.7 659.1,115.8 655.5,119.0 651.8,122.2 648.1,125.3 644.5,128.5 640.8,131.7 637.1,134.8 633.4,138.0 629.8,141.2 626.1,144.3 622.4,147.5 618.8,150.7 615.1,153.8 611.4,157.0 607.7,160.2 604.1,163.3 600.4,166.5 596.7,169.7 593.0,172.8 589.4,176.0 585.7,179.2 582.0,182.3 578.4,185.5 574.7,188.7 571.0,191.8 567.3,195.0 563.7,198.2 560.0,201.3 556.3,204.5 552.7,207.7 549.0,210.8 545.3,214.0 541.6,217.2 538.0,220.3 534.3,223.5 530.6,226.7 527.0,229.8 523.3,233.0 519.6,236.2 515.9,239.3 512.3,242.5 508.6,245.7 504.9,248.8 501.2,252.0 497.6,255.2 493.9,258.3 490.2,261.5 486.6,264.7 482.9,267.8 479.2,271.0 475.5,274.2 471.9,277.3 468.2,280.5 464.5,283.7 460.9,286.8 457.2,290.0 453.5,293.2 449.8,296.3 446.2,299.5 442.5,302.7 438.8,305.8 435.2,309.0 431.5,312.2 427.8,315.3 424.1,318.5 420.5,321.7 416.8,324.8 413.1,328.0 409.5,331.2 405.8,334.3 402.1,337.5 398.4,340.7 394.8,343.8 391.1,347.0 387.4,350.2 383.8,353.3 380.1,356.5 376.4,359.7 372.7,362.8 369.1,366.0 365.4,369.2 361.7,372.3 358.0,375.5 354.4,378.7 350.7,381.8 347.0,385.0 343.4,388.2 339.7,391.3 336.0,394.5 332.3,397.7 328.7,400.8 325.0,404.0 321.3,407.2 317.7,410.3 314.0,413.5 310.3,416.7 306.6,419.8 303.0,423.0 299.3,426.2 295.6,429.3 292.0,432.5 288.3,435.7 284.6,438.8 280.9,442.0 277.3,445.2 273.6,448.3 269.9,451.5 266.2,454.7 262.6,457.8 258.9,461.0 255.2,464.2 251.6,467.3 247.9,470.5 244.2,473.7 240.5,476.8 236.9,480.0" fill="#f4a6a6" opacity="0.45"/>
+<line x1="90.0" y1="480.0" x2="236.9" y2="480.0" stroke="#b03a3a" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="220.6" y1="353.3" x2="383.8" y2="353.3" stroke="#b03a3a" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="310.3" y1="290.0" x2="457.2" y2="290.0" stroke="#b03a3a" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="416.4" y1="226.7" x2="530.6" y2="226.7" stroke="#b03a3a" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="677.5" y1="100.0" x2="677.5" y2="100.0" stroke="#b03a3a" stroke-width="2" stroke-dasharray="4 4"/>
+<polyline points="90.0,480.0 93.0,476.2 96.0,472.4 99.1,468.6 102.2,464.8 105.4,461.0 108.7,457.2 112.0,453.4 115.4,449.6 118.8,445.8 122.3,442.0 125.9,438.2 129.5,434.4 133.2,430.6 136.9,426.8 140.7,423.0 144.5,419.2 148.4,415.4 152.4,411.6 156.4,407.8 160.5,404.0 164.6,400.2 168.8,396.4 173.1,392.6 177.4,388.8 181.8,385.0 186.2,381.2 190.7,377.4 195.3,373.6 199.9,369.8 204.6,366.0 209.3,362.2 214.1,358.4 218.9,354.6 223.8,350.8 228.8,347.0 233.8,343.2 238.9,339.4 244.0,335.6 249.2,331.8 254.5,328.0 259.8,324.2 265.2,320.4 270.6,316.6 276.1,312.8 281.7,309.0 287.3,305.2 293.0,301.4 298.7,297.6 304.5,293.8 310.3,290.0 316.2,286.2 322.2,282.4 328.2,278.6 334.3,274.8 340.4,271.0 346.6,267.2 352.9,263.4 359.2,259.6 365.6,255.8 372.0,252.0 378.5,248.2 385.0,244.4 391.7,240.6 398.3,236.8 405.0,233.0 411.8,229.2 418.7,225.4 425.6,221.6 432.5,217.8 439.6,214.0 446.6,210.2 453.8,206.4 461.0,202.6 468.2,198.8 475.5,195.0 482.9,191.2 490.4,187.4 497.8,183.6 505.4,179.8 513.0,176.0 520.7,172.2 528.4,168.4 536.2,164.6 544.0,160.8 551.9,157.0 559.9,153.2 567.9,149.4 576.0,145.6 584.1,141.8 592.3,138.0 600.6,134.2 608.9,130.4 617.3,126.6 625.7,122.8 634.2,119.0 642.7,115.2 651.3,111.4 660.0,107.6 668.7,103.8 677.5,100.0" fill="none" stroke="#1b7f4b" stroke-width="3"/>
+<polyline points="236.9,480.0 241.3,476.2 245.7,472.4 250.1,468.6 254.5,464.8 258.9,461.0 263.3,457.2 267.7,453.4 272.1,449.6 276.5,445.8 280.9,442.0 285.3,438.2 289.8,434.4 294.2,430.6 298.6,426.8 303.0,423.0 307.4,419.2 311.8,415.4 316.2,411.6 320.6,407.8 325.0,404.0 329.4,400.2 333.8,396.4 338.2,392.6 342.6,388.8 347.0,385.0 351.4,381.2 355.8,377.4 360.2,373.6 364.7,369.8 369.1,366.0 373.5,362.2 377.9,358.4 382.3,354.6 386.7,350.8 391.1,347.0 395.5,343.2 399.9,339.4 404.3,335.6 408.7,331.8 413.1,328.0 417.5,324.2 421.9,320.4 426.3,316.6 430.8,312.8 435.2,309.0 439.6,305.2 444.0,301.4 448.4,297.6 452.8,293.8 457.2,290.0 461.6,286.2 466.0,282.4 470.4,278.6 474.8,274.8 479.2,271.0 483.6,267.2 488.0,263.4 492.4,259.6 496.8,255.8 501.2,252.0 505.7,248.2 510.1,244.4 514.5,240.6 518.9,236.8 523.3,233.0 527.7,229.2 532.1,225.4 536.5,221.6 540.9,217.8 545.3,214.0 549.7,210.2 554.1,206.4 558.5,202.6 562.9,198.8 567.3,195.0 571.8,191.2 576.2,187.4 580.6,183.6 585.0,179.8 589.4,176.0 593.8,172.2 598.2,168.4 602.6,164.6 607.0,160.8 611.4,157.0 615.8,153.2 620.2,149.4 624.6,145.6 629.0,141.8 633.4,138.0 637.8,134.2 642.2,130.4 646.7,126.6 651.1,122.8 655.5,119.0 659.9,115.2 664.3,111.4 668.7,107.6 673.1,103.8 677.5,100.0" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="453.8" y="196.4" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="bold">causal bound</text>
+<text x="289.8" y="452.4" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="bold">positive acceleration</text>
+<text x="101.8" y="145.6" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal">shaded: no common point</text>
+<text x="90.0" y="493.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold">Radiation slice w = 1/3</text>
+<rect x="90.0" y="505.0" width="148.1" height="30.0" fill="#9fd8b4" opacity="1.0"/>
+<text x="164.1" y="552.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">causal</text>
+<rect x="238.1" y="505.0" width="185.2" height="30.0" fill="#f2c14e" opacity="1.0"/>
+<text x="330.7" y="552.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">c_s^2 &lt; 0</text>
+<rect x="423.3" y="505.0" width="111.1" height="30.0" fill="#e08a3c" opacity="1.0"/>
+<text x="478.9" y="552.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">bounce region</text>
+<rect x="534.4" y="505.0" width="222.2" height="30.0" fill="#d96b6b" opacity="1.0"/>
+<text x="645.6" y="552.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">W &lt; 0</text>
+<rect x="756.7" y="505.0" width="133.3" height="30.0" fill="#bdbdbd" opacity="1.0"/>
+<text x="823.3" y="552.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">WEC violation</text>
+<line x1="238.1" y1="500.0" x2="238.1" y2="540.0" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="238.1" y="497.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">2/9</text>
+<line x1="423.3" y1="500.0" x2="423.3" y2="540.0" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="423.3" y="497.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">1/2</text>
+<line x1="534.4" y1="500.0" x2="534.4" y2="540.0" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="534.4" y="497.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">2/3</text>
+<line x1="756.7" y1="500.0" x2="756.7" y2="540.0" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="756.7" y="497.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">1</text>
+<text x="312.2" y="577.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal">x = q / rho</text>
+<text x="90.0" y="577.0" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal">Positive acceleration first appears at x &gt; 1/2, after the causal bound x &lt;= 2/9.</text>
+</svg>
