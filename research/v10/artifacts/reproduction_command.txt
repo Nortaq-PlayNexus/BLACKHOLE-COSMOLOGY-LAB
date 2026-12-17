@@ -1,0 +1,4 @@
+python research/v10/verification/independent_phase10_audit.py --output research/v10/artifacts/independent_phase10_audit.json
+python research/v10/engine/retrospective_calculations.py --output-dir research/v10/artifacts
+python research/v10/validation/run_phase10_validation.py --output-dir research/v10/artifacts
+python -m pytest research/v10/tests -q

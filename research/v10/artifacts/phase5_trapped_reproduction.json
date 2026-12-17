@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "chi_negative_count": 22,
+      "file": "v5_exp_012.csv",
+      "maximum_chi_recalculation_error": 0.0,
+      "maximum_null_expansion_recalculation_error": 0.0,
+      "minimum_chi": -0.046199950192132994,
+      "row_count": 401,
+      "trapped_point_count": 22
+    },
+    {
+      "chi_negative_count": 22,
+      "file": "v5_exp_013.csv",
+      "maximum_chi_recalculation_error": 0.0,
+      "maximum_null_expansion_recalculation_error": 0.0,
+      "minimum_chi": -0.046199950192132994,
+      "row_count": 401,
+      "trapped_point_count": 22
+    }
+  ],
+  "experiment_id": "V10-007",
+  "historical_counts": {
+    "minimum_chi": -0.046199950192132994,
+    "trapped_point_count": 22
+  },
+  "interpretation": "This confirms a local trapped region on a finite initial slice under the declared closure. It does not establish a black hole, a horizon, a collapse, or a bounce.",
+  "status": "CONFIRMED"
+}

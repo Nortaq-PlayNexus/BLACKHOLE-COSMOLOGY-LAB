@@ -1,0 +1,22 @@
+{
+  "coefficient_ratio_for_same_number_density": 18,
+  "copying_dirac_pressure_into_weyssenhoff_closure_residual": "6*H*q_D",
+  "dirac": {
+    "alpha": "9*kappa*(hbar*c)^2/16",
+    "p_eff": "p+q_D",
+    "q_D": "alpha_D*n_f^2",
+    "rho_eff": "rho-q_D",
+    "source": "Pop\u0142awski arXiv:1111.4595v2 Eq. (10); Cubero-Pop\u0142awski arXiv:1906.11824v1 Eqs. (4)-(7)"
+  },
+  "experiment_id": "V10-006",
+  "pressure_signs_differ": true,
+  "same_conservation_law": false,
+  "verdict": "The coefficients are related by 18 only when the number-density normalizations are identified. The pressure signs and conservation laws differ, so the branches are not interchangeable.",
+  "weyssenhoff": {
+    "alpha": "kappa*(hbar*c)^2/32",
+    "p_eff": "p-q",
+    "q": "alpha*n_f^2",
+    "rho_eff": "rho-q",
+    "source": "Pop\u0142awski arXiv:1410.3881v2 Sec. 3 Eq. (9)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "analytic_bounce_scale_factor": 0.2,
+  "crossings_before_bounce": {
+    "W_zero_2_over_3": {
+      "a": 0.2449489742783211,
+      "analytic_a": 0.24494897427831783,
+      "region": "principal_symbol_degenerate",
+      "sound_speed_squared": null,
+      "time": 0.17456316297136648,
+      "x": 0.6666666666666666
+    },
+    "acceleration_threshold_1_over_2": {
+      "a": 0.28284271247461906,
+      "analytic_a": 0.282842712474619,
+      "region": "gradient_instability",
+      "sound_speed_squared": -1.6666666666666672,
+      "time": 0.16923507106792401,
+      "x": 0.5
+    },
+    "causal_bound_2_over_9": {
+      "a": 0.4242640687119286,
+      "analytic_a": 0.42426406871192857,
+      "region": "causal",
+      "sound_speed_squared": 0.0,
+      "time": 0.14810900550623332,
+      "x": 0.2222222222222222
+    }
+  },
+  "experiment_id": "V10-001/V10-004",
+  "historical_bounce_scale_factor": 0.2,
+  "historical_bounce_time": 0.1850973096640289,
+  "interpretation": "The historical flat turning point is reproduced, but it occurs at x=1, after the trajectory has crossed the causal bound x=2/9, the acceleration threshold x=1/2, and the singular locus W=0. Numerical integrability does not make the trajectory physically admissible.",
+  "maximum_constraint_residual": 6.609290892356512e-10,
+  "model": "flat homogeneous random-spin radiation ODE",
+  "numerical_bounce_scale_factor": 0.20000000000002513,
+  "numerical_bounce_time": 0.18509730966226573,
+  "numerical_bounce_velocity": 1.021405182655144e-14,
+  "parameters": {
+    "H0": -2.8359261614488256,
+    "a0": 1.0,
+    "kappa": 25.132741228718345,
+    "q0": 0.04,
+    "rho0": 1.0,
+    "w": 0.3333333333333333
+  },
+  "scale_factor_error": 2.5118795932144167e-14,
+  "time_error": -1.7631729409828267e-12
+}

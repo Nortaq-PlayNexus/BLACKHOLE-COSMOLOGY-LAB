@@ -1,0 +1,75 @@
+{
+  "experiment_id": "V10-009",
+  "interpretation": "For w>=0 the Dirac spin correction makes the acceleration coefficient positive, so there is no positive-acceleration turn. Negative-w windows are exotic and lack a derived thermodynamic closure.",
+  "rows": [
+    {
+      "acceleration_negative_requires_x_D_below": -0.5,
+      "causal_interval_x_D": [
+        0.0,
+        0.5
+      ],
+      "exotic_window": false,
+      "positive_acceleration_window": null,
+      "regular_bounce_established": false,
+      "w": 0.0
+    },
+    {
+      "acceleration_negative_requires_x_D_below": -1.0,
+      "causal_interval_x_D": [
+        0.0,
+        0.33333333333333337
+      ],
+      "exotic_window": false,
+      "positive_acceleration_window": null,
+      "regular_bounce_established": false,
+      "w": 0.3333333333333333
+    },
+    {
+      "acceleration_negative_requires_x_D_below": -1.25,
+      "causal_interval_x_D": [
+        0.0,
+        0.25
+      ],
+      "exotic_window": false,
+      "positive_acceleration_window": null,
+      "regular_bounce_established": false,
+      "w": 0.5
+    },
+    {
+      "acceleration_negative_requires_x_D_below": -2.0,
+      "causal_interval_x_D": [
+        0.0,
+        0.0
+      ],
+      "exotic_window": false,
+      "positive_acceleration_window": null,
+      "regular_bounce_established": false,
+      "w": 1.0
+    },
+    {
+      "acceleration_negative_requires_x_D_below": 0.25,
+      "causal_interval_x_D": [
+        0.25,
+        0.75
+      ],
+      "exotic_window": false,
+      "positive_acceleration_window": null,
+      "regular_bounce_established": false,
+      "w": -0.5
+    },
+    {
+      "acceleration_negative_requires_x_D_below": 0.3999999999999999,
+      "causal_interval_x_D": [
+        0.3,
+        0.8
+      ],
+      "exotic_window": true,
+      "positive_acceleration_window": [
+        0.3,
+        0.3999999999999999
+      ],
+      "regular_bounce_established": false,
+      "w": -0.6
+    }
+  ]
+}

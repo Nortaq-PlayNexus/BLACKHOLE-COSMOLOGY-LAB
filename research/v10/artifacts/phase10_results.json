@@ -1,0 +1,124 @@
+{
+  "branch": "research/full-retrospective-audit-v10",
+  "claims": {
+    "alternative_physically_defensible_bounce_established": false,
+    "baby_universe_established": false,
+    "dirac_regular_bounce_for_nonnegative_w": false,
+    "energy_condition_obstruction": false,
+    "phase4_closed_lower_turn_x_at_least_one_half": true,
+    "phase4_flat_bounce_causal": false,
+    "phase4_flat_bounce_reproduced": true,
+    "phase5_trapped_initial_slice_reproduced": true,
+    "phase5_trapped_slice_is_black_hole": false,
+    "phase9_causal_bound_is_full_ec_causality": false,
+    "phase9_causal_bound_reconstructed": true,
+    "threshold_overlap_for_0<=w<1": false,
+    "weyssenhoff_dirac_branches_interchangeable": false
+  },
+  "corrections_and_qualifications": [
+    "The a_b=0.2 historical example is the flat Phase 3 reduced ODE, not the closed Phase 4 turning point; the closed lower turn has x>=1/2.",
+    "The Phase 9 causal bound is a reduced matter-block hyperbolicity/subluminality condition, not a full Einstein-Cartan causality theorem.",
+    "The Phase 7/8 alternate title for arXiv:1410.3881v2 is not confirmed by the inspected source.",
+    "The Phase 6 covariant audit is hash-order sensitive in SymPy; PYTHONHASHSEED=0 completes it, while an unseeded run was terminated after a long factorization.",
+    "The Phase 5 trapped slice is local initial data, not a black hole or event horizon."
+  ],
+  "decision": "B",
+  "decision_name": "CONFIRMED WITH QUALIFICATIONS",
+  "engine_summary": {
+    "W_zero_crossing_scale_factor": 0.2449489742783211,
+    "acceleration_crossing_scale_factor": 0.28284271247461906,
+    "causal_crossing_scale_factor": 0.4242640687119286,
+    "closed_lower_turn_x": 0.995202334109244,
+    "closed_lower_turn_x_minus_half": 0.49520233410924397,
+    "dirac_rows": 6,
+    "energy_rows": 7,
+    "flat_bounce_reproduced": true,
+    "flat_bounce_scale_factor": 0.20000000000002513,
+    "flat_bounce_time": 0.18509730966226573,
+    "phase": 10,
+    "phase5_min_chi": [
+      -0.046199950192132994,
+      -0.046199950192132994
+    ],
+    "phase5_status": "CONFIRMED",
+    "phase5_trapped_counts": [
+      22,
+      22
+    ],
+    "solver_implemented": false,
+    "spin_branches_interchangeable": false,
+    "threshold_rows": 5,
+    "trajectory_scope": "audit of the historical homogeneous ODE only; no collapse solver"
+  },
+  "environment": {
+    "pip_check_output": "transformers 4.57.6 has requirement huggingface-hub<1.0,>=0.34.0, but you have huggingface-hub 1.33.0.",
+    "pip_check_returncode": 1,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "experiments": {
+    "evidence_classification_counts": {
+      "CONFIRMED": 3,
+      "CONFIRMED WITH QUALIFICATIONS": 5,
+      "UNRESOLVED": 2
+    },
+    "experiment_count": 10,
+    "path": "research/v10/experiments/phase10_experiment_register.json"
+  },
+  "independent_audit": {
+    "check_count": 25,
+    "failed_checks": [],
+    "scope": "symbolic EC FLRW constraint, spin branches, reduced principal symbol, causal/bounce comparison, closed-turn algebra, energy conditions, null expansions, center and local curvature",
+    "status": "PASS"
+  },
+  "phase": 10,
+  "preservation": {
+    "phase8_manifest": {
+      "file_count": 31,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v8\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "phase9_manifest": {
+      "file_count": 35,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v9\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "protected_manifests": [
+      {
+        "committed_at_start_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c",
+        "comparison": "git blob identity (line-ending filters applied)",
+        "path": "research/v8/artifacts/sha256_manifest.json",
+        "unchanged_since_start": true,
+        "working_tree_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c"
+      },
+      {
+        "committed_at_start_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491",
+        "comparison": "git blob identity (line-ending filters applied)",
+        "path": "research/v9/artifacts/sha256_manifest.json",
+        "unchanged_since_start": true,
+        "working_tree_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491"
+      }
+    ],
+    "starting_head": "b4ee633",
+    "status": "PASS",
+    "tracked_diff_outside_research_v10": [],
+    "untracked_or_modified_outside_research_v10_and_zenodo": [],
+    "zenodo_byte_preservation": {
+      "file_count": 14,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\phase7_zenodo_pre_hashes.json",
+      "status": "PASS"
+    }
+  },
+  "reproduction": {
+    "audit": "python research/v10/verification/independent_phase10_audit.py --output research/v10/artifacts/independent_phase10_audit.json",
+    "engine": "python research/v10/engine/retrospective_calculations.py --output-dir research/v10/artifacts",
+    "tests": "python -m pytest research/v10/tests -q",
+    "validation": "python research/v10/validation/run_phase10_validation.py --output-dir research/v10/artifacts"
+  },
+  "solver_implemented": false,
+  "starting_head": "b4ee633",
+  "trajectory_scope": "audit of the historical homogeneous ODE only; no collapse solver"
+}

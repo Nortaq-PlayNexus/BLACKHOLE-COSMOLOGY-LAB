@@ -1,0 +1,171 @@
+{
+  "audit_id": "V10-INDEPENDENT-SYMBOLIC-001",
+  "checks": {
+    "acceleration_identity_from_constraint_and_conservation": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "acoustic_speed_and_reality_bound": {
+      "note": "with W>0, c_s^2>=0 is equivalent to q<=w*(1+w)*rho/2",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "branch_pressure_signs_are_distinct": {
+      "note": "Weyssenhoff p_eff=p-q; Dirac p_eff=p+q_D",
+      "pass": true,
+      "residual": [
+        "-c**2*hbar**2*kappa*n_f**2/32 + p",
+        "9*c**2*hbar**2*kappa*n_f**2/16 + p"
+      ],
+      "status": "PASS"
+    },
+    "causal_bound_is_stricter_than_nec_and_sec": {
+      "pass": true,
+      "residual": [
+        "-w*(w + 1)/2 + w/2 + 1/2",
+        "-w*(w + 1)/2 + 3*w/4 + 1/4"
+      ],
+      "status": "PASS"
+    },
+    "center_transverse_expansion": {
+      "note": "a regular central turn needs R1>0 and R1_dot=0",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "chi_is_not_sufficient_for_future_trapped": {
+      "note": "a past-trapped sphere can also have chi<0",
+      "pass": true,
+      "residual": [
+        "6/R",
+        "2/R",
+        "-3"
+      ],
+      "status": "PASS"
+    },
+    "closed_turn_acceleration_at_lower_root": {
+      "note": "for radiation a_ddot/a=(kappa/3)*rho*(2x-1)>=0 at the lower root",
+      "pass": true,
+      "residual": "-1 + 2*B/(A*(A/2 - sqrt(A**2 - 4*B)/2)) - sqrt(A**2 - 4*B)/A",
+      "status": "PASS"
+    },
+    "closed_turn_lower_root_has_x_at_least_one_half": {
+      "note": "using y_+*y_-=B; the lower turning point has x>=1/2",
+      "pass": true,
+      "residual": "-1/2 + B/(A*(A/2 - sqrt(A**2 - 4*B)/2)) - sqrt(A**2 - 4*B)/(2*A)",
+      "status": "PASS"
+    },
+    "contraction_scaling": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "dirac_acceleration_coefficient_positive": {
+      "note": "a_ddot/a=-(kappa/6)*rho*coefficient, so a_ddot<0 for w>=0 and q_D>=0",
+      "pass": true,
+      "residual": "3*w + 2*x_D + 1",
+      "status": "PASS"
+    },
+    "dirac_principal_determinant": {
+      "pass": true,
+      "residual": "lambda*(w + 1)*(-lambda**2*rho + 2*q_D + rho*w) - lambda*(-lambda**2*rho*(w + 1) + (2*q_D + rho*w)*(w + 1))",
+      "status": "PASS"
+    },
+    "dirac_sound_speed": {
+      "pass": true,
+      "residual": "2*q_D/rho + w - (2*q_D + rho*w)/rho",
+      "status": "PASS"
+    },
+    "dirac_to_weyssenhoff_coefficient_ratio": {
+      "note": "the ratio is 18 only for the same n_f; the branches are not interchangeable",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "energy_condition_boundaries": {
+      "pass": true,
+      "residual": [
+        "0",
+        "rho*(1/2 - w/2) + rho*(w/2 - 1/2)",
+        "rho*(3/4 - 3*w/4) + 3*rho*(w/4 - 1/4)",
+        "-rho*(1 - w) + rho*(1 - x) - rho*(w - x)"
+      ],
+      "status": "PASS"
+    },
+    "flrw_Gtt_from_metric": {
+      "pass": true,
+      "residual": "-3*k/a(t)**2 + 3*(k*N(t)**2 + Derivative(a(t), t)**2)/(N(t)**2*a(t)**2) - 3*Derivative(a(t), t)**2/(N(t)**2*a(t)**2)",
+      "status": "PASS"
+    },
+    "flrw_curvature_at_turn": {
+      "pass": true,
+      "residual": [
+        "0",
+        "-4*kappa**2*rho_eff**2/3 - kappa**2*(3*p_eff + rho_eff)**2/3 + kappa**2*(4*rho_eff**2 + (3*p_eff + rho_eff)**2)/3"
+      ],
+      "status": "PASS"
+    },
+    "matter_principal_determinant": {
+      "pass": true,
+      "residual": "-lambda*(-2*alpha*n_f**2 + lambda**2*(2*alpha*n_f**2 - rho*(w + 1)) + rho*w*(w + 1)) + lambda*(2*alpha*lambda**2*n_f**2 - 2*alpha*n_f**2 - lambda**2*rho*w - lambda**2*rho + rho*w**2 + rho*w)",
+      "status": "PASS"
+    },
+    "no_strict_overlap_on_unit_w_interval": {
+      "pass": true,
+      "residual": "Interval.Ropen(0, 1)",
+      "status": "PASS"
+    },
+    "null_expansion_product_identity": {
+      "note": "chi<0 makes both expansions share a sign; future-trapped also requires both negative",
+      "pass": true,
+      "residual": "(-2*U + 2*V)*(2*U + 2*V)/R**2 + (4*U**2 - 4*V**2)/R**2",
+      "status": "PASS"
+    },
+    "selected_effective_continuity": {
+      "pass": true,
+      "residual": "Theta*c**2*hbar**2*kappa*n_f**2/16 + Theta*rho*(-w - 1) + Theta*(-c**2*hbar**2*kappa*n_f**2/16 + rho*(w + 1))",
+      "status": "PASS"
+    },
+    "selected_weyssenhoff_coefficient": {
+      "note": "s^2=(hbar*c*n_f)^2/8 and q=kappa*s^2/4 give q=kappa*(hbar*c)^2*n_f^2/32",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "sound_speed_at_acceleration_threshold": {
+      "note": "for w<1 the threshold has c_s^2=-(1+2w)",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "sound_speed_at_flat_turn": {
+      "note": "at rho_eff=0, W=(w-1)rho<0 and c_s^2=w+2",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "subluminality_condition": {
+      "note": "with W>0, c_s^2<=1 is equivalent to w<=1, independent of q",
+      "pass": true,
+      "residual": "rho*w*(w + 1) - rho*(w - 1)*(w + 1) - rho*(w + 1)",
+      "status": "PASS"
+    },
+    "threshold_gap_identity": {
+      "pass": true,
+      "residual": "-w*(w + 1)/2 + 3*w/4 - (1 - w)*(2*w + 1)/4 + 1/4",
+      "status": "PASS"
+    }
+  },
+  "failed_checks": [],
+  "imports_historical_research": false,
+  "independent": true,
+  "interpretation": "The audited identities pass. The audit does not establish a dynamical collapse, a regular bounce, or a baby universe.",
+  "phase": 10,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "scope": "symbolic EC FLRW constraint, spin branches, reduced principal symbol, causal/bounce comparison, closed-turn algebra, energy conditions, null expansions, center and local curvature",
+  "solver_implemented": false,
+  "status": "PASS"
+}

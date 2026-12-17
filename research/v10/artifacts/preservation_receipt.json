@@ -1,0 +1,40 @@
+{
+  "phase8_manifest": {
+    "file_count": 31,
+    "hash_failures": [],
+    "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v8\\artifacts\\sha256_manifest.json",
+    "status": "PASS"
+  },
+  "phase9_manifest": {
+    "file_count": 35,
+    "hash_failures": [],
+    "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v9\\artifacts\\sha256_manifest.json",
+    "status": "PASS"
+  },
+  "protected_manifests": [
+    {
+      "committed_at_start_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c",
+      "comparison": "git blob identity (line-ending filters applied)",
+      "path": "research/v8/artifacts/sha256_manifest.json",
+      "unchanged_since_start": true,
+      "working_tree_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c"
+    },
+    {
+      "committed_at_start_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491",
+      "comparison": "git blob identity (line-ending filters applied)",
+      "path": "research/v9/artifacts/sha256_manifest.json",
+      "unchanged_since_start": true,
+      "working_tree_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491"
+    }
+  ],
+  "starting_head": "b4ee633",
+  "status": "PASS",
+  "tracked_diff_outside_research_v10": [],
+  "untracked_or_modified_outside_research_v10_and_zenodo": [],
+  "zenodo_byte_preservation": {
+    "file_count": 14,
+    "hash_failures": [],
+    "path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\phase7_zenodo_pre_hashes.json",
+    "status": "PASS"
+  }
+}

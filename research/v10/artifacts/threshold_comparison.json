@@ -1,0 +1,56 @@
+{
+  "experiment_id": "V10-003",
+  "interpretation": "The intervals are disjoint for 0<=w<1; at w=1 they meet only where W=0 and the acoustic speed is undefined.",
+  "radiation": {
+    "acceleration_threshold": 0.5,
+    "causal_bound": 0.2222222222222222,
+    "gap": 0.2777777777777778
+  },
+  "rows": [
+    {
+      "acceleration_threshold": 0.25,
+      "causal_bound": 0.0,
+      "gap": 0.25,
+      "sound_speed_squared_at_threshold": -1.0,
+      "strict_overlap": false,
+      "w": 0.0,
+      "x_scaling_exponent": -3.0
+    },
+    {
+      "acceleration_threshold": 0.5,
+      "causal_bound": 0.2222222222222222,
+      "gap": 0.2777777777777778,
+      "sound_speed_squared_at_threshold": -1.6666666666666665,
+      "strict_overlap": false,
+      "w": 0.3333333333333333,
+      "x_scaling_exponent": -2.0
+    },
+    {
+      "acceleration_threshold": 0.625,
+      "causal_bound": 0.375,
+      "gap": 0.25,
+      "sound_speed_squared_at_threshold": -2.0,
+      "strict_overlap": false,
+      "w": 0.5,
+      "x_scaling_exponent": -1.5
+    },
+    {
+      "acceleration_threshold": 0.75,
+      "causal_bound": 0.5555555555555555,
+      "gap": 0.19444444444444453,
+      "sound_speed_squared_at_threshold": -2.333333333333333,
+      "strict_overlap": false,
+      "w": 0.6666666666666666,
+      "x_scaling_exponent": -1.0
+    },
+    {
+      "acceleration_threshold": 1.0,
+      "causal_bound": 1.0,
+      "gap": 0.0,
+      "sound_speed_squared_at_threshold": null,
+      "strict_overlap": false,
+      "w": 1.0,
+      "x_scaling_exponent": -0.0
+    }
+  ]
+}

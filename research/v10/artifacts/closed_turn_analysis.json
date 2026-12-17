@@ -1,0 +1,17 @@
+{
+  "A": 8.377580409572781,
+  "B": 0.33510321638291124,
+  "a_lower_turn": 0.20048149983994584,
+  "a_upper_turn": 2.887453476299611,
+  "discriminant": 8.297194746016633,
+  "experiment_id": "V10-001-closed",
+  "identity_x_lower_equals_y_upper_over_A": 0.0,
+  "identity_x_lower_minus_one_half": 0.49520233410924397,
+  "interpretation": "The lower closed turning point always has x>=1/2. For radiation the Phase 9 causal bound is x<=2/9, so the closed turn is never causal in the reduced matter block.",
+  "lower_turn_acceleration_positive": true,
+  "sound_speed_squared_at_lower_turn": 2.3528042416342085,
+  "x_at_lower_turn": 0.995202334109244,
+  "x_at_upper_turn": 0.004797665890756142,
+  "y_lower": 0.0401928317780742,
+  "y_upper": 8.337387577794708
+}

@@ -1,0 +1,98 @@
+{
+  "experiment_id": "V10-005",
+  "interpretation": "At x=2/9 every standard energy condition holds, but c_s^2=0 and beyond it becomes negative. Energy-condition satisfaction is not hyperbolicity.",
+  "rows": [
+    {
+      "W_over_rho": 1.3333333333333333,
+      "dominant": true,
+      "null": true,
+      "p_eff_over_rho": 0.3333333333333333,
+      "region": "causal",
+      "rho_eff_over_rho": 1.0,
+      "sound_speed_squared": 0.3333333333333333,
+      "strong": true,
+      "strong_value": 2.0,
+      "weak": true,
+      "x": 0.0
+    },
+    {
+      "W_over_rho": 0.8888888888888888,
+      "dominant": true,
+      "null": true,
+      "p_eff_over_rho": 0.1111111111111111,
+      "region": "causal",
+      "rho_eff_over_rho": 0.7777777777777778,
+      "sound_speed_squared": 0.0,
+      "strong": true,
+      "strong_value": 1.1111111111111112,
+      "weak": true,
+      "x": 0.2222222222222222
+    },
+    {
+      "W_over_rho": 0.6666666666666667,
+      "dominant": true,
+      "null": true,
+      "p_eff_over_rho": 0.0,
+      "region": "gradient_instability",
+      "rho_eff_over_rho": 0.6666666666666667,
+      "sound_speed_squared": -0.3333333333333333,
+      "strong": true,
+      "strong_value": 0.6666666666666667,
+      "weak": true,
+      "x": 0.3333333333333333
+    },
+    {
+      "W_over_rho": 0.3333333333333333,
+      "dominant": true,
+      "null": true,
+      "p_eff_over_rho": -0.16666666666666669,
+      "region": "gradient_instability",
+      "rho_eff_over_rho": 0.5,
+      "sound_speed_squared": -1.6666666666666672,
+      "strong": true,
+      "strong_value": 0.0,
+      "weak": true,
+      "x": 0.5
+    },
+    {
+      "W_over_rho": 5.551115123125783e-17,
+      "dominant": true,
+      "null": true,
+      "p_eff_over_rho": -0.3333333333333333,
+      "region": "principal_symbol_degenerate",
+      "rho_eff_over_rho": 0.33333333333333337,
+      "sound_speed_squared": null,
+      "strong": false,
+      "strong_value": -0.6666666666666666,
+      "weak": true,
+      "x": 0.6666666666666666
+    },
+    {
+      "W_over_rho": -0.6666666666666667,
+      "dominant": false,
+      "null": false,
+      "p_eff_over_rho": -0.6666666666666667,
+      "region": "ghost_acausal",
+      "rho_eff_over_rho": 0.0,
+      "sound_speed_squared": 2.333333333333333,
+      "strong": false,
+      "strong_value": -2.0,
+      "weak": true,
+      "x": 1.0
+    },
+    {
+      "W_over_rho": -1.0666666666666667,
+      "dominant": false,
+      "null": false,
+      "p_eff_over_rho": -0.8666666666666667,
+      "region": "ghost_acausal",
+      "rho_eff_over_rho": -0.19999999999999996,
+      "sound_speed_squared": 1.8333333333333333,
+      "strong": false,
+      "strong_value": -2.8,
+      "weak": false,
+      "x": 1.2
+    }
+  ],
+  "w": 0.3333333333333333
+}

@@ -1,0 +1,26 @@
+{
+  "W_zero_crossing_scale_factor": 0.2449489742783211,
+  "acceleration_crossing_scale_factor": 0.28284271247461906,
+  "causal_crossing_scale_factor": 0.4242640687119286,
+  "closed_lower_turn_x": 0.995202334109244,
+  "closed_lower_turn_x_minus_half": 0.49520233410924397,
+  "dirac_rows": 6,
+  "energy_rows": 7,
+  "flat_bounce_reproduced": true,
+  "flat_bounce_scale_factor": 0.20000000000002513,
+  "flat_bounce_time": 0.18509730966226573,
+  "phase": 10,
+  "phase5_min_chi": [
+    -0.046199950192132994,
+    -0.046199950192132994
+  ],
+  "phase5_status": "CONFIRMED",
+  "phase5_trapped_counts": [
+    22,
+    22
+  ],
+  "solver_implemented": false,
+  "spin_branches_interchangeable": false,
+  "threshold_rows": 5,
+  "trajectory_scope": "audit of the historical homogeneous ODE only; no collapse solver"
+}

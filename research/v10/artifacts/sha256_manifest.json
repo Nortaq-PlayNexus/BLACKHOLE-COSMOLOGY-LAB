@@ -1,0 +1,228 @@
+{
+  "algorithm": "sha256",
+  "file_count": 44,
+  "files": [
+    {
+      "bytes": 4176,
+      "path": "research/v10/00_PHASE10_SCOPE_AND_INITIAL_STATE.md",
+      "sha256": "2188b6f2c70f0bd38750c22e09803bbd77476c9cb8b66d61afe1a92aab5c0685"
+    },
+    {
+      "bytes": 9293,
+      "path": "research/v10/01_COMPLETE_PHASE_CHRONOLOGY.md",
+      "sha256": "3cd35feee9524cdd74e2b354a5b81e983cdc5d0f0a0ae56bbe14506babb90f20"
+    },
+    {
+      "bytes": 5801,
+      "path": "research/v10/02_FUNDAMENTAL_EC_EQUATION_AUDIT.md",
+      "sha256": "edc31c4856b6e0a2ff0351d3c8d7d280e01d657ca53765b55682f58f8affa335"
+    },
+    {
+      "bytes": 5636,
+      "path": "research/v10/03_PHASE4_BOUNCE_RECONSTRUCTION.md",
+      "sha256": "fb92926f9acc5bd6f6045232e2bc6b96c9ada7e966da2b0f901dabf6bf0a2aa7"
+    },
+    {
+      "bytes": 5457,
+      "path": "research/v10/04_PHASE9_CAUSAL_BOUND_RECONSTRUCTION.md",
+      "sha256": "4806b14ad39ade5f88237d9d5039e5869f128274ad00fb58a7bacde22a38b31c"
+    },
+    {
+      "bytes": 6113,
+      "path": "research/v10/05_BOUNCE_CAUSALITY_COMPATIBILITY.md",
+      "sha256": "212f90193e240c043ca740e3746e4f236f8c83e75db3fb043d49930ed49f17aa"
+    },
+    {
+      "bytes": 4710,
+      "path": "research/v10/06_ENERGY_CONDITION_AND_STABILITY_AUDIT.md",
+      "sha256": "a00550ebc7ba03dc654579021279a08f4dafed6dedb29a2ebf73f01c8ad2eb8d"
+    },
+    {
+      "bytes": 5180,
+      "path": "research/v10/07_INHOMOGENEOUS_COLLAPSE_REASSESSMENT.md",
+      "sha256": "7fd736a2735c69e77f87044b30607ded20efea1794b0c51321b7e17a1ea1d44d"
+    },
+    {
+      "bytes": 6170,
+      "path": "research/v10/08_SPIN_MODEL_COMPARISON.md",
+      "sha256": "fed9602553205e3e8210fa3c994cacd5c875e530e08aaf10769820c64acb1da9"
+    },
+    {
+      "bytes": 6190,
+      "path": "research/v10/09_NUMERICAL_AND_SOFTWARE_AUDIT.md",
+      "sha256": "59ecf37cdc03e7f2342df8db6c8cbccb1b91397205ddd3a306815c50c9f92b37"
+    },
+    {
+      "bytes": 6651,
+      "path": "research/v10/10_OVERLOOKED_FINDINGS_AND_NEW_LEADS.md",
+      "sha256": "9afa06803dca596cd490bd657e79a74275c24bf25acb89990638efe61a1719b4"
+    },
+    {
+      "bytes": 4232,
+      "path": "research/v10/11_INDEPENDENT_VALIDATION_REPORT.md",
+      "sha256": "9ede13d67fda29e3a8a973de91fe7e5189ad8c385505bb10fbdff3d4756df963"
+    },
+    {
+      "bytes": 8979,
+      "path": "research/v10/12_FINAL_PHASE10_DECISION.md",
+      "sha256": "a1bcef385e9e9e581c4cf03c921f13ac6ab7cb124477f6d5d8bddbc30622c219"
+    },
+    {
+      "bytes": 4400,
+      "path": "research/v10/13_LIMITATIONS_AND_RECOMMENDED_NEXT_RESEARCH.md",
+      "sha256": "a96fd7706ce85500530f747eb81d5a5e973283862361f52b5d00227c23fe5ca7"
+    },
+    {
+      "bytes": 67,
+      "path": "research/v10/__init__.py",
+      "sha256": "80c4174a618aee92bcda5a053f50e1c8bb720d267255bf983102e014a6d9acd7"
+    },
+    {
+      "bytes": 769,
+      "path": "research/v10/artifacts/closed_turn_analysis.json",
+      "sha256": "518368de36c544d1664eddabc47fe8334bddb71322e20c59950515a90f093a0e"
+    },
+    {
+      "bytes": 2033,
+      "path": "research/v10/artifacts/dirac_branch_audit.json",
+      "sha256": "e29a695be50cbf57fcf1c2a2fc180c2173d08ed7d04a9056ca2b3ac8d031f8c6"
+    },
+    {
+      "bytes": 2852,
+      "path": "research/v10/artifacts/energy_condition_table.json",
+      "sha256": "ebe57cd4578cd3a8577f244cb3b1dd9c16d0bb6ae5c90f4071757673dd055433"
+    },
+    {
+      "bytes": 5998,
+      "path": "research/v10/artifacts/independent_phase10_audit.json",
+      "sha256": "b004f579209db0c277abe42c73f0711ba24113d69f5921bd203bebb2fd1edc0f"
+    },
+    {
+      "bytes": 5521,
+      "path": "research/v10/artifacts/phase10_results.json",
+      "sha256": "8fad2ab8d208d93c37f340771bc79a9ce47a4e6a16b732f72546f5c3eaefaa4e"
+    },
+    {
+      "bytes": 106536,
+      "path": "research/v10/artifacts/phase4_trajectory.csv",
+      "sha256": "8053e4d28002dbf8fc42b04960908f2b2ba4e82f9bb7186719289e0e6075a693"
+    },
+    {
+      "bytes": 1809,
+      "path": "research/v10/artifacts/phase4_trajectory_summary.json",
+      "sha256": "9b319c1b9ab4e2f520075c09220463ac2f199aeca179e89dd4786bd3e8a7fe4a"
+    },
+    {
+      "bytes": 952,
+      "path": "research/v10/artifacts/phase5_trapped_reproduction.json",
+      "sha256": "9ad597d5616cd46f8714a1a266e85ebbc24232999009740738dd2a8ee905e1fe"
+    },
+    {
+      "bytes": 1498,
+      "path": "research/v10/artifacts/preservation_receipt.json",
+      "sha256": "53b1a7fdc43b1e1daa0e1fc9fa012c905715e738e8dd921f51249405a761c4c3"
+    },
+    {
+      "bytes": 354,
+      "path": "research/v10/artifacts/reproduction_command.txt",
+      "sha256": "d783935901488f31ba23d4af228e6dd32f7152c830c30c6c56ae3728dac6dbe8"
+    },
+    {
+      "bytes": 828,
+      "path": "research/v10/artifacts/retrospective_summary.json",
+      "sha256": "b007bc53d29782c8ef88736ea1226bee55269e580e8d80e386819c9c17ddbdd0"
+    },
+    {
+      "bytes": 598,
+      "path": "research/v10/artifacts/software_environment.json",
+      "sha256": "a118c6cc8f5b2b16c98a0644cd0b86c5c0300f09a91a569da50500c298d6c552"
+    },
+    {
+      "bytes": 12517,
+      "path": "research/v10/artifacts/source_bibliography.json",
+      "sha256": "715724c88b96c0bcc0680ae53e5b3e2330dcf61f2921097977d286d1f5540c80"
+    },
+    {
+      "bytes": 884,
+      "path": "research/v10/artifacts/spin_branch_reconciliation.json",
+      "sha256": "251595bf577d68cc115487b40870ce78bd2a764e173fc5f38531fa0137be82d3"
+    },
+    {
+      "bytes": 1606,
+      "path": "research/v10/artifacts/threshold_comparison.json",
+      "sha256": "29209a9e97debdbcaf82d7b8c32d62f3ca0b29c7633e3940b49a81ace1ea9e24"
+    },
+    {
+      "bytes": 55,
+      "path": "research/v10/engine/__init__.py",
+      "sha256": "c9f028cce59e7d8e8a971ae1f08855d892971a00d7e7d757b9a3a003c0228cee"
+    },
+    {
+      "bytes": 643,
+      "path": "research/v10/engine/README.md",
+      "sha256": "caaf778130b943fd1ff9164f1e8c3adbd8be46cc27b9fc808a23fbc7b24f1f13"
+    },
+    {
+      "bytes": 17913,
+      "path": "research/v10/engine/retrospective_calculations.py",
+      "sha256": "d2233955f4e0cdc1b5f98da01aafd06ea713206b00b9a406a1b2fb1e74bc6958"
+    },
+    {
+      "bytes": 12367,
+      "path": "research/v10/experiments/phase10_experiment_register.json",
+      "sha256": "0c01dd8269dc9cbd9005ae8718068b3f50f2a70a4f8c198e444ce067b6dbe4eb"
+    },
+    {
+      "bytes": 531,
+      "path": "research/v10/experiments/README.md",
+      "sha256": "11c716bc28936d8669ef3eb4569f388f6bd58eea857b34da635ab596edf2bc97"
+    },
+    {
+      "bytes": 5336,
+      "path": "research/v10/README.md",
+      "sha256": "978d7360c32887b40d30747e083de89acf1d852b34b368fe1a641d5228a2aabc"
+    },
+    {
+      "bytes": 12298,
+      "path": "research/v10/sources/bibliography.json",
+      "sha256": "2af3b6bd71f59f472fd28617b5be5b3333603053ddbdf14d9bfd7221da0a3dbd"
+    },
+    {
+      "bytes": 617,
+      "path": "research/v10/sources/README.md",
+      "sha256": "5ad952223f5fcfb079ffa085f41e9fdefe4fc184deeb97394001b1cc2b39b141"
+    },
+    {
+      "bytes": 22,
+      "path": "research/v10/tests/__init__.py",
+      "sha256": "1382c61d2196cb7a79c468d38f3f70ec4deeee19d801494e422becc151b475d3"
+    },
+    {
+      "bytes": 5891,
+      "path": "research/v10/tests/test_phase10.py",
+      "sha256": "e4ec836a901a837a35d698c72c3d8b879564c5c5a7bca737817c5f4a9f4f1ea2"
+    },
+    {
+      "bytes": 51,
+      "path": "research/v10/validation/__init__.py",
+      "sha256": "c84fb4a1bffa6d0fb639cf6cc2fc1c1d8daa1f5a4ef431763793ebb2a1543bd8"
+    },
+    {
+      "bytes": 13186,
+      "path": "research/v10/validation/run_phase10_validation.py",
+      "sha256": "0e8eadab2f815bf475df32030e711578813574a9ec87857067dc7395d437ec7c"
+    },
+    {
+      "bytes": 50,
+      "path": "research/v10/verification/__init__.py",
+      "sha256": "3798cc7d7cd015f259023072a7764a3a3bc20c15e1f01f92e7a947d13eb0e868"
+    },
+    {
+      "bytes": 15525,
+      "path": "research/v10/verification/independent_phase10_audit.py",
+      "sha256": "efded9b73a661c41d4fc9fe8fd037ecd61ab1402cdd5d88165feed30a16d2cd4"
+    }
+  ],
+  "manifest_id": "V10-SHA256-001",
+  "root": "."
+}
