@@ -2,9 +2,9 @@
 
 ## Independent validation and feasibility audit
 
-**Date:** 2026-12-17  
-**Branch:** `research/v2-independent-validation`  
-**Baseline:** v1.0 commit `e83cb21` on `development/v1-implementation`  
+**Date:** 2026-12-17
+**Branch:** `research/v2-independent-validation`
+**Baseline:** v1.0 commit `e83cb21` on `development/v1-implementation`
 **Scope:** audit first; no major model implementation performed
 
 ## 1. Executive conclusion
