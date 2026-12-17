@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=75.0", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackhole-cosmology-lab"
+version = "1.0.0"
+description = "Reproducible numerical research environment for black-hole cosmology models."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "BLACKHOLE COSMOLOGY LAB contributors" }]
+dependencies = [
+    "numpy==2.2.3",
+    "scipy==1.15.2",
+    "sympy==1.13.3",
+    "matplotlib==3.10.1",
+    "PySide6==6.8.2.1",
+    "pyqtgraph==0.13.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5", "pytest-cov==6.0.0"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["app*", "core*", "database*", "visualisation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
+markers = [
+    "numerical: tests involving numerical integration",
+    "integration: tests crossing package boundaries",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["core", "database", "visualisation", "app"]

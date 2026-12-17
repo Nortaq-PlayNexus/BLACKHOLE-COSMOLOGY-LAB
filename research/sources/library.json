@@ -1,0 +1,74 @@
+[
+  {
+    "source_id": "cubero-poplawski-2020-big-bounce",
+    "title": "Analysis of big bounce in Einstein-Cartan cosmology",
+    "authors": "J. L. Cubero; N. J. Popławski",
+    "publication_year": 2020,
+    "doi_or_url": "https://doi.org/10.1088/1361-6382/ab5cb9",
+    "venue": "Classical and Quantum Gravity 37 (2020) 025011",
+    "peer_review_status": "Journal publication identified from DOI metadata",
+    "relevant_equations": "Effective spin-fluid density and pressure; Friedmann and continuity equations",
+    "implementation_references": "Effective coefficient cross-check for core/equations/einstein_cartan.py",
+    "limitations": "Only the homogeneous effective formulation is implemented in version 1.0"
+  },
+  {
+    "source_id": "poplawski-2008.02136-eq-22-30",
+    "title": "Gravitational collapse of a fluid with torsion into a universe in a black hole",
+    "authors": "Nikodem Popławski",
+    "publication_year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2008.02136; https://doi.org/10.1134/S1063776121030092",
+    "venue": "Journal of Experimental and Theoretical Physics 132 (2021) 374; arXiv preprint submitted 2020",
+    "peer_review_status": "Published journal reference verified; arXiv preprint retained",
+    "relevant_equations": "Tolman equations (2)-(14); reduced spin-fluid equations (22)-(30)",
+    "implementation_references": "Reduced homogeneous collapse prototype only",
+    "limitations": "The full inhomogeneous Tolman solution and matching are not implemented"
+  },
+  {
+    "source_id": "poplawski-2007.11556-eq-1-30",
+    "title": "A nonsingular, anisotropic universe in a black hole with torsion and particle production",
+    "authors": "Nikodem J. Popławski",
+    "publication_year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2007.11556; https://doi.org/10.1007/s10714-021-02790-7",
+    "venue": "General Relativity and Gravitation 53 (2021) 18",
+    "peer_review_status": "Published journal reference verified; arXiv preprint retained",
+    "relevant_equations": "Kantowski-Sachs source equations (9)-(16), bounce (18), shear (23)-(30)",
+    "implementation_references": "core/models/anisotropic.py",
+    "limitations": "The source itself describes the Kantowski-Sachs scenario as approximate; particle production is disabled"
+  },
+  {
+    "source_id": "poplawski-2016-universe-black-hole",
+    "title": "Universe in a black hole in Einstein-Cartan gravity",
+    "authors": "Nikodem Popławski",
+    "publication_year": 2016,
+    "doi_or_url": "https://arxiv.org/abs/1410.3881; https://doi.org/10.3847/0004-637X/832/2/96",
+    "venue": "The Astrophysical Journal 832 (2016) 96",
+    "peer_review_status": "Published journal reference verified; arXiv preprint retained",
+    "relevant_equations": "ECSK field equations (1)-(3); effective spin fluid (6)-(9); FLRW equations (10)-(19)",
+    "implementation_references": "core/equations/einstein_cartan.py and bounce experiment",
+    "limitations": "The application tests background equations, not particle production or perturbations"
+  },
+  {
+    "source_id": "planck-2018-vi",
+    "title": "Planck 2018 results. VI. Cosmological parameters",
+    "authors": "Planck Collaboration; N. Aghanim et al.",
+    "publication_year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/1807.06209; https://doi.org/10.1051/0004-6361/201833910",
+    "venue": "Astronomy & Astrophysics 641 (2020) A6",
+    "peer_review_status": "Published journal reference verified",
+    "relevant_equations": "Published background and perturbation-derived cosmological parameter constraints",
+    "implementation_references": "core/observables/planck.py",
+    "limitations": "CMB likelihoods and perturbation predictions are not implemented"
+  },
+  {
+    "source_id": "scipy-solve-ivp-documentation",
+    "title": "scipy.integrate.solve_ivp API reference",
+    "authors": "SciPy community",
+    "publication_year": null,
+    "doi_or_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html",
+    "venue": "SciPy API documentation",
+    "peer_review_status": "Software documentation; not a journal publication",
+    "relevant_equations": "Initial-value ODE integration, event detection, solver status semantics",
+    "implementation_references": "core/solvers/integrator.py",
+    "limitations": "Numerical API documentation does not validate any cosmological model"
+  }
+]
