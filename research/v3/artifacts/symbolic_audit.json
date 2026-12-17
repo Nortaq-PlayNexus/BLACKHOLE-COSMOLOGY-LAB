@@ -1,0 +1,138 @@
+{
+  "all_dimension_checks_pass": true,
+  "assumptions": {
+    "conserved_number_scaling": "n=n0*(a/a0)^(-3), q=q0*(a/a0)^(-6)",
+    "dimension_basis": "(mass, length, time)",
+    "geometric_units_for_dynamics": "G=c=hbar=1",
+    "raw_radiation_scaling": "rho=rho0*(a/a0)^(-4), p=rho/3",
+    "signature": "+---"
+  },
+  "bounce_algebra": {
+    "acceleration_over_a_at_bounce": "kappa*rho_b/3",
+    "analytic_scale_factor": "a_b=a0*sqrt(q0/rho0)",
+    "constraint_condition": "rho_eff=0 in flat Lambda=0 model",
+    "p_eff_at_bounce": "-2*rho_b/3",
+    "positive_acceleration_identity": {
+      "expression": "0",
+      "zero": true
+    },
+    "rho_eff_at_bounce": "0"
+  },
+  "cartan_to_spin_fluid": {
+    "alpha_definition": "c**2*hbar**2*kappa/32",
+    "q_definition": "c**2*hbar**2*kappa*n**2/32",
+    "q_minus_alpha_n_squared": {
+      "expression": "0",
+      "zero": true
+    },
+    "s_squared_definition": "c**2*hbar**2*n**2/8"
+  },
+  "coefficient_comparison": {
+    "alpha_dirac_over_alpha_spin": "18",
+    "pressure_sign_is_invariant_under_positive_number_rescaling": true
+  },
+  "convention_comparison": {
+    "dirac_spinor": {
+      "alpha": "9*kappa*(hbar*c)^2/16",
+      "coefficient_ratio_to_spin_fluid": "18",
+      "continuity_under_conserved_n": {
+        "expression": "6*a0**6*adot*q0/a**7",
+        "zero": false
+      },
+      "general_pressure_sign_residual": "3*a0**6*adot*q0*(pressure_sign + 1)/a**7",
+      "p_eff": "p + q",
+      "rho_eff": "rho - q"
+    },
+    "interpretation": "The Dirac pressure sign cannot be substituted into the spin-fluid model while retaining both radiation a^-4 and conserved-number a^-3 scalings: the residual is 6*H*q.",
+    "spin_fluid": {
+      "alpha": "kappa*(hbar*c)^2/32",
+      "continuity_under_conserved_n": {
+        "expression": "0",
+        "zero": true
+      },
+      "p_eff": "p - q",
+      "rho_eff": "rho - q"
+    }
+  },
+  "dimension_checks": {
+    "H^2": {
+      "declared": [
+        0,
+        0,
+        -2
+      ],
+      "derived": [
+        0,
+        0,
+        -2
+      ],
+      "passed": true
+    },
+    "alpha": {
+      "declared": [
+        1,
+        5,
+        -2
+      ],
+      "derived": [
+        1,
+        5,
+        -2
+      ],
+      "passed": true
+    },
+    "c^2*kappa*rho": {
+      "declared": [
+        0,
+        0,
+        -2
+      ],
+      "derived": [
+        0,
+        0,
+        -2
+      ],
+      "passed": true
+    },
+    "kappa*rho curvature": {
+      "declared": [
+        0,
+        -2,
+        0
+      ],
+      "derived": [
+        0,
+        -2,
+        0
+      ],
+      "passed": true
+    },
+    "q=alpha*n_f^2": {
+      "declared": [
+        1,
+        -1,
+        -2
+      ],
+      "derived": [
+        1,
+        -1,
+        -2
+      ],
+      "passed": true
+    },
+    "s^2": {
+      "declared": [
+        2,
+        0,
+        -4
+      ],
+      "derived": [
+        2,
+        0,
+        -4
+      ],
+      "passed": true
+    }
+  },
+  "status": "independent symbolic audit"
+}
