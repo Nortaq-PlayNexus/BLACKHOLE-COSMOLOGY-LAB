@@ -1,0 +1,17 @@
+{
+  "experiment_id": "V6-EXP-001",
+  "name": "Zero-spin GR collapse",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "spin_fraction": 0.0,
+    "initial_data": "Phase 5 regular constraint-satisfying slice",
+    "requested_evolution": "radial time evolution"
+  },
+  "observables": [
+    "constraints",
+    "central matter",
+    "Levi-Civita curvature",
+    "trapped surfaces"
+  ],
+  "blocked_reason": "No Phase 6 evolution formulation was authorized."
+}

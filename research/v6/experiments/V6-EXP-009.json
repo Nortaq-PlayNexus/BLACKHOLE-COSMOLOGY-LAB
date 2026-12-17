@@ -1,0 +1,20 @@
+{
+  "experiment_id": "V6-EXP-009",
+  "name": "Turning-point investigation",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "candidate_condition": "dot(R)=0",
+    "required_checks": [
+      "second derivative",
+      "constraints",
+      "matter admissibility",
+      "curvature convergence"
+    ]
+  },
+  "observables": [
+    "areal-radius minimum",
+    "acceleration sign",
+    "constraint history"
+  ],
+  "blocked_reason": "No Phase 6 time evolution produces a candidate turning point."
+}

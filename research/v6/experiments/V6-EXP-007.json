@@ -1,0 +1,22 @@
+{
+  "experiment_id": "V6-EXP-007",
+  "name": "Curvature diagnostics",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "requested_connection": [
+      "Levi-Civita",
+      "Riemann-Cartan"
+    ],
+    "requested_invariants": [
+      "Ricci scalar",
+      "Ricci contraction",
+      "Kretschmann"
+    ]
+  },
+  "observables": [
+    "LC invariants",
+    "torsion contributions",
+    "center convergence"
+  ],
+  "blocked_reason": "No dynamical metric or transported torsion field is available."
+}

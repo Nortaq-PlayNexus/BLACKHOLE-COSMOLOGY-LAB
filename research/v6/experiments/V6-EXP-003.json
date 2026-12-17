@@ -1,0 +1,16 @@
+{
+  "experiment_id": "V6-EXP-003",
+  "name": "Inhomogeneous zero-spin limit",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "spin_fraction": 0.0,
+    "radial_profile": "Phase 5 central_density",
+    "requested_evolution": "radial time evolution"
+  },
+  "observables": [
+    "GR limit",
+    "constraint convergence",
+    "central regularity"
+  ],
+  "blocked_reason": "No radial matter-plus-geometry principal system was established."
+}

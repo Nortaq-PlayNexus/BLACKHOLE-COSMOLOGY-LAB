@@ -1,0 +1,17 @@
+{
+  "experiment_id": "V6-EXP-010",
+  "name": "Post-turning-point evolution",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "prerequisite": "validated V6-EXP-009 turning point",
+    "requested_branch": "continued future evolution"
+  },
+  "observables": [
+    "expansion",
+    "recollapse",
+    "trapped-region changes",
+    "stability",
+    "convergence"
+  ],
+  "blocked_reason": "The prerequisite validated turning point does not exist in Phase 6."
+}

@@ -1,0 +1,18 @@
+{
+  "experiment_id": "V6-EXP-004",
+  "name": "Inhomogeneous spin-fluid collapse",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "spin_convention": "random-spin/Weyssenhoff",
+    "profile": "Phase 5 regular inhomogeneous slice",
+    "closure": "C1 local isotropic average"
+  },
+  "observables": [
+    "radial pressure",
+    "tangential pressure",
+    "heat flux",
+    "spin transport",
+    "constraints"
+  ],
+  "blocked_reason": "C1 has not been shown to be preserved by covariant spin transport."
+}

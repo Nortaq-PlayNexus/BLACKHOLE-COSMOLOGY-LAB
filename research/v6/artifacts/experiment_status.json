@@ -1,0 +1,77 @@
+{
+  "decision": "NO-GO",
+  "experiments": [
+    {
+      "experiment_id": "V6-EXP-001",
+      "name": "Zero-spin GR collapse",
+      "reason": "No radial evolution system was authorized.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "NOT TESTED"
+    },
+    {
+      "experiment_id": "V6-EXP-002",
+      "name": "Homogeneous EC limit",
+      "reason": "The Phase 4 homogeneous ODE is preserved, but no Phase 6 evolution solver exists to reproduce it.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "SUPPORTED_BY_PHASE4_ONLY"
+    },
+    {
+      "experiment_id": "V6-EXP-003",
+      "name": "Inhomogeneous zero-spin limit",
+      "reason": "No radial time integrator was authorized.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "NOT TESTED"
+    },
+    {
+      "experiment_id": "V6-EXP-004",
+      "name": "Inhomogeneous spin-fluid collapse",
+      "reason": "Full spin-current and stress closure is unresolved.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "NOT TESTED"
+    },
+    {
+      "experiment_id": "V6-EXP-005",
+      "name": "Trapped-region evolution",
+      "reason": "Phase 5 trapped samples have no time trajectory.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "INITIAL_SLICE_ONLY"
+    },
+    {
+      "experiment_id": "V6-EXP-006",
+      "name": "Central regularity",
+      "reason": "Dynamic center monitoring requires an evolution system.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "INITIAL_SLICE_ONLY"
+    },
+    {
+      "experiment_id": "V6-EXP-007",
+      "name": "Curvature diagnostics",
+      "reason": "Four-dimensional LC/RC curvature histories are unavailable.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "INITIAL_3_CURVATURE_ONLY"
+    },
+    {
+      "experiment_id": "V6-EXP-008",
+      "name": "Spin sensitivity",
+      "reason": "A parameter sweep without a closed matter system would be invalid.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "NOT TESTED"
+    },
+    {
+      "experiment_id": "V6-EXP-009",
+      "name": "Turning-point investigation",
+      "reason": "No dynamical turning point was computed.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "ALGEBRAIC_CONDITION_ONLY"
+    },
+    {
+      "experiment_id": "V6-EXP-010",
+      "name": "Post-turning-point evolution",
+      "reason": "No validated turning point or time evolution exists.",
+      "status": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+      "validation": "NOT TESTED"
+    }
+  ],
+  "phase": "6",
+  "trajectory_artifacts": []
+}

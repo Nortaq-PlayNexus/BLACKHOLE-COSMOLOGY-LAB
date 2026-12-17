@@ -1,0 +1,30 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "compactness_identity_recomputed": true,
+    "effective_energy_residual_bounded": true,
+    "hamiltonian_residual_bounded": true,
+    "minimum_chi_matches_phase5": true,
+    "mixed_constraint_residual_zero": true,
+    "radial_momentum_residual_bounded": true,
+    "source_hash_matches_phase5_manifest": true,
+    "trapped_count_matches_phase5": true
+  },
+  "interpretation": "The reproduced trapped region belongs to one Phase 5 initial slice. No persistence, motion, event horizon, or collapse history follows from this artifact.",
+  "points": 401,
+  "recomputed": {
+    "maximum_chi": 1.0,
+    "maximum_effective_energy_absolute": 2.220446049250313e-16,
+    "maximum_hamiltonian_absolute": 1.9255708139098715e-11,
+    "maximum_mixed_constraint_absolute": 0.0,
+    "maximum_radial_momentum_absolute": 5.551115123125783e-17,
+    "minimum_chi": -0.046199950192132994,
+    "trapped_point_count": 22
+  },
+  "source_artifact": "research\\v5\\artifacts\\v5_exp_012.csv",
+  "source_artifact_manifest_sha256": "9d61765b570ee49db891486cf7454ecdd4d278014150c07c2b88e06d6018c3b1",
+  "source_artifact_sha256": "9d61765b570ee49db891486cf7454ecdd4d278014150c07c2b88e06d6018c3b1",
+  "source_experiment": "V5-EXP-012",
+  "time_evolution": "NOT_TESTED",
+  "validation_id": "V6-VAL-002"
+}

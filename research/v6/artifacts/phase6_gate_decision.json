@@ -1,0 +1,35 @@
+{
+  "allowed_scope": [
+    "Independent covariant identity checks",
+    "Formal equation inventory and source audit",
+    "Independent reproduction of the Phase 5 initial trapped slice",
+    "Explicitly blocked experiment configurations and reports"
+  ],
+  "blocked_scope": [
+    "Radial method-of-lines or finite-volume solver",
+    "Time-step or temporal convergence claims",
+    "Dynamic trapped-region persistence",
+    "Dynamic central curvature regularity",
+    "Spin-sensitivity trajectories",
+    "Turning-point or post-turning-point trajectories"
+  ],
+  "classification_vocabulary": {
+    "conditional": "Depends on an explicit additional assumption.",
+    "not_tested": "Not investigated because the gate blocked implementation.",
+    "rejected": "Contradicted by the derived equations or validation.",
+    "supported": "Consistent with evidence but not independently established in full.",
+    "unresolved": "Insufficient mathematical or numerical evidence.",
+    "verified": "Independently reproduced under documented assumptions."
+  },
+  "decision": "NO-GO",
+  "decision_basis": [
+    "The Cartan equation is algebraic in torsion for minimal ECSK.",
+    "The selected random-spin scalar reduction is independently verified only as a conditional C1 identity.",
+    "A full Weyssenhoff effective stress includes derivative spin terms and is not diagonal perfect-fluid data by default.",
+    "A spin transport equation and compatibility of the random-spin average with radial evolution are unresolved.",
+    "No closed matter principal symbol, characteristic speeds, or boundary-compatible initial-value system was established."
+  ],
+  "model_id": "V6-DYNAMICAL-INHOMOGENEOUS-EC-GATE-1",
+  "phase": "6",
+  "solver_authorized": false
+}

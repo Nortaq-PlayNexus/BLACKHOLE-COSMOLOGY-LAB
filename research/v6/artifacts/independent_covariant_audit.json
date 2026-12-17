@@ -1,0 +1,95 @@
+{
+  "conservation": {
+    "anisotropic_energy_equation": "(p_r(t, r) + rho(t, r))*Derivative(A(t, r), t)/(A(t, r)*N(t, r)) + (2*p_t(t, r) + 2*rho(t, r))*Derivative(R(t, r), t)/(N(t, r)*R(t, r)) + Derivative(rho(t, r), t)/N(t, r)",
+    "anisotropic_momentum_equation": "(p_r(t, r) + rho(t, r))*Derivative(N(t, r), r)/(A(t, r)*N(t, r)) + (2*p_r(t, r) - 2*p_t(t, r))*Derivative(R(t, r), r)/(A(t, r)*R(t, r)) + Derivative(p_r(t, r), r)/A(t, r)",
+    "checks": {
+      "energy_divergence": true,
+      "momentum_divergence": true
+    },
+    "pass": true,
+    "residuals": {
+      "energy_divergence": "0",
+      "momentum_divergence": "0"
+    }
+  },
+  "equation_status": {
+    "anisotropic_diagonal_source_conservation": "PASS",
+    "closed_inhomogeneous_matter_principal_symbol": "UNRESOLVED",
+    "full_spin_current_transport": "UNRESOLVED",
+    "general_spherical_levi_civita_geometry": "PASS",
+    "random_spin_scalar_C1_identity": "PASS_WITH_LIMITATIONS"
+  },
+  "geometry": {
+    "checks": {
+      "Gphi": true,
+      "Grr": true,
+      "Gtheta": true,
+      "Gtr_constraint": true,
+      "Gtt": true
+    },
+    "convention": {
+      "riemann": "R^rho_sigma_mu_nu = d_mu Gamma^rho_nu_sigma - d_nu Gamma^rho_mu_sigma + Gamma Gamma - Gamma Gamma",
+      "signature": "+---",
+      "units": "G=c=hbar=1 for normalized checks"
+    },
+    "pass": true,
+    "residuals": {
+      "Gphi": "0",
+      "Grr": "0",
+      "Gtheta": "0",
+      "Gtr_constraint": "0",
+      "Gtt": "0"
+    }
+  },
+  "homogeneous_reduction": {
+    "checks": {
+      "Grr": true,
+      "Gtheta": true,
+      "Gtr": true,
+      "Gtt": true
+    },
+    "pass": true,
+    "residuals": {
+      "Grr": "0",
+      "Gtheta": "0",
+      "Gtr": "0",
+      "Gtt": "0"
+    }
+  },
+  "independent_of": [
+    "research.v5.engine",
+    "research.v4.engine",
+    "core"
+  ],
+  "local_geometry": {
+    "checks": {
+      "flat_three_curvature": true,
+      "misner_sharp_identity": true,
+      "null_expansion_product": true
+    },
+    "pass": true,
+    "three_curvature_formula": "-4*U(r)*Derivative(U(r), r)/r + (2 - 2*U(r)**2)/r**2"
+  },
+  "matter_closure": {
+    "checks": {
+      "effective_energy_identity": true,
+      "q_coefficient": true
+    },
+    "effective_energy_residual_under_C1": "0",
+    "pass": true,
+    "q_coefficient_residual": "0",
+    "scope": "scalar C1 closure only; it does not verify the tensor spin transport or preservation of isotropic averaging",
+    "selected_q": "c**2*hbar**2*kappa*n_f**2/32",
+    "selected_spin_squared": "c**2*hbar**2*n_f**2/8"
+  },
+  "overall_gate": {
+    "decision": "NO-GO",
+    "reason": "The verified scalar identities do not establish the covariant tensor spin-current closure required for a dynamical inhomogeneous Weyssenhoff system."
+  },
+  "turning_point": {
+    "conditional_turning_point_acceleration": "kappa*rho/3",
+    "dynamic_turning_point": "NOT_TESTED",
+    "positive_for_positive_raw_density": true
+  },
+  "validation_id": "V6-VAL-001"
+}

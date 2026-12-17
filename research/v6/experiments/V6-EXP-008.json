@@ -1,0 +1,23 @@
+{
+  "experiment_id": "V6-EXP-008",
+  "name": "Spin sensitivity",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "spin_fraction_sweep": [
+      0.0,
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "convention": "random-spin/Weyssenhoff only"
+  },
+  "observables": [
+    "collapse",
+    "turning points",
+    "constraints",
+    "curvature",
+    "trapped regions"
+  ],
+  "blocked_reason": "A parameter sweep cannot repair an unresolved matter closure."
+}

@@ -1,0 +1,19 @@
+{
+  "decision": "NO-GO",
+  "dynamical_solver": "NOT IMPLEMENTED \u2014 SCIENTIFIC GATE NOT PASSED",
+  "historical_phases": "NOT_MODIFIED",
+  "phase": "6",
+  "validations": {
+    "covariant_audit": {
+      "decision": "NO-GO",
+      "reason": "The verified scalar identities do not establish the covariant tensor spin-current closure required for a dynamical inhomogeneous Weyssenhoff system."
+    },
+    "phase5_initial_data_reproduction": {
+      "all_checks_pass": true,
+      "minimum_chi": -0.046199950192132994,
+      "time_evolution": "NOT_TESTED",
+      "trapped_point_count": 22
+    }
+  },
+  "zenodo": "NOT_MODIFIED"
+}

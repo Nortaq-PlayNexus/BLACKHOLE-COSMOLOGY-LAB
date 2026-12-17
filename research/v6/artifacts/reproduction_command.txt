@@ -1,0 +1,2 @@
+.\.venv\Scripts\python.exe research/v6/validation/run_phase6_validation.py --output-dir research/v6/artifacts
+.\.venv\Scripts\python.exe -m pytest research/v6/tests -q

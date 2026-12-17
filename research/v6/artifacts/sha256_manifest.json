@@ -1,0 +1,15 @@
+{
+  "decision": "NO-GO",
+  "files": {
+    "equation_inventory.json": "02833b0de8d317965aedea75e2f65329124134bffe1481b1c6d5cc61d7d929ff",
+    "experiment_status.json": "c55af8064be0509f2de17015719d74bc3fc81ae6ac431cb34db1977a0cc1054d",
+    "independent_covariant_audit.json": "80b3ff2f0ca0f3672bf47663817a1d074739dd0005f082c724a3f8e85e4bef86",
+    "phase5_initial_data_reproduction.json": "49929dd871916f7bff2eb2c45ad42bc028bb3033c001d32de2a39c8bd877fca5",
+    "phase6_gate_decision.json": "5c2322fff6f427130fed5738de1adddc8f0e5e05d195f43e0262085298289216",
+    "reproduction_command.txt": "5a3f3cc73bf30c427ee6518a76553f6a57c7f91ff49ba73b26c622f0456e13fb",
+    "software_environment.json": "fb1a2f18c3e296967f476f70bf9145296946319d29ff4bd48ee4d716c9d7ad60",
+    "source_register.json": "9a72e2f01db0d34e6099ec171aa39d687075ce4ed7266750598aff10583dd8f4",
+    "validation_summary.json": "5aac45d0a12e600a254957323e21a938ef26a764f265716a2e3fe6a721f5b6de"
+  },
+  "phase": "6"
+}

@@ -1,0 +1,63 @@
+{
+  "inspection_scope": "Sources used to separate established ECSK equations from the unresolved inhomogeneous Weyssenhoff closure.",
+  "non_mixing_rule": "The Dirac-spinor p_eff=p+q_D, alpha=9*kappa/16 branch is not used in Phase 6.",
+  "register_id": "V6-SRC-001",
+  "sources": [
+    {
+      "citation": "N. Pop\u0142awski, Nonsingular, Big-Bounce Cosmology from Spinor-Torsion Coupling, arXiv:1111.4595v2 (2012)",
+      "id": "S1",
+      "project_disposition": "The random-spin/Weyssenhoff branch is selected; the Dirac branch is not mixed into it.",
+      "references": "Eqs. (1)-(2), text after Eq. (10), Eqs. (11)-(14)",
+      "role": "Cartan equation, algebraic torsion elimination, and separate spin-fluid/Dirac reductions",
+      "url": "https://arxiv.org/html/1111.4595v2"
+    },
+    {
+      "citation": "N. Pop\u0142awski, Cosmology with Torsion: An Alternative to Cosmic Inflation, arXiv:1410.3881v2 (2016)",
+      "id": "S2",
+      "project_disposition": "Audited Phase 3-5 convention authority.",
+      "references": "Sec. 2 Eqs. (1)-(3); Sec. 3 Eqs. (4)-(9); Sec. 4 Eqs. (10)-(12)",
+      "role": "Selected random-spin fluid effective source and Frenkel/Weyssenhoff assumptions",
+      "url": "https://arxiv.org/html/1410.3881v2"
+    },
+    {
+      "citation": "S. D. Brechet, M. P. Hobson & A. N. Lasenby, Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1 (2007)",
+      "id": "S3",
+      "project_disposition": "Structural evidence only. Its normalization is not substituted for the audited Phase 3 coefficient.",
+      "references": "Sec. 3 Eqs. (18)-(29); Sec. 5",
+      "role": "Independent evidence that the Weyssenhoff effective stress contains spin-derivative terms and a spin transport equation",
+      "url": "https://arxiv.org/html/0706.2367v1"
+    },
+    {
+      "citation": "F. W. Hehl, P. von der Heyde & G. D. Kerlick, General relativity with spin and torsion and its deviations from Einstein's theory, Phys. Rev. D 10, 1066 (1974)",
+      "id": "S4",
+      "project_disposition": "Not silently presented as re-derived quotation.",
+      "references": "Foundational Weyssenhoff/random-spin fluid result",
+      "role": "Historical provenance for the selected spin-fluid branch",
+      "url": "https://doi.org/10.1103/PhysRevD.10.1066"
+    },
+    {
+      "citation": "P. Luz & F. C. Mena, Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1 (2025)",
+      "id": "S5",
+      "project_disposition": "Supports the geometric distinction; it does not close the selected Weyssenhoff matter model.",
+      "references": "Secs. 4-5 and theorem in Sec. 5.4",
+      "role": "Geometric EC Cauchy problem with sufficiently regular matter prescribed ab initio",
+      "url": "https://arxiv.org/html/2505.22590v1"
+    },
+    {
+      "citation": "Phase 3 report 02, research/v3/02_INDEPENDENT_EC_DERIVATION.md",
+      "id": "S6",
+      "project_disposition": "Preserved historical research evidence.",
+      "references": "Secs. 2-7",
+      "role": "Project convention and algebraic cross-check",
+      "url": "repository://research/v3/02_INDEPENDENT_EC_DERIVATION.md"
+    },
+    {
+      "citation": "Phase 5 reports 01-02 and independent spherical derivation",
+      "id": "S7",
+      "project_disposition": "Reused only as historical baseline; no Phase 5 engine is called by the independent audit.",
+      "references": "research/v5/01_COVARIANT_EQUATIONS.md and 02_SPIN_FLUID_DERIVATION.md",
+      "role": "General spherical LC identities and C1 initial-slice closure",
+      "url": "repository://research/v5/"
+    }
+  ]
+}

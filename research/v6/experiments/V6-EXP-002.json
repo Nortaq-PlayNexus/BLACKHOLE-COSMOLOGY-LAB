@@ -1,0 +1,17 @@
+{
+  "experiment_id": "V6-EXP-002",
+  "name": "Homogeneous EC limit",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "spin_convention": "random-spin/Weyssenhoff",
+    "radial_gradients": 0,
+    "reference": "Phase 4 homogeneous EC model"
+  },
+  "observables": [
+    "scale factor",
+    "effective density",
+    "effective pressure",
+    "constraint residual"
+  ],
+  "blocked_reason": "Phase 4 is preserved, but no Phase 6 solver exists."
+}

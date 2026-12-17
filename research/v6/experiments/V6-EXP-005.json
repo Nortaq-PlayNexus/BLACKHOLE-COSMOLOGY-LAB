@@ -1,0 +1,16 @@
+{
+  "experiment_id": "V6-EXP-005",
+  "name": "Trapped-region evolution",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "source_experiment": "V5-EXP-012/V5-EXP-013",
+    "trapped_samples": 22,
+    "minimum_chi": -0.046199950192132994
+  },
+  "observables": [
+    "future null expansions",
+    "apparent-horizon world tube",
+    "event horizon"
+  ],
+  "blocked_reason": "The source configurations have no time trajectory."
+}

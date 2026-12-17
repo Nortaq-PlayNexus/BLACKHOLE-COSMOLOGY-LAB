@@ -1,0 +1,17 @@
+{
+  "experiment_id": "V6-EXP-006",
+  "name": "Central regularity",
+  "status": "NOT IMPLEMENTED — SCIENTIFIC GATE NOT PASSED",
+  "input": {
+    "center_gauge": "R(t0,r)=r",
+    "initial_regular_profiles": true,
+    "requested_monitoring": "dynamic center and curvature"
+  },
+  "observables": [
+    "metric limits",
+    "matter limits",
+    "spin limits",
+    "four-dimensional invariants"
+  ],
+  "blocked_reason": "Dynamic regularity requires unresolved evolution and spin data."
+}
