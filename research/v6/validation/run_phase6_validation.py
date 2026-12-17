@@ -225,6 +225,51 @@ def source_register() -> dict[str, Any]:
                     "called by the independent audit."
                 ),
             },
+            {
+                "id": "S8",
+                "citation": (
+                    "W. Arkuszewski, W. Kopczyński & V. N. Ponomariev, "
+                    "Matching conditions in the Einstein-Cartan theory of "
+                    "gravitation, Commun. Math. Phys. 45, 183-190 (1975)"
+                ),
+                "url": "https://doi.org/10.1007/BF01629248",
+                "references": "Einstein-Cartan matching conditions and Weyssenhoff sphere",
+                "role": "Boundary/junction literature",
+                "project_disposition": (
+                    "Inspected as a possible matching framework; no equation "
+                    "is selected or implemented in Phase 6."
+                ),
+            },
+            {
+                "id": "S9",
+                "citation": (
+                    "G. F. Bressange, On the extension of the concept of "
+                    "Thin Shells to the Einstein-Cartan Theory, Class. "
+                    "Quantum Grav. 17, 2509 (2000)"
+                ),
+                "url": "https://doi.org/10.1088/0264-9381/17/13/304",
+                "references": "Thin-shell formalism and conservation constraint",
+                "role": "Distributional boundary alternative",
+                "project_disposition": (
+                    "Not adopted because surface stress/spin variables and "
+                    "the Phase 6 matter closure are absent."
+                ),
+            },
+            {
+                "id": "S10",
+                "citation": (
+                    "S. Khakshournia & R. Mansouri, Revisiting the Israel "
+                    "junction conditions in Einstein-Cartan gravity, "
+                    "arXiv:2006.04044v1 (2020)"
+                ),
+                "url": "https://arxiv.org/html/2006.04044v1",
+                "references": "Generalized jump relation under explicit torsion assumptions",
+                "role": "Riemann-Cartan junction alternative",
+                "project_disposition": (
+                    "Not adopted; its torsion discontinuity and tangential "
+                    "torsion assumptions are not the Phase 6 boundary data."
+                ),
+            },
         ],
         "non_mixing_rule": (
             "The Dirac-spinor p_eff=p+q_D, alpha=9*kappa/16 branch is not "

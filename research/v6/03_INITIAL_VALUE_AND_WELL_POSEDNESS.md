@@ -118,6 +118,14 @@ time derivatives. The outer boundary requires one of:
 
 None is selected in Phase 6.
 
+The Phase 5 literature audit inspected Arkuszewski, Kopczyński &
+Ponomariev (1975, DOI `10.1007/BF01629248`), Bressange (2000, DOI
+`10.1088/0264-9381/17/13/304`), and Khakshournia & Mansouri
+(arXiv:2006.04044v1). These sources use different assumptions about
+distributional torsion, tangential torsion, shell stress, and surface spin.
+They are recorded in `artifacts/source_register.json`, but no one prescription
+is adopted as a hidden boundary condition.
+
 ## 8. Mandatory decision
 
 The selected Phase 6 system does not pass the initial-value/well-posedness
