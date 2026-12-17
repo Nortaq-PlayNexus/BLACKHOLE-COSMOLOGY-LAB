@@ -1,0 +1,10 @@
+{
+  "artifact_directory": "research\\v7\\artifacts",
+  "decision": "CONDITIONAL-GO",
+  "manifest_files": 10,
+  "phase": 7,
+  "solver_authorized": false,
+  "status": "PASS",
+  "symbolic_audit": "PASS",
+  "zenodo_hash_comparison": "PASS"
+}

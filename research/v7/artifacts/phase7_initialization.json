@@ -1,0 +1,38 @@
+{
+  "phase": 7,
+  "date": "2026-12-17",
+  "repository": "BLACKHOLE-COSMOLOGY-LAB",
+  "starting_branch": "research/v6-dynamical-ec-collapse",
+  "new_branch": "research/v7-spin-fluid-closure",
+  "starting_head": "aad6b6dbc8f98b5008a29f3a715d3f4f18e597a9",
+  "expected_phase6_tip": "aad6b6d",
+  "expected_phase5_tip": "a71006c4dc1bc5bd4f64f6d267fe4342c8c057b7",
+  "phase6_tip_is_ancestor": true,
+  "preexisting_untracked_scope": [
+    "research/zenodo/"
+  ],
+  "historical_artifact_manifests": {
+    "research/v4/artifacts/sha256_manifest.json": {
+      "listed_files": 37,
+      "hash_failures": 0,
+      "sha256": "021c26d58a44a7f819302183021cd6de64c11847d1fbfcf1cdba358126523c7d"
+    },
+    "research/v5/artifacts/sha256_manifest.json": {
+      "listed_files": 53,
+      "hash_failures": 0,
+      "sha256": "4a618cc7edb61b689a5be6258e9cf4305bdd2bf359e2f8024b0723757c177f01"
+    },
+    "research/v6/artifacts/sha256_manifest.json": {
+      "listed_files": 9,
+      "hash_failures": 0,
+      "sha256": "a93902548aed91436aac098714ee11f9888c3231d5af894f715b9a6ee4de4742"
+    }
+  },
+  "zenodo_pre_hash_snapshot_sha256": "203889abb5062e224dfb893d0540f76f19a3d52adf893c936488ba58cf84e077",
+  "phase6_verdict": "NO-GO for a full inhomogeneous Weyssenhoff evolution solver",
+  "phase7_write_boundary": "research/v7/ only",
+  "solver_created": false,
+  "remote_push": false,
+  "publication_or_upload": false
+}
+

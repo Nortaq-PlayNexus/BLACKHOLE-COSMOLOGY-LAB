@@ -1,0 +1,91 @@
+{
+  "audit_id": "V7-INDEPENDENT-SYMBOLIC-001",
+  "checks": {
+    "isotropic_correlation_transport": {
+      "assumption": "the ensemble average commutes with D_u and all members share the same macroscopic flow u",
+      "checks": {
+        "correlation_contracts_to_s2": true,
+        "correlation_isotropic_form": true,
+        "q_transport_from_number": true,
+        "spin_square_transport": true
+      },
+      "contraction": "s2",
+      "correlation": {
+        "formula": "C_ijkl=(s^2/3)(delta_ik delta_jl-delta_il delta_jk)"
+      },
+      "pass": true,
+      "transport": {
+        "D_u(n)": "-n*theta",
+        "D_u(q)": "-2*alpha*n**2*theta",
+        "D_u(s^2)": "-2*s2*theta"
+      }
+    },
+    "negative_shortcut_tests": {
+      "axisymmetric_covariance_difference": "2*epsilon",
+      "checks": {
+        "radial_symmetry_does_not_force_isotropy": true,
+        "raw_and_effective_euler_need_spin_force": true
+      },
+      "effective_minus_raw_radial_force": "2*alpha*n*(D_r_n + a_r*n)",
+      "interpretation": [
+        "spherical symmetry permits a radial-versus-tangential second moment unless isotropy is imposed or transported",
+        "using both raw Euler and effective Euler equations overconstrains an inhomogeneous q unless D_r(q)+2q*a_r=0"
+      ],
+      "pass": true
+    },
+    "reduced_principal_symbol": {
+      "checks": {
+        "GR_limit_sound_speed": true,
+        "determinant_factorization": true
+      },
+      "determinant": "lambda*(2*alpha*lambda**2*n**2 - 2*alpha*n**2 - lambda**2*rho*w - lambda**2*rho + rho*w**2 + rho*w)",
+      "enthalpy": "-2*alpha*n**2 + rho*(w + 1)",
+      "pass": true,
+      "physical_domain": [
+        "enthalpy W=(1+w)rho-2q is nonzero",
+        "0 <= c_spin^2 <= 1 for a causal real matter mode",
+        "the result is necessary for a coupled Einstein-matter gauge system, not a full global theorem"
+      ],
+      "sound_speed_squared": "(-2*alpha*n**2 + rho*w**2 + rho*w)/(-2*alpha*n**2 + rho*w + rho)",
+      "variables": [
+        "delta_n",
+        "delta_rho",
+        "delta_v"
+      ]
+    },
+    "spherical_conservation": {
+      "checks": {
+        "energy": true,
+        "radial_momentum": true
+      },
+      "equations": {
+        "energy": "2*(Derivative(R(t, r), r)/(A(t, r)*R(t, r)) + Derivative(N(t, r), r)/(A(t, r)*N(t, r)))*Q(t, r) + (p_r(t, r) + rho(t, r))*Derivative(A(t, r), t)/(A(t, r)*N(t, r)) + (2*p_t(t, r) + 2*rho(t, r))*Derivative(R(t, r), t)/(N(t, r)*R(t, r)) + Derivative(rho(t, r), t)/N(t, r) + Derivative(Q(t, r), r)/A(t, r)",
+        "radial_momentum": "2*(Derivative(R(t, r), t)/(N(t, r)*R(t, r)) + Derivative(A(t, r), t)/(A(t, r)*N(t, r)))*Q(t, r) + (p_r(t, r) + rho(t, r))*Derivative(N(t, r), r)/(A(t, r)*N(t, r)) + (2*p_r(t, r) - 2*p_t(t, r))*Derivative(R(t, r), r)/(A(t, r)*R(t, r)) + Derivative(Q(t, r), t)/N(t, r) + Derivative(p_r(t, r), r)/A(t, r)"
+      },
+      "pass": true,
+      "residuals": {
+        "energy": "0",
+        "radial_momentum": "0"
+      },
+      "source_convention": "T^t_r=-A Q/N, T^r_t=N Q/A; Q>0 is outward in the orthonormal radial frame"
+    },
+    "weyssenhoff_algebra": {
+      "checks": {
+        "antisymmetric": true,
+        "frenkel": true,
+        "spin_square_positive_spatial_sum": true
+      },
+      "frenkel_residual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pass": true,
+      "spin_squared": "s12**2 + s13**2 + s23**2"
+    }
+  },
+  "phase": 7,
+  "scope": "symbolic identities and negative tests only; no spacetime integration or collapse solver",
+  "status": "PASS"
+}

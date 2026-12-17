@@ -1,0 +1,158 @@
+{
+  "bibliography_id": "V7-SRC-001",
+  "access_date": "2026-12-17",
+  "convention": {
+    "project_signature": "+---",
+    "project_kappa": "8*pi*G/c^4",
+    "normalized_units": "G=c=hbar=1",
+    "selected_spin_square": "(hbar*c*n_f)^2/8",
+    "selected_q": "kappa*(hbar*c)^2*n_f^2/32"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "N. Poplawski, Nonsingular, Big-Bounce Cosmology from Spinor-Torsion Coupling, Phys. Rev. D 85, 107502 (2012), arXiv:1111.4595v2",
+      "stable_url": "https://arxiv.org/html/1111.4595v2",
+      "locations": ["Eq. (1)", "Eq. (2)", "text after Eq. (10)", "Eqs. (11)-(14)"],
+      "signature": "(+---) in the comoving metric presentation",
+      "units": "c=hbar=k_B=1 in the Dirac section; kappa=8*pi*G",
+      "spin_normalization": "source-specific Dirac and spin-fluid normalizations are both present",
+      "assumptions": ["minimal ECSK", "metric compatibility", "Weyssenhoff spin-fluid approximation for the spin-fluid branch", "separate Dirac branch"],
+      "equation_status": "quoted source equations; project conversion is explicit",
+      "phase7_use": "Cartan equation, torsion elimination, branch separation"
+    },
+    {
+      "id": "S2",
+      "citation": "N. Poplawski, Cosmology with Torsion: An Alternative to Cosmic Inflation, Astrophys. J. 832, 96 (2016), arXiv:1410.3881v2",
+      "stable_url": "https://arxiv.org/html/1410.3881v2",
+      "locations": ["Sec. 2 Eqs. (1)-(3)", "Sec. 3 Eqs. (4)-(9)", "Sec. 4 Eqs. (10)-(12)"],
+      "signature": "(+---)",
+      "units": "c retained in dimensional metric equations; geometrized reductions also used",
+      "spin_normalization": "S^2=1/2*S_(mu nu)*S^(mu nu); s^2=(hbar*c*n_f)^2/8; q=kappa*s^2/4",
+      "assumptions": ["Weyssenhoff ansatz", "Frenkel condition", "random unpolarized fermion average", "homogeneous FLRW reduction for the cosmology section"],
+      "equation_status": "quoted source plus project algebraic conversion",
+      "phase7_use": "selected random-spin convention and effective scalar source"
+    },
+    {
+      "id": "S3",
+      "citation": "S. D. Brechet, M. P. Hobson and A. N. Lasenby, Weyssenhoff fluid dynamics in a 1+3 covariant approach, Class. Quantum Grav. 24, 6329 (2007), arXiv:0706.2367v1",
+      "stable_url": "https://arxiv.org/html/0706.2367v1",
+      "locations": ["Sec. 2 Eqs. (1)-(17)", "Sec. 3 Eqs. (18)-(29)", "Eq. (24)", "Sec. 5.4 Eqs. (97), (100)-(103)", "Sec. 8"],
+      "signature": "(+---)",
+      "units": "kappa=8*pi*G/c^4; c is retained in the action statement",
+      "spin_normalization": "source uses Q, S_mu nu and S^2; not identified with project s without a conversion",
+      "assumptions": ["ideal Weyssenhoff fluid", "Frenkel condition", "1+3 effective GR formalism", "source-specific variational equations"],
+      "equation_status": "quoted source; general constraint consistency is only partly explicitly checked",
+      "phase7_use": "derivative stress, spin transport, and source-level propagation inventory"
+    },
+    {
+      "id": "S4",
+      "citation": "F. W. Hehl, P. von der Heyde and G. D. Kerlick, General relativity with spin and torsion and its deviations from Einstein's theory, Phys. Rev. D 10, 1066-1069 (1974)",
+      "stable_url": "https://doi.org/10.1103/PhysRevD.10.1066",
+      "locations": ["foundational Weyssenhoff/random-spin spin-fluid derivation"],
+      "signature": "source notation retained; no coefficient imported",
+      "units": "source-specific",
+      "spin_normalization": "source-specific",
+      "assumptions": ["spin fluid", "Einstein-Cartan field equations"],
+      "equation_status": "foundational source provenance",
+      "phase7_use": "historical and constitutive provenance only"
+    },
+    {
+      "id": "S5",
+      "citation": "P. Luz and F. C. Mena, Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1 (2025)",
+      "stable_url": "https://arxiv.org/html/2505.22590v1",
+      "locations": ["Sec. 2 Eqs. (1)-(12)", "Sec. 3 Eqs. (29)-(30)", "Secs. 4-5", "Theorem 1 in Sec. 5.4", "Appendix B"],
+      "signature": "Lorentzian; source uses G=c=1",
+      "units": "G=c=1",
+      "spin_normalization": "torsion S_(alpha beta)^gamma is source-defined; no Weyssenhoff reduction",
+      "assumptions": ["metric-compatible affine connection", "sufficiently regular prescribed matter", "generalized harmonic gauge"],
+      "equation_status": "geometric theorem; not a matter closure theorem",
+      "phase7_use": "scope of geometric Cauchy well-posedness and torsion boundary identities"
+    },
+    {
+      "id": "S6",
+      "citation": "Y. N. Obukhov and V. A. Korotky, The Weyssenhoff fluid in Einstein-Cartan theory, Class. Quantum Grav. 4, 1633-1657 (1987)",
+      "stable_url": "https://doi.org/10.1088/0264-9381/4/6/021",
+      "locations": ["variational ideal spinning-fluid formulation"],
+      "signature": "source-specific",
+      "units": "source-specific",
+      "spin_normalization": "original Weyssenhoff-Raabe tensors; not converted here",
+      "assumptions": ["variational ideal spinning fluid", "equation of state and mass conservation choices"],
+      "equation_status": "primary variational source",
+      "phase7_use": "Model A constitutive provenance"
+    },
+    {
+      "id": "S7",
+      "citation": "J. R. Ray and L. L. Smalley, Equation-of-state spinning fluids in the Einstein-Cartan theory, Phys. Rev. D 35, 1185-1188 (1987)",
+      "stable_url": "https://doi.org/10.1103/PhysRevD.35.1185",
+      "locations": ["variational equation-of-state formulation"],
+      "signature": "source-specific",
+      "units": "source-specific",
+      "spin_normalization": "source-specific",
+      "assumptions": ["alternative variational fluid closure", "equation-of-state method"],
+      "equation_status": "primary alternative formulation",
+      "phase7_use": "evidence that thermodynamic closure is an additional choice"
+    },
+    {
+      "id": "S8",
+      "citation": "H. P. de Oliveira, Spinning fluids in the Einstein-Cartan theory: A variational formulation, Gen. Relativ. Gravit. 25, 473-481 (1993)",
+      "stable_url": "https://doi.org/10.1007/BF00756966",
+      "locations": ["variational formulation"],
+      "signature": "source-specific",
+      "units": "source-specific",
+      "spin_normalization": "source-specific",
+      "assumptions": ["variational spinning fluid"],
+      "equation_status": "primary alternative formulation",
+      "phase7_use": "Model A comparison only"
+    },
+    {
+      "id": "S9",
+      "citation": "S. Khakshournia and R. Mansouri, Revisiting the Israel junction conditions in Einstein-Cartan gravity, arXiv:2006.04044v1 (2020)",
+      "stable_url": "https://arxiv.org/html/2006.04044v1",
+      "locations": ["Sec. 2 Eqs. (1)-(6)", "Sec. 3 Eqs. (8)-(25)"],
+      "signature": "source uses a torsion convention T^sigma_mu nu=Gamma^sigma_nu mu-Gamma^sigma_mu nu",
+      "units": "G=c=1",
+      "spin_normalization": "surface torsion jump zeta_mu nu is source-defined",
+      "assumptions": ["non-null shell", "continuous induced metric", "tangential torsion continuity", "normal torsion discontinuity choice"],
+      "equation_status": "quoted boundary framework under explicit assumptions",
+      "phase7_use": "boundary ambiguity and no hidden junction condition"
+    },
+    {
+      "id": "S10",
+      "citation": "G. F. Bressange, On the extension of the concept of Thin Shells to the Einstein-Cartan Theory, Class. Quantum Grav. 17, 2509 (2000)",
+      "stable_url": "https://doi.org/10.1088/0264-9381/17/13/304",
+      "locations": ["thin-shell formalism with torsion"],
+      "signature": "source-specific",
+      "units": "source-specific",
+      "spin_normalization": "source-specific",
+      "assumptions": ["distributional torsion prescription"],
+      "equation_status": "quoted alternative boundary framework",
+      "phase7_use": "boundary comparison only"
+    },
+    {
+      "id": "S11",
+      "citation": "W. Florkowski, B. Friman, A. Jaiswal and E. Speranza, Relativistic fluid dynamics with spin, Phys. Rev. C 97, 041901 (2018), arXiv:1705.00587; E. Speranza, arXiv:1901.00352v1",
+      "stable_url": "https://arxiv.org/html/1901.00352v1",
+      "locations": ["Eqs. (1)-(15) of the review contribution"],
+      "signature": "(+---) in the displayed kinetic-hydrodynamic equations",
+      "units": "natural units in the hydrodynamic presentation",
+      "spin_normalization": "spin-polarization tensor and spin chemical potential; not Weyssenhoff EC normalization",
+      "assumptions": ["relativistic kinetic/statistical spin hydrodynamics", "local thermodynamic variables"],
+      "equation_status": "separate model branch",
+      "phase7_use": "Model C context only; never mixed with project q"
+    },
+    {
+      "id": "S12",
+      "citation": "Phase 3-6 internal reports in research/v3 through research/v6",
+      "stable_url": "repository://research/v3-research/v6",
+      "locations": ["research/v3/02_INDEPENDENT_EC_DERIVATION.md", "research/v5/01_COVARIANT_EQUATIONS.md", "research/v5/02_SPIN_FLUID_DERIVATION.md", "research/v6/12_PHASE6_FINAL_SCIENTIFIC_VERDICT.md"],
+      "signature": "(+---)",
+      "units": "project convention",
+      "spin_normalization": "selected random-spin/Weyssenhoff convention",
+      "assumptions": ["explicitly documented historical closures"],
+      "equation_status": "internal baseline",
+      "phase7_use": "starting state and preservation checks"
+    }
+  ],
+  "non_mixing_rule": "The Dirac-spinor source branch and separate kinetic spin-hydrodynamics branch are not used to change the selected Weyssenhoff coefficient."
+}

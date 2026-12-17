@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "symbolic_audit": "PASS",
+    "zenodo_unchanged": "PASS"
+  },
+  "decision": "CONDITIONAL-GO",
+  "full_generic_weyssenhoff": "NO-GO",
+  "limitations": [
+    "No full Model A principal symbol",
+    "No selected Riemann-Cartan exterior junction",
+    "No time evolution or collapse trajectory",
+    "No horizon, bounce, or baby-universe claim"
+  ],
+  "phase": 7,
+  "results_id": "V7-RESULTS-001",
+  "solver_authorized": false,
+  "solver_implemented": false,
+  "statistical_model": {
+    "assumptions": [
+      "common macroscopic flow",
+      "ideal density-level spin transport",
+      "zero mean spin",
+      "isotropic second correlation",
+      "commuting regular ensemble average",
+      "fixed transported s^2/n_f^2",
+      "no spin/boundary injection",
+      "effective rather than simultaneous raw radial conservation"
+    ],
+    "matter_symbol": "lambda*(-lambda^2*W+w*(1+w)*rho-2*q)",
+    "p_eff": "p-q",
+    "q": "kappa*(hbar*c)^2*n_f^2/32",
+    "rho_eff": "rho-q",
+    "sound_speed_squared": "[w*(1+w)*rho-2*q]/[(1+w)*rho-2*q]",
+    "status": "CONDITIONAL-GO"
+  }
+}

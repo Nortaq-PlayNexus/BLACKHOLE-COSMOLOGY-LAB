@@ -1,0 +1,16 @@
+{
+  "decision": "CONDITIONAL-GO_WITH_NO-GO_FOR_FULL_MODEL",
+  "files": {
+    "independent_phase7_audit.json": "6a45995203ede2d71674c830d6e4f880e0c87a8333129fb4dcd30dc026037060",
+    "investigation_register.json": "84f7d0381615b040962efde53e07a6da4b6ef291a80659a96404e75b2f22c07c",
+    "phase7_initialization.json": "e42cdf36f51080b761d0ff8f83882ce2961f5b2ab52e85eec5468276e9036376",
+    "phase7_results.json": "265408338a1087f6cf848e92fba750a85881436cf5b35ea970cb3b376b2b1e8e",
+    "reproduction_command.txt": "fbb43f6312b0789fd4265ff5a34a5c0d1d9949fe06cfc7c4495ed495eaf7751b",
+    "software_environment.json": "2c2f8843ed3decae9b82394374b855033c549716053f1f3d8ae1938bcf132f5a",
+    "source_bibliography.json": "75cfbde4bd3fb73f62031c23e9db6fcc6fc8d35e0e0644e9cb5606d4f21d5591",
+    "validation_summary.json": "cce49cd5c57e343135019bbb7fc2402b7c013310847ff85fd391d749403e83de",
+    "zenodo_hash_comparison.json": "555c4d88ec909dd0c9b200b34372eb570a4f8e94282398ea16611abe9ac51752",
+    "zenodo_pre_hashes.json": "a822c6574c46049957953be69b5d7cf77049adf2eac67c2a24a139a0e817cd7d"
+  },
+  "phase": "7"
+}

@@ -1,0 +1,136 @@
+{
+  "baseline_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\phase7_zenodo_pre_hashes.json",
+  "file_count": 14,
+  "files": [
+    {
+      "exists": true,
+      "path": "bisect_metadata.ps1",
+      "post_bytes": 2719,
+      "post_sha256": "acaf18a29bf878202935c734e10fce9f1e9d624f7367b3e0df156f50e9982164",
+      "pre_bytes": 2719,
+      "pre_sha256": "acaf18a29bf878202935c734e10fce9f1e9d624f7367b3e0df156f50e9982164",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "BLACKHOLE-COSMOLOGY-LAB-research-v2-v4.zip",
+      "post_bytes": 8084048,
+      "post_sha256": "6204317ef4f3d7b394d30cc951bab0614394395ff10c556ff113281e5a3e4da2",
+      "pre_bytes": 8084048,
+      "pre_sha256": "6204317ef4f3d7b394d30cc951bab0614394395ff10c556ff113281e5a3e4da2",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "build_bundle.py",
+      "post_bytes": 10604,
+      "post_sha256": "17eafab80654cdd2fd23e6383c71f3ef4fd9a58582cbc75ae5d1b6604a855f5b",
+      "pre_bytes": 10604,
+      "pre_sha256": "17eafab80654cdd2fd23e6383c71f3ef4fd9a58582cbc75ae5d1b6604a855f5b",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "bundle_manifest.json",
+      "post_bytes": 4638,
+      "post_sha256": "6891df69bc079d2db340f1378f52650516ba7be509fccadd7147f02a0ef45c63",
+      "pre_bytes": 4638,
+      "pre_sha256": "6891df69bc079d2db340f1378f52650516ba7be509fccadd7147f02a0ef45c63",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "controlled_browser_window.png",
+      "post_bytes": 236138,
+      "post_sha256": "49a0b5289b59e986646952a6c08303a803aa86a62f987a841613e4aa76a00720",
+      "pre_bytes": 236138,
+      "pre_sha256": "49a0b5289b59e986646952a6c08303a803aa86a62f987a841613e4aa76a00720",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "draft_record.json",
+      "post_bytes": 7618,
+      "post_sha256": "0e1ba1be90b6174c11ad1330541d13727bb1790fcd89e696b7911277f4b401d4",
+      "pre_bytes": 7618,
+      "pre_sha256": "0e1ba1be90b6174c11ad1330541d13727bb1790fcd89e696b7911277f4b401d4",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "fetch_draft.ps1",
+      "post_bytes": 675,
+      "post_sha256": "d6591e84adfa6e04d128f9eb866310fa87967b7e4d427b2b445036adc6393255",
+      "pre_bytes": 675,
+      "pre_sha256": "d6591e84adfa6e04d128f9eb866310fa87967b7e4d427b2b445036adc6393255",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "fetch_history.ps1",
+      "post_bytes": 898,
+      "post_sha256": "8c310f7f1a4f28388314c6631401497d1239e35731123d4d4c105a68e457f44d",
+      "pre_bytes": 898,
+      "pre_sha256": "8c310f7f1a4f28388314c6631401497d1239e35731123d4d4c105a68e457f44d",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "published_depositions.json",
+      "post_bytes": 250607,
+      "post_sha256": "c8ab9467cf5cc3c59eaf5771ccc1be3aa4484a6c3f082984dd939dcd0d32ba8c",
+      "pre_bytes": 250607,
+      "pre_sha256": "c8ab9467cf5cc3c59eaf5771ccc1be3aa4484a6c3f082984dd939dcd0d32ba8c",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "update_draft.ps1",
+      "post_bytes": 3589,
+      "post_sha256": "113d0a56154c912c2bfa8cef20564282348323e934f382f90a8c8dbb988664bc",
+      "pre_bytes": 3589,
+      "pre_sha256": "113d0a56154c912c2bfa8cef20564282348323e934f382f90a8c8dbb988664bc",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "update_draft_legacy.ps1",
+      "post_bytes": 3326,
+      "post_sha256": "724db548f3799c0c91ceacbab0a21de7ada7a968f08abc677f117ab1b33c6e79",
+      "pre_bytes": 3326,
+      "pre_sha256": "724db548f3799c0c91ceacbab0a21de7ada7a968f08abc677f117ab1b33c6e79",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "UPLOAD_INSTRUCTIONS.md",
+      "post_bytes": 2846,
+      "post_sha256": "016ba47cdf6fc04c4c4482205898ecdc2defed28af15d5954bd9e396228febed",
+      "pre_bytes": 2846,
+      "pre_sha256": "016ba47cdf6fc04c4c4482205898ecdc2defed28af15d5954bd9e396228febed",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "upload_to_zenodo.ps1",
+      "post_bytes": 3221,
+      "post_sha256": "f5de82aa213970d1402dde494af7e39fe693b83714f1c0d1179ad53d382a909e",
+      "pre_bytes": 3221,
+      "pre_sha256": "f5de82aa213970d1402dde494af7e39fe693b83714f1c0d1179ad53d382a909e",
+      "unchanged": true
+    },
+    {
+      "exists": true,
+      "path": "zenodo_metadata.json",
+      "post_bytes": 2102,
+      "post_sha256": "b462655d4e3af648baa3f4cf89f4e2fa868e0da36d9414a2f183a5837b0ed62e",
+      "pre_bytes": 2102,
+      "pre_sha256": "b462655d4e3af648baa3f4cf89f4e2fa868e0da36d9414a2f183a5837b0ed62e",
+      "unchanged": true
+    }
+  ],
+  "root": "research/zenodo",
+  "status": "PASS",
+  "unchanged": true,
+  "write_policy": "comparison only; research/zenodo was not modified"
+}

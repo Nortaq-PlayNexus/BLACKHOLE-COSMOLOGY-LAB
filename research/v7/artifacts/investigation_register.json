@@ -1,0 +1,82 @@
+{
+  "register_id": "V7-INV-001",
+  "phase": 7,
+  "scope": "Covariant random-spin/Weyssenhoff closure, ensemble transport, spherical source decomposition, conservation, well-posedness, and boundary data.",
+  "decision": "CONDITIONAL-GO",
+  "full_generic_model": "NO-GO",
+  "solver_authorized": false,
+  "findings": [
+    {
+      "id": "F7-01",
+      "statement": "Minimal ECSK Cartan torsion is algebraic for the selected action.",
+      "classification": "SOURCE-SUPPORTED",
+      "report": "02_COVARIANT_WEYSSENHOFF_RECONSTRUCTION.md"
+    },
+    {
+      "id": "F7-02",
+      "statement": "The selected scalar random-spin coefficient is q=kappa*(hbar*c)^2*n_f^2/32.",
+      "classification": "VERIFIED",
+      "report": "02_COVARIANT_WEYSSENHOFF_RECONSTRUCTION.md"
+    },
+    {
+      "id": "F7-03",
+      "statement": "Ideal density-level transport gives D_u(s^2)+2*Theta*s^2=0.",
+      "classification": "DERIVED",
+      "report": "03_SPIN_TRANSPORT_DERIVATION.md"
+    },
+    {
+      "id": "F7-04",
+      "statement": "Isotropic second-moment preservation follows under common-flow, passive-transport, commuting-average, and no-injection assumptions.",
+      "classification": "CONDITIONAL",
+      "report": "04_RANDOM_SPIN_AND_CORRELATION_ANALYSIS.md"
+    },
+    {
+      "id": "F7-05",
+      "statement": "Spherical symmetry alone permits radial-versus-tangential spin covariance.",
+      "classification": "VERIFIED_NEGATIVE",
+      "report": "04_RANDOM_SPIN_AND_CORRELATION_ANALYSIS.md"
+    },
+    {
+      "id": "F7-06",
+      "statement": "The full effective source can contain heat flux and anisotropic stress.",
+      "classification": "SOURCE-SUPPORTED",
+      "report": "05_EFFECTIVE_STRESS_ENERGY_DECOMPOSITION.md"
+    },
+    {
+      "id": "F7-07",
+      "statement": "General spherical conservation includes radial heat-flux and anisotropy terms.",
+      "classification": "VERIFIED",
+      "report": "05_EFFECTIVE_STRESS_ENERGY_DECOMPOSITION.md"
+    },
+    {
+      "id": "F7-08",
+      "statement": "The explicit statistical moment model is a conditional reduced closure.",
+      "classification": "CONDITIONAL-GO",
+      "report": "07_CANDIDATE_MODEL_COMPARISON.md"
+    },
+    {
+      "id": "F7-09",
+      "statement": "Raw and effective radial Euler equations are generically incompatible unless D_r(q)+2*q*a_r=0.",
+      "classification": "VERIFIED_NEGATIVE",
+      "report": "06_SPHERICAL_CLOSURE_AND_CONSERVATION.md"
+    },
+    {
+      "id": "F7-10",
+      "statement": "The reduced matter block has c_spin^2=[w*(1+w)*rho-2*q]/[(1+w)*rho-2*q].",
+      "classification": "VERIFIED_LOCALLY",
+      "report": "08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md"
+    },
+    {
+      "id": "F7-11",
+      "statement": "The full generic Weyssenhoff principal symbol is not established.",
+      "classification": "UNRESOLVED",
+      "report": "08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md"
+    },
+    {
+      "id": "F7-12",
+      "statement": "Riemann-Cartan exterior matching remains dependent on selected junction and surface-spin data.",
+      "classification": "UNRESOLVED",
+      "report": "08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md"
+    }
+  ]
+}
