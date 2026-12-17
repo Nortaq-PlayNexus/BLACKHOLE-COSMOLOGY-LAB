@@ -1,0 +1,96 @@
+{
+  "model_id": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+  "independent_of": [
+    "research.v5.engine",
+    "research.v4.engine",
+    "core"
+  ],
+  "signature": "+---",
+  "riemann_convention": "R^rho_sigma_mu_nu = d_mu Gamma^rho_nu_sigma - d_nu Gamma^rho_mu_sigma + Gamma Gamma - Gamma Gamma",
+  "source_references": [
+    "research/v5/01_COVARIANT_EQUATIONS.md",
+    "research/v5/02_SPIN_FLUID_DERIVATION.md",
+    "https://arxiv.org/html/2006.04044v1",
+    "https://doi.org/10.1007/BF01629248",
+    "https://doi.org/10.1088/0264-9381/17/13/304"
+  ],
+  "metric": [
+    "g_tt=N(t,r)^2",
+    "g_rr=-A(t,r)^2",
+    "g_theta_theta=-R(t,r)^2",
+    "g_phi_phi=-R(t,r)^2*sin(theta)^2"
+  ],
+  "geometry": {
+    "residuals": {
+      "Gtt": "0",
+      "Grr": "0",
+      "Gtheta": "0",
+      "Gphi": "0",
+      "Gtr_constraint": "0"
+    },
+    "checks": {
+      "Gtt": true,
+      "Grr": true,
+      "Gtheta": true,
+      "Gphi": true,
+      "Gtr_constraint": true
+    },
+    "pass": true,
+    "formulas": {
+      "Gtt": "(1 - Derivative(R(t, r), r)**2/A(t, r)**2)/R(t, r)**2 - 2*(Derivative(R(t, r), (r, 2))/A(t, r) - Derivative(A(t, r), r)*Derivative(R(t, r), r)/A(t, r)**2)/(A(t, r)*R(t, r)) + Derivative(R(t, r), t)**2/(N(t, r)**2*R(t, r)**2) + 2*Derivative(A(t, r), t)*Derivative(R(t, r), t)/(A(t, r)*N(t, r)**2*R(t, r))",
+      "Grr": "(1 - Derivative(R(t, r), r)**2/A(t, r)**2)/R(t, r)**2 + 2*(Derivative(R(t, r), (t, 2))/(N(t, r)*R(t, r)) - Derivative(R(t, r), t)**2/(N(t, r)*R(t, r)**2) - Derivative(N(t, r), t)*Derivative(R(t, r), t)/(N(t, r)**2*R(t, r)))/N(t, r) + 3*Derivative(R(t, r), t)**2/(N(t, r)**2*R(t, r)**2) - 2*Derivative(N(t, r), r)*Derivative(R(t, r), r)/(A(t, r)**2*N(t, r)*R(t, r))",
+      "Gtheta": "-(Derivative(R(t, r), (r, 2))/A(t, r) - Derivative(A(t, r), r)*Derivative(R(t, r), r)/A(t, r)**2)/(A(t, r)*R(t, r)) + (Derivative(A(t, r), (t, 2))/(A(t, r)*N(t, r)) - Derivative(A(t, r), t)*Derivative(N(t, r), t)/(A(t, r)*N(t, r)**2) - Derivative(A(t, r), t)**2/(A(t, r)**2*N(t, r)))/N(t, r) - (Derivative(N(t, r), (r, 2))/(A(t, r)*N(t, r)) - Derivative(N(t, r), r)**2/(A(t, r)*N(t, r)**2) - Derivative(A(t, r), r)*Derivative(N(t, r), r)/(A(t, r)**2*N(t, r)))/A(t, r) + (Derivative(R(t, r), (t, 2))/(N(t, r)*R(t, r)) - Derivative(R(t, r), t)**2/(N(t, r)*R(t, r)**2) - Derivative(N(t, r), t)*Derivative(R(t, r), t)/(N(t, r)**2*R(t, r)))/N(t, r) + Derivative(R(t, r), t)**2/(N(t, r)**2*R(t, r)**2) + Derivative(A(t, r), t)*Derivative(R(t, r), t)/(A(t, r)*N(t, r)**2*R(t, r)) - Derivative(N(t, r), r)*Derivative(R(t, r), r)/(A(t, r)**2*N(t, r)*R(t, r)) + Derivative(A(t, r), t)**2/(A(t, r)**2*N(t, r)**2) - Derivative(N(t, r), r)**2/(A(t, r)**2*N(t, r)**2)",
+      "mixed_constraint": "(Derivative(R(t, r), r, t)/A(t, r) - Derivative(A(t, r), t)*Derivative(R(t, r), r)/A(t, r)**2)/N(t, r) - Derivative(N(t, r), r)*Derivative(R(t, r), t)/(A(t, r)*N(t, r)**2)"
+    }
+  },
+  "conservation": {
+    "residuals": {
+      "energy_divergence": "0",
+      "momentum_divergence": "0"
+    },
+    "checks": {
+      "energy_divergence": true,
+      "momentum_divergence": true
+    },
+    "pass": true,
+    "energy_equation": "(p_r(t, r) + rho(t, r))*Derivative(A(t, r), t)/(A(t, r)*N(t, r)) + (2*p_t(t, r) + 2*rho(t, r))*Derivative(R(t, r), t)/(N(t, r)*R(t, r)) + Derivative(rho(t, r), t)/N(t, r)",
+    "momentum_equation": "(p_r(t, r) + rho(t, r))*Derivative(N(t, r), r)/(A(t, r)*N(t, r)) + (2*p_r(t, r) - 2*p_t(t, r))*Derivative(R(t, r), r)/(A(t, r)*R(t, r)) + Derivative(p_r(t, r), r)/A(t, r)"
+  },
+  "identities": {
+    "three_curvature": "-4*U(r)*Derivative(U(r), r)/r + (2 - 2*U(r)**2)/r**2",
+    "misner_sharp_compactness_residual": "0",
+    "null_expansion_product": "0",
+    "center_spherical_limit": "1",
+    "checks": {
+      "misner_sharp": true,
+      "null_product": true,
+      "center_limit": true
+    }
+  },
+  "homogeneous_limit": {
+    "residuals": {
+      "Gtt": "0",
+      "Grr": "0",
+      "Gtheta": "0",
+      "Gtr": "0"
+    },
+    "checks": {
+      "Gtt": true,
+      "Grr": true,
+      "Gtheta": true,
+      "Gtr": true
+    },
+    "pass": true
+  },
+  "all_checks_pass": true,
+  "checks": {
+    "geometry": true,
+    "conservation": true,
+    "homogeneous_limit": true,
+    "misner_sharp": true,
+    "null_product": true,
+    "center_limit": true
+  },
+  "time_evolution_status": "UNRESOLVED",
+  "four_dimensional_curvature_diagnostics": "NOT_IMPLEMENTED"
+}

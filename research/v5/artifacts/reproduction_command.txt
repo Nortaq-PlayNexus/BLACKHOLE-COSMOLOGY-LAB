@@ -1,0 +1,3 @@
+.\.venv\Scripts\python.exe research/v5/independent_spherical_derivation.py --output research/v5/artifacts/independent_derivation.json
+.\.venv\Scripts\python.exe research/v5/run_experiments.py --output-dir research/v5/artifacts
+.\.venv\Scripts\python.exe -m pytest research/v5/tests -q

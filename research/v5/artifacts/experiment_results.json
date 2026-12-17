@@ -1,0 +1,1938 @@
+{
+  "experiments": [
+    {
+      "artifact_names": [
+        "v5_exp_001.csv",
+        "v5_exp_001.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_001.csv": "6a05480c49beceaa3c8e13d4a8718246b69330994cf927998002998b4c9b92f9",
+        "v5_exp_001.npz": "e4aa94bb087783eb28b96cc4cbba6400f08cefec88c2f03c5f43a7ef28a85cdc",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 0.0,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 0.0,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 2.7329249974172853e-11,
+        "mass_consistency_max_absolute": 2.34375002783338e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 6.00000000000487,
+        "intrinsic_three_curvature_min": 5.9999999999453415
+      },
+      "experiment_id": "V5-EXP-001",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.4999984374999993,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.0,
+          "raw_density_ref": 0.1193662073189215,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.0,
+          "spin_fraction": 0.0,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "profile_name": "homogeneous",
+          "velocity_scale": 0.0,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {},
+        "spin_fraction": 0.0
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5000015625000007,
+        "effective_pressure": 0.03978873577297383,
+        "mass": 0.17677724772380995,
+        "number_density": 0.0,
+        "raw_density": 0.1193662073189215,
+        "raw_pressure": 0.03978873577297383,
+        "spin_correction": 0.0
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "zero-spin GR reference; no time evolution is claimed"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_002.csv",
+        "v5_exp_002.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_002.csv": "4c84b216482fa532d963710ffd3183105d701284f491f84acc40f3de477782d2",
+        "v5_exp_002.npz": "95be8b75e8a01a626525ddacb7698e1d2aba5be3a1e3e02473060b4ec5e98f84",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 0.0,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 0.0,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 2.7329694063382703e-11,
+        "mass_consistency_max_absolute": 2.3437500277223577e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 6.00000000000487,
+        "intrinsic_three_curvature_min": 5.9999999999453415
+      },
+      "experiment_id": "V5-EXP-002",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.4999984374999993,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "profile_name": "homogeneous",
+          "velocity_scale": 0.0,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {},
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5000015625000007,
+        "effective_pressure": 0.03183098861837907,
+        "mass": 0.17677724772380995,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "homogeneous EC slice compared with the Phase 4 initial state"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_003.csv",
+        "v5_exp_003.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_003.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
+        "v5_exp_003.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 4.163336342344337e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 6.938893903907228e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 3.1744384898502176e-11,
+        "mass_consistency_max_absolute": 3.2145205051523622e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 8.070000000000002,
+        "intrinsic_three_curvature_min": 5.578258189429304
+      },
+      "experiment_id": "V5-EXP-003",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.48903763769944625,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "profile_name": "central_density",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5109623623005537,
+        "effective_pressure": 0.031835353372594265,
+        "mass": 0.18065247565690956,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13131592231345926,
+        "raw_pressure": 0.04377197410448642,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_004.csv",
+        "v5_exp_004.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_004.csv": "b10ad315c14d7d077484b8e05c2d8efa60202c5376757e98e96a0d4f709258de",
+        "v5_exp_004.npz": "e2b5e554e67fd9acde7a17e2eb9fd6f973679142b0cf701e92f9e81d3ea27eee",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 3.469446951953614e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 2.268762955282e-11,
+        "mass_consistency_max_absolute": 2.5282796628500748e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.65814165285674,
+        "intrinsic_three_curvature_min": 5.266500000000001
+      },
+      "experiment_id": "V5-EXP-004",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.5031431289220103,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "profile_name": "fermion_number",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.4968568710779897,
+        "effective_pressure": 0.03181485299992737,
+        "mass": 0.17566543140918836,
+        "number_density": 0.12336418464790391,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.011952756350343851
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_005.csv",
+        "v5_exp_005.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_005.csv": "b6197fc843e055397ca01c0bc01b4ef9b031f0b145dd4783d5316b7c058a9640",
+        "v5_exp_005.npz": "6148179067e301a3405a842f5f81d1b40bb50496dde4506c31e2ffa384b1a262",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.3877787807814457e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.582334263616758e-11,
+        "mass_consistency_max_absolute": 2.6023050164192263e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.612305378510307,
+        "intrinsic_three_curvature_min": 4.626000000000001
+      },
+      "experiment_id": "V5-EXP-005",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.5093606300880558,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "spin_correction",
+        "profile_parameters": {
+          "profile_name": "spin_correction",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "spin_correction",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.49063936991194423,
+        "effective_pressure": 0.03171091893630898,
+        "mass": 0.17346721279091534,
+        "number_density": 0.12389937454921265,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.012056690413962241
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_006.csv",
+        "v5_exp_006.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_006.csv": "196899ffbc8f89c22cf0f7ca1e1161e690f1c93f65dbcbad54c97960d9f834a0",
+        "v5_exp_006.npz": "9efeabe1b13e770d6e3f370445b6c444bd6db19d8cfbf264069cd105b6e72e94",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 0.0,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.2073009258983802e-11,
+        "mass_consistency_max_absolute": 3.5937313501710477e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.625000000000001,
+        "intrinsic_three_curvature_min": 4.5600000000000005
+      },
+      "experiment_id": "V5-EXP-006",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.4999991718742433,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "profile_name": "homogeneous",
+          "velocity_scale": -0.25,
+          "velocity_shape": 0.6
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "velocity_scale": -0.25,
+          "velocity_shape": 0.6
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5000008281257566,
+        "effective_pressure": 0.03183098861837907,
+        "mass": 0.17677698808330602,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_007.csv",
+        "v5_exp_007.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_007.csv": "6216d479b5ba51ff838b5043e94589e4b96833f883878cf98147489f0df612e5",
+        "v5_exp_007.npz": "7487d59ad7deb0d5cf34ccc6c3e245b9fb51b06294c9f72d3a7eb68b04344603",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 3.469446951953614e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 9.908518450174597e-12,
+        "mass_consistency_max_absolute": 6.222879779249624e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 7.41,
+        "intrinsic_three_curvature_min": 5.760000000000001
+      },
+      "experiment_id": "V5-EXP-007",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.417497640625537,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "pressure_gradient",
+        "profile_parameters": {
+          "profile_name": "pressure_gradient",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "pressure_gradient",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5825023593744629,
+        "effective_pressure": 0.04277289095594688,
+        "mass": 0.20594568418542303,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.1641285350635171,
+        "raw_pressure": 0.05470951168783903,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "radial pressure gradient is supported only through the initial lapse closure",
+        "lapse responds to the radial effective-pressure gradient"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_008.csv",
+        "v5_exp_008.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_008.csv": "08a5ba626d34dc60527542f40c570dcff0467778697c7b4a47ea31a182b987bc",
+        "v5_exp_008.npz": "8a381a31ddb0d2cef490127eee3e3fff8eb28c711fea3cb39c95a4ce12664380",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "FAIL",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 1.7763568394002505e-15,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.734723475976807e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 7.58459961502922e-12,
+        "mass_consistency_max_absolute": 0.001252347617187487,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 7.280000000000001,
+        "intrinsic_three_curvature_min": -6393.9967000000015
+      },
+      "experiment_id": "V5-EXP-008",
+      "failure_reason": "center_regularity_failed",
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 0.9991888056163194,
+        "minimum_chi": 0.4174854218749997,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "invalid_center",
+        "profile_parameters": {
+          "profile_name": "invalid_center",
+          "velocity_scale": 0.0,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "invalid_center",
+        "profile_parameters": {},
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5825145781250003,
+        "effective_pressure": 0.04058451048843331,
+        "mass": 0.20595000416610432,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.1575633936609764,
+        "raw_pressure": 0.052521131220325465,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "deliberate nonzero central density gradient",
+        "deliberate nonzero central areal velocity",
+        "center regularity failed: zero central density gradient",
+        "center regularity failed: zero central velocity"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_009.csv",
+        "v5_exp_009.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_009.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
+        "v5_exp_009.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 4.163336342344337e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 6.938893903907228e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 3.1744384898502176e-11,
+        "mass_consistency_max_absolute": 3.2145205051523622e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 8.070000000000002,
+        "intrinsic_three_curvature_min": 5.578258189429304
+      },
+      "experiment_id": "V5-EXP-009",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.48903763769944625,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "profile_name": "central_density",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5109623623005537,
+        "effective_pressure": 0.031835353372594265,
+        "mass": 0.18065247565690956,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13131592231345926,
+        "raw_pressure": 0.04377197410448642,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_010.csv",
+        "v5_exp_010.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_010.csv": "2bcfe5ab690d4d002af7229f649e2412b41137c29dd52bb88b2b3852994b381f",
+        "v5_exp_010.npz": "8692c078764c10df217d47a3c37dd84ad7fe2c3b7f600f1e1a681311faaa441d",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 1.3877787807814457e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 6.938893903907228e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 5.4087401224478526e-11,
+        "mass_consistency_max_absolute": 2.451327755004229e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.759188935353777,
+        "intrinsic_three_curvature_min": 5.266500000000001
+      },
+      "experiment_id": "V5-EXP-010",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.5031430280887664,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "profile_name": "fermion_number",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.49685697191123357,
+        "effective_pressure": 0.03181485299992737,
+        "mass": 0.17566546705912361,
+        "number_density": 0.12336418464790391,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.011952756350343851
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_011.csv",
+        "v5_exp_011.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_011.csv": "0a8cf9cfa6f88fb275fc6c77edb9e4dccaa61062f9e799724c13f8f66537ff26",
+        "v5_exp_011.npz": "6d060a5240e5818025bc9926bb83d2021c8806b50f4a916f052bcf59b85dad3b",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.3877787807814457e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 7.989164885202626e-12,
+        "mass_consistency_max_absolute": 3.175459020833286e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 7.770000000000002,
+        "intrinsic_three_curvature_min": 5.460658189429305
+      },
+      "experiment_id": "V5-EXP-011",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.4890376149912015,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "profile_name": "central_density",
+          "velocity_scale": -0.3,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.3
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5109623850087985,
+        "effective_pressure": 0.031835353372594265,
+        "mass": 0.1806524836854865,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13131592231345926,
+        "raw_pressure": 0.04377197410448642,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_012.csv",
+        "v5_exp_012.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_012.csv": "39189ba732a825510a4ca094648850ea3f6566fb40113ef655ae183a2806180a",
+        "v5_exp_012.npz": "832b0913cab4fdddecb7aa8fae5e36072d35a4959827201964678341796bd33d",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.220446049250313e-16,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 5.551115123125783e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.9255708139098715e-11,
+        "mass_consistency_max_absolute": 1.2459684292977273e-05,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 30.900000000000006,
+        "intrinsic_three_curvature_min": 6.141460234183871
+      },
+      "experiment_id": "V5-EXP-012",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": -0.046199950192132994,
+        "trapped_point_count": 22
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "profile_name": "central_density",
+          "velocity_scale": -0.5,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "velocity_scale": -0.5
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 1.046199950192133,
+        "effective_pressure": 0.04271625987501003,
+        "mass": 0.36988753962894283,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.16395864182070655,
+        "raw_pressure": 0.05465288060690218,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "local trapped-surface feasibility only; this is not an evolved collapse"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_013.csv",
+        "v5_exp_013.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_013.csv": "39189ba732a825510a4ca094648850ea3f6566fb40113ef655ae183a2806180a",
+        "v5_exp_013.npz": "832b0913cab4fdddecb7aa8fae5e36072d35a4959827201964678341796bd33d",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.220446049250313e-16,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 5.551115123125783e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.9255708139098715e-11,
+        "mass_consistency_max_absolute": 1.2459684292977273e-05,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 30.900000000000006,
+        "intrinsic_three_curvature_min": 6.141460234183871
+      },
+      "experiment_id": "V5-EXP-013",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": -0.046199950192132994,
+        "trapped_point_count": 22
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "profile_name": "central_density",
+          "velocity_scale": -0.5,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "velocity_scale": -0.5
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 1.046199950192133,
+        "effective_pressure": 0.04271625987501003,
+        "mass": 0.36988753962894283,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.16395864182070655,
+        "raw_pressure": 0.05465288060690218,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "marginal chi=0 is a local apparent-horizon condition"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_014.csv",
+        "v5_exp_014.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_014.csv": "ebed4dbe86be47fe19e2a1bc9d7b0a8b59bccc96c43b4de32d34a6543cb68bdf",
+        "v5_exp_014.npz": "8ef4461ab77d0098b7e3c73aee659c9c8c6323be1b9ebff503a7dd1f9f379a42",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.3877787807814457e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.4526158054195548e-11,
+        "mass_consistency_max_absolute": 1.0113020898927516e-05,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.760000000000001,
+        "intrinsic_three_curvature_min": -0.240000000000001
+      },
+      "experiment_id": "V5-EXP-014",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.8633761421692138,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "profile_name": "surface_taper",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.12017309766671569,
+        "effective_pressure": 0.0,
+        "mass": 0.042487606138163964,
+        "number_density": 0.0,
+        "raw_density": 0.0,
+        "raw_pressure": 0.0,
+        "spin_correction": 0.0
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": []
+    },
+    {
+      "artifact_names": [
+        "v5_exp_015.csv",
+        "v5_exp_015.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_015.csv": "ebed4dbe86be47fe19e2a1bc9d7b0a8b59bccc96c43b4de32d34a6543cb68bdf",
+        "v5_exp_015.npz": "8ef4461ab77d0098b7e3c73aee659c9c8c6323be1b9ebff503a7dd1f9f379a42",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 2.7755575615628914e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.3877787807814457e-17,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 1.4526158054195548e-11,
+        "mass_consistency_max_absolute": 1.0113020898927516e-05,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 5.760000000000001,
+        "intrinsic_three_curvature_min": -0.240000000000001
+      },
+      "experiment_id": "V5-EXP-015",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.8633761421692138,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "profile_name": "surface_taper",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.12017309766671569,
+        "effective_pressure": 0.0,
+        "mass": 0.042487606138163964,
+        "number_density": 0.0,
+        "raw_density": 0.0,
+        "raw_pressure": 0.0,
+        "spin_correction": 0.0
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "local taper condition passes; complete Riemann-Cartan matching is UNRESOLVED"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_016_grid_101.csv",
+        "v5_exp_016_grid_101.npz",
+        "v5_exp_016_grid_201.csv",
+        "v5_exp_016_grid_201.npz",
+        "v5_exp_016_grid_401.csv",
+        "v5_exp_016_grid_401.npz",
+        "v5_exp_016_grid_801.csv",
+        "v5_exp_016_grid_801.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_016_grid_101.csv": "860a3bb3d46f2bfe0fab6083b6515159946c033a202f33926f6044695ac54ea9",
+        "v5_exp_016_grid_101.npz": "20cf920d24daedcf807bbde2ac737371e1a2ee67a882a6b9431d22a5b68ff8c3",
+        "v5_exp_016_grid_201.csv": "366e3d8ca3ad6cf3cda2b6a0183c00e421557f9670cda99be6279a3442c4ecb7",
+        "v5_exp_016_grid_201.npz": "eb1f19ef2714193420770a389b3d63f859f09729da5a35a373e1f14f93a3fd1f",
+        "v5_exp_016_grid_401.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
+        "v5_exp_016_grid_401.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
+        "v5_exp_016_grid_801.csv": "9188c205ecb8cf675d93a3923d2ceabb7c438ffd88d448b64d9767c5358912f2",
+        "v5_exp_016_grid_801.npz": "49859b772c5b0f0fd3a7e3e750a0777534dbb713e021e44f3273a16957d2e891",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 4.163336342344337e-17,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 6.938893903907228e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 3.1744384898502176e-11,
+        "mass_consistency_max_absolute": 3.2145205051523622e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 8.070000000000002,
+        "intrinsic_three_curvature_min": 5.578258189429304
+      },
+      "experiment_id": "V5-EXP-016",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "grid_convergence": [
+        {
+          "artifacts": [
+            "v5_exp_016_grid_101.csv",
+            "v5_exp_016_grid_101.npz"
+          ],
+          "classification": "PASS_WITH_LIMITATIONS",
+          "max_hamiltonian": 6.643574579356937e-13,
+          "max_mass_consistency": 5.135488893871528e-05,
+          "points": 101,
+          "surface_chi": 0.48901666858910847,
+          "surface_mass": 0.18065988935696722
+        },
+        {
+          "artifacts": [
+            "v5_exp_016_grid_201.csv",
+            "v5_exp_016_grid_201.npz"
+          ],
+          "classification": "PASS_WITH_LIMITATIONS",
+          "max_hamiltonian": 8.192557743313955e-12,
+          "max_mass_consistency": 1.285420482909729e-05,
+          "points": 201,
+          "surface_chi": 0.4890334438812564,
+          "surface_mass": 0.18065395839555012
+        },
+        {
+          "artifacts": [
+            "v5_exp_016_grid_401.csv",
+            "v5_exp_016_grid_401.npz"
+          ],
+          "classification": "PASS_WITH_LIMITATIONS",
+          "max_hamiltonian": 3.1744384898502176e-11,
+          "max_mass_consistency": 3.2145205051523622e-06,
+          "points": 401,
+          "surface_chi": 0.48903763769944625,
+          "surface_mass": 0.18065247565690956
+        },
+        {
+          "artifacts": [
+            "v5_exp_016_grid_801.csv",
+            "v5_exp_016_grid_801.npz"
+          ],
+          "classification": "PASS_WITH_LIMITATIONS",
+          "max_hamiltonian": 1.7145396213891217e-11,
+          "max_mass_consistency": 8.036907329840753e-07,
+          "points": 801,
+          "surface_chi": 0.4890386861536909,
+          "surface_mass": 0.1806521049723565
+        }
+      ],
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.48903763769944625,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "central_density",
+        "profile_parameters": {
+          "profile_name": "central_density",
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "profile": "central_density",
+        "resolutions": [
+          101,
+          201,
+          401,
+          801
+        ],
+        "spin_fraction": 0.1,
+        "time_convergence": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5109623623005537,
+        "effective_pressure": 0.031835353372594265,
+        "mass": 0.18065247565690956,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13131592231345926,
+        "raw_pressure": 0.04377197410448642,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "radial grid convergence is measured across the listed resolutions",
+        "temporal convergence remains UNRESOLVED because no evolution exists"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_017_gr.csv",
+        "v5_exp_017_gr.npz",
+        "v5_exp_017_ec.csv",
+        "v5_exp_017_ec.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_017_ec.csv": "4c84b216482fa532d963710ffd3183105d701284f491f84acc40f3de477782d2",
+        "v5_exp_017_ec.npz": "95be8b75e8a01a626525ddacb7698e1d2aba5be3a1e3e02473060b4ec5e98f84",
+        "v5_exp_017_gr.csv": "6a05480c49beceaa3c8e13d4a8718246b69330994cf927998002998b4c9b92f9",
+        "v5_exp_017_gr.npz": "e4aa94bb087783eb28b96cc4cbba6400f08cefec88c2f03c5f43a7ef28a85cdc",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "PASS_WITH_LIMITATIONS",
+      "comparison": {
+        "ec_classification": "PASS_WITH_LIMITATIONS",
+        "ec_surface_chi": 0.4999984374999993,
+        "ec_surface_mass": 0.17677724772380995,
+        "same_closed_geometry": true,
+        "zero_spin_classification": "PASS_WITH_LIMITATIONS",
+        "zero_spin_surface_chi": 0.4999984374999993,
+        "zero_spin_surface_mass": 0.17677724772380995
+      },
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 0.0,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 0.0,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 2.7329694063382703e-11,
+        "mass_consistency_max_absolute": 2.3437500277223577e-06,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 6.00000000000487,
+        "intrinsic_three_curvature_min": 5.9999999999453415
+      },
+      "experiment_id": "V5-EXP-017",
+      "failure_reason": null,
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 1.0,
+        "minimum_chi": 0.4999984374999993,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "profile_name": "homogeneous",
+          "velocity_scale": 0.0,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "comparison": [
+          "zero-spin GR",
+          "homogeneous EC"
+        ],
+        "points": 401
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5000015625000007,
+        "effective_pressure": 0.03183098861837907,
+        "mass": 0.17677724772380995,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.13130282805081367,
+        "raw_pressure": 0.04376760935027122,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "zero-spin and homogeneous comparisons are slice-level checks",
+        "Phase 4 time-trajectory reproduction remains a separate Phase 4 result"
+      ]
+    },
+    {
+      "artifact_names": [
+        "v5_exp_018_case_1.csv",
+        "v5_exp_018_case_1.npz",
+        "v5_exp_018_case_2.csv",
+        "v5_exp_018_case_2.npz",
+        "v5_exp_018_case_3.csv",
+        "v5_exp_018_case_3.npz",
+        "v5_geometry_overview.png"
+      ],
+      "artifact_sha256": {
+        "v5_exp_018_case_1.csv": "08a5ba626d34dc60527542f40c570dcff0467778697c7b4a47ea31a182b987bc",
+        "v5_exp_018_case_1.npz": "8a381a31ddb0d2cef490127eee3e3fff8eb28c711fea3cb39c95a4ce12664380",
+        "v5_exp_018_case_2.csv": "97ca9366f4dcd381eabaffad885bc413e131f190e1d92dc39402fed83cd68731",
+        "v5_exp_018_case_2.npz": "47305ffb3afbaf04fbe1564dad4f3b6b8e0acb841019aff527a7d9cad93ddea6",
+        "v5_exp_018_case_3.csv": "61b0b92a8784c3d75e3ddb6390d9a9c93dfa0e6a117242491dc06db48bd2255a",
+        "v5_exp_018_case_3.npz": "46432dffc69dfd376c4fb3832c3c2195bcb33540cf04d09a57081e84bf1abee8",
+        "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
+      },
+      "classification": "FAIL",
+      "conservation_residuals": {
+        "effective_energy_max_absolute": 1.7763568394002505e-15,
+        "full_spin_current": "UNRESOLVED",
+        "radial_momentum_max_absolute": 1.734723475976807e-18,
+        "raw_number_max_absolute": 0.0,
+        "scalar_spin_max_absolute": 0.0
+      },
+      "constraint_residuals": {
+        "hamiltonian_max_absolute": 7.58459961502922e-12,
+        "mass_consistency_max_absolute": 0.001252347617187487,
+        "mixed_radial_temporal_max_absolute": 0.0
+      },
+      "curvature_diagnostics": {
+        "four_dimensional_kretschmann": "NOT_IMPLEMENTED",
+        "four_dimensional_ricci": "NOT_IMPLEMENTED",
+        "intrinsic_three_curvature_max": 7.280000000000001,
+        "intrinsic_three_curvature_min": -6393.9967000000015
+      },
+      "experiment_id": "V5-EXP-018",
+      "failure_reason": "center_regularity_failed",
+      "grid_and_time_resolution": {
+        "gauge": "initial slice R(t0,r)=r",
+        "points": 401,
+        "surface_radius": 0.7071067811865476,
+        "time": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      },
+      "horizon_diagnostics": {
+        "event_horizon": "NOT_IMPLEMENTED",
+        "marginal_point_count": 0,
+        "maximum_chi": 0.9991888056163194,
+        "minimum_chi": 0.4174854218749997,
+        "trapped_point_count": 0
+      },
+      "initial_data": {
+        "gauge": "initial slice R(t0,r)=r",
+        "matter": {
+          "convention": "random-spin/Weyssenhoff local isotropic average",
+          "effective_density_ref": 0.1193662073189215,
+          "equation_of_state_w": 0.3333333333333333,
+          "hbar_times_c": 1.0,
+          "kappa": 25.132741228718345,
+          "number_density_ref": 0.12328088881229997,
+          "raw_density_ref": 0.13130282805081367,
+          "spin_alpha": 0.7853981633974483,
+          "spin_correction_ref": 0.011936620731892151,
+          "spin_fraction": 0.1,
+          "units": "normalized geometrized demonstration; G=c=hbar=1"
+        },
+        "profile": "invalid_center",
+        "profile_parameters": {
+          "profile_name": "invalid_center",
+          "velocity_scale": 0.0,
+          "velocity_shape": 0.0
+        }
+      },
+      "model_version": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+      "negative_cases": [
+        {
+          "artifacts": [
+            "v5_exp_018_case_1.csv",
+            "v5_exp_018_case_1.npz"
+          ],
+          "classification": "FAIL",
+          "constraint_perturbation": 0.0,
+          "failure_reason": "center_regularity_failed",
+          "profile": "invalid_center"
+        },
+        {
+          "artifacts": [
+            "v5_exp_018_case_2.csv",
+            "v5_exp_018_case_2.npz"
+          ],
+          "classification": "OUTSIDE_MODEL_DOMAIN",
+          "constraint_perturbation": 0.0,
+          "failure_reason": "negative_raw_density",
+          "profile": "invalid_negative_density"
+        },
+        {
+          "artifacts": [
+            "v5_exp_018_case_3.csv",
+            "v5_exp_018_case_3.npz"
+          ],
+          "classification": "FAIL",
+          "constraint_perturbation": 0.02,
+          "failure_reason": "hamiltonian_constraint_residual_exceeds_tolerance",
+          "profile": "homogeneous"
+        }
+      ],
+      "numerical_method": "analytic profile derivatives plus cumulative trapezoid integration of the radial Hamiltonian and lapse constraints",
+      "parameters": {
+        "negative_cases": [
+          {
+            "artifacts": [
+              "v5_exp_018_case_1.csv",
+              "v5_exp_018_case_1.npz"
+            ],
+            "classification": "FAIL",
+            "constraint_perturbation": 0.0,
+            "failure_reason": "center_regularity_failed",
+            "profile": "invalid_center"
+          },
+          {
+            "artifacts": [
+              "v5_exp_018_case_2.csv",
+              "v5_exp_018_case_2.npz"
+            ],
+            "classification": "OUTSIDE_MODEL_DOMAIN",
+            "constraint_perturbation": 0.0,
+            "failure_reason": "negative_raw_density",
+            "profile": "invalid_negative_density"
+          },
+          {
+            "artifacts": [
+              "v5_exp_018_case_3.csv",
+              "v5_exp_018_case_3.npz"
+            ],
+            "classification": "FAIL",
+            "constraint_perturbation": 0.02,
+            "failure_reason": "hamiltonian_constraint_residual_exceeds_tolerance",
+            "profile": "homogeneous"
+          }
+        ]
+      },
+      "source_convention": "random-spin/Weyssenhoff local isotropic average",
+      "surface_diagnostics": {
+        "compactness": 0.5825145781250003,
+        "effective_pressure": 0.04058451048843331,
+        "mass": 0.20595000416610432,
+        "number_density": 0.12328088881229997,
+        "raw_density": 0.1575633936609764,
+        "raw_pressure": 0.052521131220325465,
+        "spin_correction": 0.011936620731892151
+      },
+      "tolerances": {
+        "constraint_residual": 0.002,
+        "enthalpy_floor": 1e-12
+      },
+      "warnings": [
+        "deliberate nonzero central density gradient",
+        "deliberate nonzero central areal velocity",
+        "center regularity failed: zero central density gradient",
+        "center regularity failed: zero central velocity",
+        "negative cases remain in the artifact set",
+        "no failed case is relabelled a physical singularity"
+      ]
+    }
+  ],
+  "model_id": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+  "source_convention": "random-spin/Weyssenhoff local isotropic average",
+  "time_evolution": {
+    "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+    "status": "UNRESOLVED"
+  },
+  "units": "normalized geometrized demonstrations; G=c=hbar=1"
+}

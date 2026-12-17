@@ -1,0 +1,284 @@
+{
+  "experiments": [
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-001",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {},
+        "spin_fraction": 0.0
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-002",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {},
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-003",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-004",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-005",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "spin_correction",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-006",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "homogeneous",
+        "profile_parameters": {
+          "velocity_scale": -0.25,
+          "velocity_shape": 0.6
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-007",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "pressure_gradient",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "FAIL",
+      "experiment_id": "V5-EXP-008",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "invalid_center",
+        "profile_parameters": {},
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-009",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.2,
+          "velocity_shape": 0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-010",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "fermion_number",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-011",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "velocity_scale": -0.3
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-012",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "velocity_scale": -0.5
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-013",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "central_density",
+        "profile_parameters": {
+          "density_amplitude": 4.0,
+          "density_width": 0.6,
+          "velocity_scale": -0.5
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-014",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-015",
+      "parameters": {
+        "constraint_perturbation": 0.0,
+        "points": 401,
+        "profile": "surface_taper",
+        "profile_parameters": {
+          "velocity_scale": -0.2
+        },
+        "spin_fraction": 0.1
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-016",
+      "parameters": {
+        "profile": "central_density",
+        "resolutions": [
+          101,
+          201,
+          401,
+          801
+        ],
+        "spin_fraction": 0.1,
+        "time_convergence": {
+          "reason": "Phase 5 has no time-evolution PDE or time integrator; temporal convergence is not claimed",
+          "status": "UNRESOLVED"
+        }
+      }
+    },
+    {
+      "classification": "PASS_WITH_LIMITATIONS",
+      "experiment_id": "V5-EXP-017",
+      "parameters": {
+        "comparison": [
+          "zero-spin GR",
+          "homogeneous EC"
+        ],
+        "points": 401
+      }
+    },
+    {
+      "classification": "FAIL",
+      "experiment_id": "V5-EXP-018",
+      "parameters": {
+        "negative_cases": [
+          {
+            "artifacts": [
+              "v5_exp_018_case_1.csv",
+              "v5_exp_018_case_1.npz"
+            ],
+            "classification": "FAIL",
+            "constraint_perturbation": 0.0,
+            "failure_reason": "center_regularity_failed",
+            "profile": "invalid_center"
+          },
+          {
+            "artifacts": [
+              "v5_exp_018_case_2.csv",
+              "v5_exp_018_case_2.npz"
+            ],
+            "classification": "OUTSIDE_MODEL_DOMAIN",
+            "constraint_perturbation": 0.0,
+            "failure_reason": "negative_raw_density",
+            "profile": "invalid_negative_density"
+          },
+          {
+            "artifacts": [
+              "v5_exp_018_case_3.csv",
+              "v5_exp_018_case_3.npz"
+            ],
+            "classification": "FAIL",
+            "constraint_perturbation": 0.02,
+            "failure_reason": "hamiltonian_constraint_residual_exceeds_tolerance",
+            "profile": "homogeneous"
+          }
+        ]
+      }
+    }
+  ],
+  "matter_defaults": {
+    "convention": "random-spin/Weyssenhoff local isotropic average",
+    "effective_density_ref": 0.1193662073189215,
+    "equation_of_state_w": 0.3333333333333333,
+    "hbar_times_c": 1.0,
+    "kappa": 25.132741228718345,
+    "number_density_ref": 0.12328088881229997,
+    "raw_density_ref": 0.13130282805081367,
+    "spin_alpha": 0.7853981633974483,
+    "spin_correction_ref": 0.011936620731892151,
+    "spin_fraction": 0.1,
+    "units": "normalized geometrized demonstration; G=c=hbar=1"
+  },
+  "model_id": "V5-INHOMOGENEOUS-EC-INITIAL-DATA-1",
+  "source_convention": "random-spin/Weyssenhoff local isotropic average"
+}
