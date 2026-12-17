@@ -170,17 +170,18 @@ def _observational_section(result) -> str:
 
 
 def _interpretation(run: ExperimentRun) -> str:
-    if "reduced collapse" in str(run.config.model_id):
+    model_identifier = str(run.config.model_id)
+    if "collapse" in model_identifier:
         return (
             "The collapse workflow is a homogeneous reduced prototype. It cannot "
             "establish the behavior of the full Tolman metric or a matched black-hole interior."
         )
-    if "anisotropic" in str(run.config.model_id):
+    if "kantowski" in model_identifier or "anisotropic" in model_identifier:
         return (
             "The Kantowski–Sachs output tests the sourced prototype equations only. "
             "It does not test a general anisotropic Einstein–Cartan spacetime."
         )
-    if "einstein_cartan" in str(run.config.model_id):
+    if "einstein_cartan" in model_identifier:
         return (
             "A detected nonsingular bounce candidate would be conditional on the "
             "source-derived effective spin-fluid approximation and its parameters."

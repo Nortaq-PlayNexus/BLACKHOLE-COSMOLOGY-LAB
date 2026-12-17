@@ -10,6 +10,7 @@ import numpy as np
 from core.equations.gr import validate_gr_dimensions
 from core.models.config import ExperimentStatus, SolverConfig
 from core.models.result import SimulationResult
+from core.validation.independent import compare_component_paths
 
 
 @dataclass
@@ -46,7 +47,32 @@ def _boundary_check(result: SimulationResult) -> dict[str, Any]:
         for name in scale_names
         if np.min(result.data[name]) <= 0.0
     }
-    return {"passed": not negative, "non_positive_scales": negative}
+    density_names = [name for name in ("rho_m", "rho_r", "rho_vacuum", "n_f") if name in result.data]
+    negative_densities = {
+        name: float(np.min(result.data[name]))
+        for name in density_names
+        if np.min(result.data[name]) < 0.0
+    }
+    return {
+        "passed": not negative and not negative_densities,
+        "non_positive_scales": negative,
+        "negative_raw_densities": negative_densities,
+    }
+
+
+def _independent_check(result: SimulationResult) -> dict[str, Any]:
+    required = {"a", "rho_m", "rho_r"}
+    if not required.issubset(result.data):
+        return {"passed": False, "implemented": False, "reason": "component path unavailable"}
+    comparison = compare_component_paths(
+        result.data["a"],
+        a0=float(result.data["a"][0]),
+        rho_m0=float(result.data["rho_m"][0]),
+        rho_r0=float(result.data["rho_r"][0]),
+        rho_m=result.data["rho_m"],
+        rho_r=result.data["rho_r"],
+    )
+    return {"implemented": True, **comparison}
 
 
 def _residual_check(
@@ -140,6 +166,7 @@ def validate_simulation(
         absolute_tolerance=residual_tolerance,
     )
     checks["dimensions"] = {"passed": True}
+    checks["independent_implementation"] = _independent_check(result)
     try:
         validate_gr_dimensions()
     except ValueError as exc:
@@ -156,6 +183,11 @@ def validate_simulation(
         checks["continuity"]["passed"],
         checks["constraint"]["passed"],
         checks["dimensions"]["passed"],
+        (
+            checks["independent_implementation"].get("passed", True)
+            if checks["independent_implementation"].get("implemented", False)
+            else True
+        ),
     ]
     domain_event = any(
         name.endswith("scale_factor_floor") or name.endswith("_floor")

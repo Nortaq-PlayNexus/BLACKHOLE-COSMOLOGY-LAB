@@ -45,7 +45,7 @@ be used to claim tests that were not run.
 
 ## Verification outcomes
 
-* `scripts/test.ps1`: **22 passed**, 14 dependency deprecation warnings from
+* `scripts/test.ps1`: **24 passed**, 14 dependency deprecation warnings from
   Matplotlib/PyParsing; no test failures.
 * Offscreen PySide6 smoke launch: **passed**, 12 navigation pages constructed;
   the seeded library contained 6 records and the local history was readable.
