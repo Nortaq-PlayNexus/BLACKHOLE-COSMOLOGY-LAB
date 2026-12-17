@@ -1,6 +1,6 @@
 {
   "artifact_manifest": {
-    "file_count": 30,
+    "file_count": 31,
     "path": "research/v8/artifacts/sha256_manifest.json"
   },
   "blocked_dynamical_or_numerical_experiments": 9,
@@ -12,7 +12,7 @@
   },
   "completed_analytical_or_literature_audits": 6,
   "current_branch": "research/v8-dynamical-collapse",
-  "current_head": "d6be95eaa5376143caacbb554a5948a8e380a9cb",
+  "current_head": "43f04e2a9783fa4ec3b32341ead33e4cc4c9a62a",
   "curvature_history": "NOT_AVAILABLE",
   "decision": "NO-GO",
   "experiment_count": 15,
@@ -22,9 +22,11 @@
   "phase": 8,
   "preservation": {
     "current_branch": "research/v8-dynamical-collapse",
-    "current_head": "d6be95eaa5376143caacbb554a5948a8e380a9cb",
-    "historical_and_production_preserved": true,
-    "outside_phase8_new_paths": [],
+    "current_head": "43f04e2a9783fa4ec3b32341ead33e4cc4c9a62a",
+    "historical_and_production_preserved": false,
+    "outside_phase8_new_paths": [
+      "esearch/v8/11_FINAL_SCIENTIFIC_DECISION.md"
+    ],
     "preexisting_allowed_untracked": [
       "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v4.zip",
       "research/zenodo/UPLOAD_INSTRUCTIONS.md",
@@ -42,7 +44,9 @@
       "research/zenodo/zenodo_metadata.json"
     ],
     "starting_head": "64a8d58c76abcf056ab74fd7a1cdf24408b550cc",
-    "tracked_worktree_changes": [],
+    "tracked_worktree_changes": [
+      "esearch/v8/11_FINAL_SCIENTIFIC_DECISION.md"
+    ],
     "zenodo_material_modified_by_phase8": false
   },
   "results_id": "V8-RESULTS-001",

@@ -7,7 +7,7 @@
     "__pycache__",
     "sha256_manifest.json"
   ],
-  "file_count": 30,
+  "file_count": 31,
   "files": [
     {
       "bytes": 2882,
@@ -65,9 +65,9 @@
       "sha256": "14a25f6a70372f4ee6ed9c452f2ed71a719034e1119751d5c2ce656359117d47"
     },
     {
-      "bytes": 3593,
+      "bytes": 3991,
       "path": "research/v8/11_FINAL_SCIENTIFIC_DECISION.md",
-      "sha256": "b297abdb9fddf4d62b58ea97f828c6f283ccb3f5d043aa878a2124a9cd8bfcd8"
+      "sha256": "30795d6112ee697a4d50cd59720b618670690c40092beefd41aad7f776f8a37e"
     },
     {
       "bytes": 2356,
@@ -75,14 +75,19 @@
       "sha256": "06e0886d5fb10c0c97def0413b225590265a331fd8afd9dbe4bda348096d8af4"
     },
     {
+      "bytes": 2320,
+      "path": "research/v8/artifacts/historical_validation_summary.json",
+      "sha256": "718b60e1fbfa551a364e0b7a15b92f06de9dfac1292086f2a616374e62d43e4c"
+    },
+    {
       "bytes": 2794,
       "path": "research/v8/artifacts/independent_phase8_audit.json",
       "sha256": "e906c969b97b64f0209638011c4a4f899be95a8df47f9646bebc0f40b046a284"
     },
     {
-      "bytes": 2367,
+      "bytes": 2484,
       "path": "research/v8/artifacts/phase8_results.json",
-      "sha256": "84dd64ddf3e88ee28c24d8ce857e04e8dbb9aab23d8f4eb7fb15de97233e1055"
+      "sha256": "07ee2ade22ceac2e6c369a8b3799d28f8fa97d08ea9ea320d6005b940bc5cc36"
     },
     {
       "bytes": 130,

@@ -1,0 +1,84 @@
+{
+  "artifact_id": "V8-HISTORICAL-VALIDATION-001",
+  "phase": 8,
+  "test_suites": {
+    "phase_1_root_tests": {
+      "command": "python -m pytest tests -q",
+      "passed": 24,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_3_tests": {
+      "command": "python -m pytest research/v3/tests -q",
+      "passed": 4,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_4_tests": {
+      "command": "python -m pytest research/v4/tests -q",
+      "passed": 14,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_5_tests": {
+      "command": "python -m pytest research/v5/tests -q",
+      "passed": 20,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_6_tests": {
+      "command": "python -m pytest research/v6/tests -q",
+      "passed": 5,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_7_tests": {
+      "command": "python -m pytest research/v7/tests -q",
+      "passed": 5,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "phase_8_tests": {
+      "command": "python -m pytest research/v8/tests -q",
+      "passed": 5,
+      "failed": 0,
+      "status": "PASS"
+    }
+  },
+  "totals": {
+    "passed": 77,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "other_checks": {
+    "compileall": {
+      "command": "python -m compileall -q .",
+      "status": "PASS"
+    },
+    "git_diff_check": {
+      "command": "git diff --check; git diff --cached --check",
+      "status": "PASS"
+    },
+    "pip_check": {
+      "command": "python -m pip check",
+      "status": "PRE_EXISTING_ENVIRONMENT_CONFLICT",
+      "output": "transformers 4.57.6 has requirement huggingface-hub<1.0,>=0.34.0, but you have huggingface-hub 1.33.0."
+    },
+    "missing_gui_dependency_fixed": {
+      "package": "pyqtgraph",
+      "version": "0.13.7",
+      "status": "INSTALLED_TO_RUN_PROJECT_SUITE"
+    },
+    "phase8_sha256_manifest": "PASS",
+    "zenodo_14_file_preservation": "PASS"
+  },
+  "independent_audits": {
+    "phase_3_symbolic": "PASS",
+    "phase_4_closed_geometry": "PASS",
+    "phase_5_spherical_geometry": "PASS",
+    "phase_6_covariant": "PASS_WITH_LIMITATIONS",
+    "phase_7_symbolic": "PASS",
+    "phase_8_symbolic": "PASS"
+  },
+  "interpretation": "Tests and analytical audits pass under their documented scopes; they do not establish a Phase 8 collapse trajectory or bounce."
+}

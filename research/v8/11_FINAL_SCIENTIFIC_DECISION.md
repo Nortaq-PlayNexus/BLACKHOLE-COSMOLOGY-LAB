@@ -33,13 +33,19 @@ all possible Einstein–Cartan matter models: not ruled out
 | Trapped surfaces present? | Historical Phase 5 initial-slice local diagnostics only |
 | Exterior matching established? | No; unresolved |
 | Independent validation | Phase 8 symbolic audit passes its declared checks |
-| Historical tests | Recorded separately from Phase 8; no historical files are changed |
-| Phase 8 tests | Gate and audit tests are intended to pass |
+| Historical tests | Root/Phase 1: 24 passed; Phase 3: 4; Phase 4: 14; Phase 5: 20; Phase 6: 5; Phase 7: 5 |
+| Phase 8 tests | 5 passed; total project plus Phase 3–8 tests: 77 passed, 0 failed |
 | Artifact hashes | Generated in `artifacts/sha256_manifest.json` |
 | Preservation | Historical phases, production code, and `research/zenodo/` preserved |
 | Working tree | Phase 8 files are isolated; pre-existing `research/zenodo/` remains untracked |
 | Commit history | Phase 8 commits are recorded after validation |
 | Pushed or published? | No |
+
+The full project suite initially exposed one environmental GUI failure because
+`pyqtgraph` was absent. The pinned `pyqtgraph==0.13.7` dependency was installed
+without changing repository files; the final root suite then passed 24/24.
+`pip check` still reports the pre-existing unrelated conflict
+`transformers 4.57.6` versus `huggingface-hub 1.33.0`.
 
 ## 3. Scientific reason
 
