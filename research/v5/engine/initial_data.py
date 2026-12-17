@@ -164,6 +164,7 @@ class InitialDataResult:
     shear_squared: np.ndarray
     U: np.ndarray
     radial_metric: np.ndarray
+    proper_radial_distance: np.ndarray
     lapse: np.ndarray
     lapse_acceleration: np.ndarray
     mass: np.ndarray
@@ -215,6 +216,7 @@ class InitialDataResult:
             "shear_squared": self.shear_squared,
             "U": self.U,
             "radial_metric": self.radial_metric,
+            "proper_radial_distance": self.proper_radial_distance,
             "lapse": self.lapse,
             "lapse_acceleration": self.lapse_acceleration,
             "mass": self.mass,
@@ -280,13 +282,27 @@ class InitialDataResult:
                 else None
             ),
             "surface": {
+                "areal_radius": float(self.radius[-1]),
+                "proper_radial_distance": float(
+                    self.proper_radial_distance[-1]
+                ),
+                "velocity": float(self.velocity[-1]),
+                "lapse": float(self.lapse[-1]),
+                "radial_metric": float(self.radial_metric[-1]),
                 "raw_density": float(self.raw_density[-1]),
                 "raw_pressure": float(self.raw_pressure[-1]),
+                "radial_pressure": float(self.effective_pressure[-1]),
+                "tangential_pressure": float(self.effective_pressure[-1]),
                 "effective_pressure": float(self.effective_pressure[-1]),
                 "number_density": float(self.number_density[-1]),
                 "spin_correction": float(self.spin_correction[-1]),
                 "mass": float(self.mass[-1]),
                 "compactness": float(self.compactness[-1]),
+                "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
+                "spin_current": "UNRESOLVED",
+                "torsion_jump": "UNRESOLVED",
+                "induced_metric": "NOT_COMPUTED",
+                "extrinsic_curvature_jump": "NOT_COMPUTED",
             },
             "warnings": self.warnings,
             "metadata": self.metadata,
@@ -409,6 +425,14 @@ def build_initial_data(
     U[positive_z] = np.sqrt(z[positive_z])
     radial_metric = np.full_like(radius, np.nan)
     radial_metric[positive_z] = 1.0 / U[positive_z]
+    proper_radial_distance = np.full_like(radius, np.nan)
+    if np.all(np.isfinite(radial_metric)):
+        proper_radial_distance = np.zeros_like(radius)
+        proper_radial_distance[1:] = np.cumsum(
+            0.5
+            * (radial_metric[1:] + radial_metric[:-1])
+            * np.diff(radius)
+        )
     U_r = np.full_like(radius, np.nan)
     if np.all(positive_z):
         z_r = np.zeros_like(radius)
@@ -532,6 +556,7 @@ def build_initial_data(
             velocity,
             U,
             radial_metric,
+            proper_radial_distance,
             lapse,
             mass,
             chi,
@@ -594,6 +619,8 @@ def build_initial_data(
             "local_isotropic_average": CLASS_PASS_LIMITATIONS,
             "full_spin_current_transport": CLASS_UNRESOLVED,
             "heat_flux_and_anisotropic_stress": CLASS_UNRESOLVED,
+            "bulk_torsion": "algebraic_after_declared_spin_average",
+            "surface_torsion_jump": CLASS_UNRESOLVED,
         },
         "curvature_status": {
             "intrinsic_three_curvature": CLASS_PASS_LIMITATIONS,
@@ -626,6 +653,7 @@ def build_initial_data(
         shear_squared=shear_squared,
         U=U,
         radial_metric=radial_metric,
+        proper_radial_distance=proper_radial_distance,
         lapse=lapse,
         lapse_acceleration=lapse_acceleration,
         mass=mass,

@@ -7,8 +7,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_001.csv": "6a05480c49beceaa3c8e13d4a8718246b69330994cf927998002998b4c9b92f9",
-        "v5_exp_001.npz": "e4aa94bb087783eb28b96cc4cbba6400f08cefec88c2f03c5f43a7ef28a85cdc",
+        "v5_exp_001.csv": "0ead6ade69f21bde16baba2284887cc2ac8972071148c29482e4a1c3bc0b21bf",
+        "v5_exp_001.npz": "78563827da21b2095bfb55769be41061a69c333f4a2a85d1f8d3f8c2ae59583c",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -81,13 +81,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5000015625000007,
         "effective_pressure": 0.03978873577297383,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0,
         "mass": 0.17677724772380995,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.0,
+        "proper_radial_distance": 0.7853994647926069,
+        "radial_metric": 1.4142157720869664,
+        "radial_pressure": 0.03978873577297383,
         "raw_density": 0.1193662073189215,
         "raw_pressure": 0.03978873577297383,
-        "spin_correction": 0.0
+        "spin_correction": 0.0,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03978873577297383,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": 0.0
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -104,8 +116,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_002.csv": "4c84b216482fa532d963710ffd3183105d701284f491f84acc40f3de477782d2",
-        "v5_exp_002.npz": "95be8b75e8a01a626525ddacb7698e1d2aba5be3a1e3e02473060b4ec5e98f84",
+        "v5_exp_002.csv": "839fc841917a425155217cf30993bab21d29087aa76faec9e6dffc998b0cce28",
+        "v5_exp_002.npz": "548aa6dc78601ebe044e08c177f90c271aa9b0852f201e99caeddc18b1a360cb",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -178,13 +190,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5000015625000007,
         "effective_pressure": 0.03183098861837907,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0,
         "mass": 0.17677724772380995,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7853994647926069,
+        "radial_metric": 1.4142157720869664,
+        "radial_pressure": 0.03183098861837907,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03183098861837907,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": 0.0
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -201,8 +225,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_003.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
-        "v5_exp_003.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
+        "v5_exp_003.csv": "f46ff7b800370d3cfde3a88a80e120e28bfb465fd62a3c27297737d34ee5aa08",
+        "v5_exp_003.npz": "77bac41700c29c2ab93aef9cdc2bb3233699ba23feb657c87a832d2d8be03912",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -278,13 +302,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5109623623005537,
         "effective_pressure": 0.031835353372594265,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0887460960195472,
         "mass": 0.18065247565690956,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7858369786503661,
+        "radial_metric": 1.389642838346278,
+        "radial_pressure": 0.031835353372594265,
         "raw_density": 0.13131592231345926,
         "raw_pressure": 0.04377197410448642,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.031835353372594265,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.16970562748477144
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -299,8 +335,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_004.csv": "b10ad315c14d7d077484b8e05c2d8efa60202c5376757e98e96a0d4f709258de",
-        "v5_exp_004.npz": "e2b5e554e67fd9acde7a17e2eb9fd6f973679142b0cf701e92f9e81d3ea27eee",
+        "v5_exp_004.csv": "74f86ec3e0544c47fce0d775e8dfcfcf96e5eb2a086fdde4c1a814b93045ff21",
+        "v5_exp_004.npz": "a5eea522a6b03d6902dcbf111754dfd3d4306187df5484b327d4e7c9ecfe667a",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -376,13 +412,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.4968568710779897,
         "effective_pressure": 0.03181485299992737,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.9329085289354346,
         "mass": 0.17566543140918836,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12336418464790391,
+        "proper_radial_distance": 0.7784892080595963,
+        "radial_metric": 1.3710945300872268,
+        "radial_pressure": 0.03181485299992737,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.011952756350343851
+        "spin_correction": 0.011952756350343851,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03181485299992737,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.16970562748477144
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -397,8 +445,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_005.csv": "b6197fc843e055397ca01c0bc01b4ef9b031f0b145dd4783d5316b7c058a9640",
-        "v5_exp_005.npz": "6148179067e301a3405a842f5f81d1b40bb50496dde4506c31e2ffa384b1a262",
+        "v5_exp_005.csv": "204c6ffadc47b210d768ff6592ea20c0ddc964f03ee3d8171e53104e617510d5",
+        "v5_exp_005.npz": "584ddb87ba2e1ce8d1a3aa6389106114f1eb2c5bf60cde388b80f7fa02373e85",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -474,13 +522,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.49063936991194423,
         "effective_pressure": 0.03171091893630898,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.8382702382631952,
         "mass": 0.17346721279091534,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12389937454921265,
+        "proper_radial_distance": 0.775900525290923,
+        "radial_metric": 1.3631512257540979,
+        "radial_pressure": 0.03171091893630898,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.012056690413962241
+        "spin_correction": 0.012056690413962241,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03171091893630898,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.16970562748477144
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -495,8 +555,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_006.csv": "196899ffbc8f89c22cf0f7ca1e1161e690f1c93f65dbcbad54c97960d9f834a0",
-        "v5_exp_006.npz": "9efeabe1b13e770d6e3f370445b6c444bd6db19d8cfbf264069cd105b6e72e94",
+        "v5_exp_006.csv": "46f77ae7a5e771b0044b7bd993a840cc8e987d75c61b843b565b6ee937f7612a",
+        "v5_exp_006.npz": "63480ad69bdef2fc7086172f450ace9c62e59640bf6b28024af23c41c4827403",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -572,13 +632,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5000008281257566,
         "effective_pressure": 0.03183098861837907,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0,
         "mass": 0.17677698808330602,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7728440129421056,
+        "radial_metric": 1.313065265996842,
+        "radial_pressure": 0.03183098861837907,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03183098861837907,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.28284271247461906
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -593,8 +665,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_007.csv": "6216d479b5ba51ff838b5043e94589e4b96833f883878cf98147489f0df612e5",
-        "v5_exp_007.npz": "7487d59ad7deb0d5cf34ccc6c3e245b9fb51b06294c9f72d3a7eb68b04344603",
+        "v5_exp_007.csv": "8dc1b34a81ea407c973da34ef51a802163afe0a445e1bdd5ad82a6b4ec676982",
+        "v5_exp_007.npz": "b3f871fce0c7c3ceab9888511ce65f400d4b5d7dbe24516b1fc5b6b35ca9f61e",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -669,13 +741,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5825023593744629,
         "effective_pressure": 0.04277289095594688,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.9384192282170586,
         "mass": 0.20594568418542303,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7934053278262715,
+        "radial_metric": 1.5118619686692856,
+        "radial_pressure": 0.04277289095594688,
         "raw_density": 0.1641285350635171,
         "raw_pressure": 0.05470951168783903,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.04277289095594688,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.14142135623730953
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -693,8 +777,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_008.csv": "08a5ba626d34dc60527542f40c570dcff0467778697c7b4a47ea31a182b987bc",
-        "v5_exp_008.npz": "8a381a31ddb0d2cef490127eee3e3fff8eb28c711fea3cb39c95a4ce12664380",
+        "v5_exp_008.csv": "0461ee909751e596fe11b7644e431b2a314a73b85e33492ccc81f5218ad98905",
+        "v5_exp_008.npz": "731907dea07c258d92d5612c14d6aa47e8e6f24f86eeb53b0f929b9a3d220d56",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "FAIL",
@@ -767,13 +851,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5825145781250003,
         "effective_pressure": 0.04058451048843331,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.9492583692815488,
         "mass": 0.20595000416610432,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7953161250962515,
+        "radial_metric": 1.5294643040632723,
+        "radial_pressure": 0.04058451048843331,
         "raw_density": 0.1575633936609764,
         "raw_pressure": 0.052521131220325465,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.04058451048843331,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.1
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -793,8 +889,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_009.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
-        "v5_exp_009.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
+        "v5_exp_009.csv": "f46ff7b800370d3cfde3a88a80e120e28bfb465fd62a3c27297737d34ee5aa08",
+        "v5_exp_009.npz": "77bac41700c29c2ab93aef9cdc2bb3233699ba23feb657c87a832d2d8be03912",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -870,13 +966,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5109623623005537,
         "effective_pressure": 0.031835353372594265,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0887460960195472,
         "mass": 0.18065247565690956,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7858369786503661,
+        "radial_metric": 1.389642838346278,
+        "radial_pressure": 0.031835353372594265,
         "raw_density": 0.13131592231345926,
         "raw_pressure": 0.04377197410448642,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.031835353372594265,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.16970562748477144
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -891,8 +999,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_010.csv": "2bcfe5ab690d4d002af7229f649e2412b41137c29dd52bb88b2b3852994b381f",
-        "v5_exp_010.npz": "8692c078764c10df217d47a3c37dd84ad7fe2c3b7f600f1e1a681311faaa441d",
+        "v5_exp_010.csv": "1201b83874875a61b79a694c388f568861ca17fcd712c4a48e4901640fb007b8",
+        "v5_exp_010.npz": "951cf0efecc460778bee1d7893270cda7eb1c40e0760224981e32ef7d10a5d97",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -967,13 +1075,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.49685697191123357,
         "effective_pressure": 0.03181485299992737,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.9329085289354346,
         "mass": 0.17566546705912361,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12336418464790391,
+        "proper_radial_distance": 0.7796624278068808,
+        "radial_metric": 1.3825784364319296,
+        "radial_pressure": 0.03181485299992737,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.011952756350343851
+        "spin_correction": 0.011952756350343851,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03181485299992737,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.14142135623730953
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -988,8 +1108,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_011.csv": "0a8cf9cfa6f88fb275fc6c77edb9e4dccaa61062f9e799724c13f8f66537ff26",
-        "v5_exp_011.npz": "6d060a5240e5818025bc9926bb83d2021c8806b50f4a916f052bcf59b85dad3b",
+        "v5_exp_011.csv": "91e57601545239fbf4f65ca87b27f3ad6e25de33c962365e02796dc599129c07",
+        "v5_exp_011.npz": "c6a9c6a864dee36973969833957885ad0d882de0ae8d459147e3e4297e60c3fa",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1064,13 +1184,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5109623850087985,
         "effective_pressure": 0.031835353372594265,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0887460960195472,
         "mass": 0.1806524836854865,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7818141863400558,
+        "radial_metric": 1.368403184408489,
+        "radial_pressure": 0.031835353372594265,
         "raw_density": 0.13131592231345926,
         "raw_pressure": 0.04377197410448642,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.031835353372594265,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.21213203435596426
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1085,8 +1217,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_012.csv": "39189ba732a825510a4ca094648850ea3f6566fb40113ef655ae183a2806180a",
-        "v5_exp_012.npz": "832b0913cab4fdddecb7aa8fae5e36072d35a4959827201964678341796bd33d",
+        "v5_exp_012.csv": "9d61765b570ee49db891486cf7454ecdd4d278014150c07c2b88e06d6018c3b1",
+        "v5_exp_012.npz": "99d751f8b1bf679b7bc6aeb6efcfbe2189ce9c66ca6d5844545d62f2aa954e77",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1165,13 +1297,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 1.046199950192133,
         "effective_pressure": 0.04271625987501003,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.446039493336549,
         "mass": 0.36988753962894283,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 1.1370917240760097,
+        "radial_metric": 3.5623513735509675,
+        "radial_pressure": 0.04271625987501003,
         "raw_density": 0.16395864182070655,
         "raw_pressure": 0.05465288060690218,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.04271625987501003,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.3535533905932738
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1188,8 +1332,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_013.csv": "39189ba732a825510a4ca094648850ea3f6566fb40113ef655ae183a2806180a",
-        "v5_exp_013.npz": "832b0913cab4fdddecb7aa8fae5e36072d35a4959827201964678341796bd33d",
+        "v5_exp_013.csv": "9d61765b570ee49db891486cf7454ecdd4d278014150c07c2b88e06d6018c3b1",
+        "v5_exp_013.npz": "99d751f8b1bf679b7bc6aeb6efcfbe2189ce9c66ca6d5844545d62f2aa954e77",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1268,13 +1412,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 1.046199950192133,
         "effective_pressure": 0.04271625987501003,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.446039493336549,
         "mass": 0.36988753962894283,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 1.1370917240760097,
+        "radial_metric": 3.5623513735509675,
+        "radial_pressure": 0.04271625987501003,
         "raw_density": 0.16395864182070655,
         "raw_pressure": 0.05465288060690218,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.04271625987501003,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.3535533905932738
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1291,8 +1447,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_014.csv": "ebed4dbe86be47fe19e2a1bc9d7b0a8b59bccc96c43b4de32d34a6543cb68bdf",
-        "v5_exp_014.npz": "8ef4461ab77d0098b7e3c73aee659c9c8c6323be1b9ebff503a7dd1f9f379a42",
+        "v5_exp_014.csv": "eae926fb1372f8b2ea4147215bd03715b73a51a8d7c1842384944ebd4fa1d995",
+        "v5_exp_014.npz": "478124c64c81c453a26524f6f349ee7658436cea2712984d3f0b29f8204a9c29",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1367,13 +1523,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.12017309766671569,
         "effective_pressure": 0.0,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 16.913745375834004,
         "mass": 0.042487606138163964,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.0,
+        "proper_radial_distance": 0.7352504721881474,
+        "radial_metric": 1.0541939352146554,
+        "radial_pressure": 0.0,
         "raw_density": 0.0,
         "raw_pressure": 0.0,
-        "spin_correction": 0.0
+        "spin_correction": 0.0,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.0,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.14142135623730953
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1388,8 +1556,8 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_015.csv": "ebed4dbe86be47fe19e2a1bc9d7b0a8b59bccc96c43b4de32d34a6543cb68bdf",
-        "v5_exp_015.npz": "8ef4461ab77d0098b7e3c73aee659c9c8c6323be1b9ebff503a7dd1f9f379a42",
+        "v5_exp_015.csv": "eae926fb1372f8b2ea4147215bd03715b73a51a8d7c1842384944ebd4fa1d995",
+        "v5_exp_015.npz": "478124c64c81c453a26524f6f349ee7658436cea2712984d3f0b29f8204a9c29",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1464,13 +1632,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.12017309766671569,
         "effective_pressure": 0.0,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 16.913745375834004,
         "mass": 0.042487606138163964,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.0,
+        "proper_radial_distance": 0.7352504721881474,
+        "radial_metric": 1.0541939352146554,
+        "radial_pressure": 0.0,
         "raw_density": 0.0,
         "raw_pressure": 0.0,
-        "spin_correction": 0.0
+        "spin_correction": 0.0,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.0,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.14142135623730953
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1493,14 +1673,14 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_016_grid_101.csv": "860a3bb3d46f2bfe0fab6083b6515159946c033a202f33926f6044695ac54ea9",
-        "v5_exp_016_grid_101.npz": "20cf920d24daedcf807bbde2ac737371e1a2ee67a882a6b9431d22a5b68ff8c3",
-        "v5_exp_016_grid_201.csv": "366e3d8ca3ad6cf3cda2b6a0183c00e421557f9670cda99be6279a3442c4ecb7",
-        "v5_exp_016_grid_201.npz": "eb1f19ef2714193420770a389b3d63f859f09729da5a35a373e1f14f93a3fd1f",
-        "v5_exp_016_grid_401.csv": "2286b41919d59403bb52a5f0eb2939dda0360f44af9db53ccda6cb6eda4cc91c",
-        "v5_exp_016_grid_401.npz": "c9243ca062f6041f5bc948779677a7769fba168195d70bfe067d0aba463010a9",
-        "v5_exp_016_grid_801.csv": "9188c205ecb8cf675d93a3923d2ceabb7c438ffd88d448b64d9767c5358912f2",
-        "v5_exp_016_grid_801.npz": "49859b772c5b0f0fd3a7e3e750a0777534dbb713e021e44f3273a16957d2e891",
+        "v5_exp_016_grid_101.csv": "7a3f180617b60542c5823ba29eb18c2f26aac8daacd5b4577c73743db3035f81",
+        "v5_exp_016_grid_101.npz": "4701d9a4d72d22595f1951c57e2f1dd861034d7bca559a53dc563b921e68edff",
+        "v5_exp_016_grid_201.csv": "6b26b4739742eee893ba8025b44c1c14ddf1c8765206b1ad3a88faaad31eea70",
+        "v5_exp_016_grid_201.npz": "6056ce51f2f16ff001d7ff8592141e1888446cd1cdfac40b367011a821ceb43a",
+        "v5_exp_016_grid_401.csv": "f46ff7b800370d3cfde3a88a80e120e28bfb465fd62a3c27297737d34ee5aa08",
+        "v5_exp_016_grid_401.npz": "77bac41700c29c2ab93aef9cdc2bb3233699ba23feb657c87a832d2d8be03912",
+        "v5_exp_016_grid_801.csv": "f63d52861dd48e30bfa819106b0b8a8efa1e504c2986c6d981b9bd2524aeddab",
+        "v5_exp_016_grid_801.npz": "1970ad85172026ea99416a71f603f2cab8bfd34a1c29ab714a8e6a4f3a00d958",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1630,13 +1810,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5109623623005537,
         "effective_pressure": 0.031835353372594265,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0887460960195472,
         "mass": 0.18065247565690956,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7858369786503661,
+        "radial_metric": 1.389642838346278,
+        "radial_pressure": 0.031835353372594265,
         "raw_density": 0.13131592231345926,
         "raw_pressure": 0.04377197410448642,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.031835353372594265,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.16970562748477144
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1656,10 +1848,10 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_017_ec.csv": "4c84b216482fa532d963710ffd3183105d701284f491f84acc40f3de477782d2",
-        "v5_exp_017_ec.npz": "95be8b75e8a01a626525ddacb7698e1d2aba5be3a1e3e02473060b4ec5e98f84",
-        "v5_exp_017_gr.csv": "6a05480c49beceaa3c8e13d4a8718246b69330994cf927998002998b4c9b92f9",
-        "v5_exp_017_gr.npz": "e4aa94bb087783eb28b96cc4cbba6400f08cefec88c2f03c5f43a7ef28a85cdc",
+        "v5_exp_017_ec.csv": "839fc841917a425155217cf30993bab21d29087aa76faec9e6dffc998b0cce28",
+        "v5_exp_017_ec.npz": "548aa6dc78601ebe044e08c177f90c271aa9b0852f201e99caeddc18b1a360cb",
+        "v5_exp_017_gr.csv": "0ead6ade69f21bde16baba2284887cc2ac8972071148c29482e4a1c3bc0b21bf",
+        "v5_exp_017_gr.npz": "78563827da21b2095bfb55769be41061a69c333f4a2a85d1f8d3f8c2ae59583c",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "PASS_WITH_LIMITATIONS",
@@ -1741,13 +1933,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5000015625000007,
         "effective_pressure": 0.03183098861837907,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 1.0,
         "mass": 0.17677724772380995,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7853994647926069,
+        "radial_metric": 1.4142157720869664,
+        "radial_pressure": 0.03183098861837907,
         "raw_density": 0.13130282805081367,
         "raw_pressure": 0.04376760935027122,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.03183098861837907,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": 0.0
       },
       "tolerances": {
         "constraint_residual": 0.002,
@@ -1769,12 +1973,12 @@
         "v5_geometry_overview.png"
       ],
       "artifact_sha256": {
-        "v5_exp_018_case_1.csv": "08a5ba626d34dc60527542f40c570dcff0467778697c7b4a47ea31a182b987bc",
-        "v5_exp_018_case_1.npz": "8a381a31ddb0d2cef490127eee3e3fff8eb28c711fea3cb39c95a4ce12664380",
-        "v5_exp_018_case_2.csv": "97ca9366f4dcd381eabaffad885bc413e131f190e1d92dc39402fed83cd68731",
-        "v5_exp_018_case_2.npz": "47305ffb3afbaf04fbe1564dad4f3b6b8e0acb841019aff527a7d9cad93ddea6",
-        "v5_exp_018_case_3.csv": "61b0b92a8784c3d75e3ddb6390d9a9c93dfa0e6a117242491dc06db48bd2255a",
-        "v5_exp_018_case_3.npz": "46432dffc69dfd376c4fb3832c3c2195bcb33540cf04d09a57081e84bf1abee8",
+        "v5_exp_018_case_1.csv": "0461ee909751e596fe11b7644e431b2a314a73b85e33492ccc81f5218ad98905",
+        "v5_exp_018_case_1.npz": "731907dea07c258d92d5612c14d6aa47e8e6f24f86eeb53b0f929b9a3d220d56",
+        "v5_exp_018_case_2.csv": "02bb278dc8246541c1bbc515116b42c926ce5ac5a7cd399d0e42169bd85fb1c1",
+        "v5_exp_018_case_2.npz": "c3f4d7e4d71bb836472872c27d45a444c1993c376fb235bae8f5b117e3b1deae",
+        "v5_exp_018_case_3.csv": "10ec9c9b705ac8d5f6af76cd0b5e4e537812392c86cea23e6dbc2745de1f1b94",
+        "v5_exp_018_case_3.npz": "6391039049dc107408b7c3b9c59d703cf0b39bbe1504b4a7b9a09fbf8585cde5",
         "v5_geometry_overview.png": "36f331027143efd53907ad3d49efeb808d0084cbb0cc38066cfdfe9ca33dae1f"
       },
       "classification": "FAIL",
@@ -1906,13 +2110,25 @@
       },
       "source_convention": "random-spin/Weyssenhoff local isotropic average",
       "surface_diagnostics": {
+        "areal_radius": 0.7071067811865476,
         "compactness": 0.5825145781250003,
         "effective_pressure": 0.04058451048843331,
+        "extrinsic_curvature_jump": "NOT_COMPUTED",
+        "induced_metric": "NOT_COMPUTED",
+        "lapse": 0.9492583692815488,
         "mass": 0.20595000416610432,
+        "matter_flux": "ASSUMED_ZERO_UNDER_NO_FLUX_CLOSURE",
         "number_density": 0.12328088881229997,
+        "proper_radial_distance": 0.7953161250962515,
+        "radial_metric": 1.5294643040632723,
+        "radial_pressure": 0.04058451048843331,
         "raw_density": 0.1575633936609764,
         "raw_pressure": 0.052521131220325465,
-        "spin_correction": 0.011936620731892151
+        "spin_correction": 0.011936620731892151,
+        "spin_current": "UNRESOLVED",
+        "tangential_pressure": 0.04058451048843331,
+        "torsion_jump": "UNRESOLVED",
+        "velocity": -0.1
       },
       "tolerances": {
         "constraint_residual": 0.002,
