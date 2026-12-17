@@ -1,0 +1,94 @@
+{
+  "independent_checks": {
+    "analytic_bounce_scale_factor": 0.2,
+    "bounce_acceleration": 1047.197551173409,
+    "bounce_event_count": 1,
+    "bounce_event_scale_factor": 0.20000000000063267,
+    "bounce_event_scale_factor_error": 6.326605905826455e-13,
+    "bounce_event_time": 0.18509730966402893,
+    "bounce_event_velocity": -1.3322676295501878e-15,
+    "bounce_p_eff": -416.66666665744015,
+    "bounce_rho_eff": 3.954255589633249e-09,
+    "finite_solution": true,
+    "floor_event_count": 0,
+    "max_constraint_residual": 3.709059228640399e-07,
+    "max_exact_continuity_residual": 6.139089236967266e-12,
+    "positive_bounce_acceleration": true
+  },
+  "initial_conditions": {
+    "a0": 1.0,
+    "a_dot0": -2.8359261614488256,
+    "alpha": 0.7853981633974483,
+    "curvature_k": 0.0,
+    "initial_constraint_residual": 1.7763568394002505e-15,
+    "lambda": 0.0,
+    "min_scale_factor": 0.0001,
+    "n_f0": 0.22567583341910252,
+    "rho_r0": 1.0,
+    "spin_correction0": 0.04
+  },
+  "method": "independent direct transcription; scipy.solve_ivp",
+  "solver": {
+    "atol": 1e-12,
+    "message": "The solver successfully reached the end of the integration interval.",
+    "method": "DOP853",
+    "nfev": 1313,
+    "output_points": 1601,
+    "rtol": 1e-10,
+    "status": 0,
+    "success": true,
+    "t_end": 5.0
+  },
+  "solver_crosscheck": {
+    "BDF": {
+      "bounce_event_count": 1,
+      "bounce_event_scale_factor": 0.2000000000589053,
+      "bounce_event_time": 0.18509730934818,
+      "max_constraint_residual": 5.5197592701006215e-06,
+      "nfev": 2432,
+      "status": 0,
+      "success": true
+    },
+    "DOP853": {
+      "bounce_event_count": 1,
+      "bounce_event_scale_factor": 0.20000000000063267,
+      "bounce_event_time": 0.18509730966402893,
+      "max_constraint_residual": 3.709059228640399e-07,
+      "nfev": 1313,
+      "status": 0,
+      "success": true
+    },
+    "RK45": {
+      "bounce_event_count": 1,
+      "bounce_event_scale_factor": 0.19999999999620016,
+      "bounce_event_time": 0.18509730966158622,
+      "max_constraint_residual": 8.090976280072937e-07,
+      "nfev": 1916,
+      "status": 0,
+      "success": true
+    },
+    "Radau": {
+      "bounce_event_count": 1,
+      "bounce_event_scale_factor": 0.19999999999986046,
+      "bounce_event_time": 0.18509730966225285,
+      "max_constraint_residual": 4.81275037600426e-08,
+      "nfev": 13888,
+      "status": 0,
+      "success": true
+    }
+  },
+  "source_convention": {
+    "alpha": "kappa/32 in hbar=c=1",
+    "density": "rho_eff = rho - alpha*n_f^2",
+    "pressure": "p_eff = p - alpha*n_f^2",
+    "spin_density": "s^2 = n_f^2/8 in hbar=c=1"
+  },
+  "units": {
+    "G": 1.0,
+    "a_dimension": "dimensionless normalized scale factor",
+    "c": 1.0,
+    "density_dimension": "inverse-length-squared in geometrized units",
+    "hbar": 1.0,
+    "kappa": 25.132741228718345
+  }
+}
