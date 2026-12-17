@@ -1,0 +1,167 @@
+{
+  "excluded": [
+    ".mypy_cache",
+    ".pyc",
+    ".pyo",
+    ".pytest_cache",
+    "__pycache__",
+    "sha256_manifest.json"
+  ],
+  "file_count": 30,
+  "files": [
+    {
+      "bytes": 2882,
+      "path": "research/v8/00_INITIALIZATION_AND_SCOPE.md",
+      "sha256": "643a0a13c7bc2674d3c09db4cbd60c4a658476dcfce07d5ba6d9f849d725fddc"
+    },
+    {
+      "bytes": 3693,
+      "path": "research/v8/01_PHASE7_MODEL_RECONSTRUCTION.md",
+      "sha256": "766a85b8b8d2518062e44ff47eb76c898453a4c6dd4b5173639454e6cf48b9d8"
+    },
+    {
+      "bytes": 3110,
+      "path": "research/v8/02_DYNAMICAL_EQUATIONS.md",
+      "sha256": "418cdd2233234c17016918cedca3760ecf08af25d88db6f7d33bdad7c52ca119"
+    },
+    {
+      "bytes": 3649,
+      "path": "research/v8/03_INITIAL_DATA_AND_CONSTRAINTS.md",
+      "sha256": "31625cb3acc165ce221a7b1e806390d1497569f6e94aa8f91a8eaccc95488c14"
+    },
+    {
+      "bytes": 2071,
+      "path": "research/v8/04_NUMERICAL_METHOD.md",
+      "sha256": "45587c696f335f7766c8b3261ac854b38c263cb5e8ac6e59782564d91a0b2b4e"
+    },
+    {
+      "bytes": 2734,
+      "path": "research/v8/05_EXPERIMENT_RESULTS.md",
+      "sha256": "1443dee2c2eb907c281849729743f5fcde266203831a8a40fcc05baccc4644bd"
+    },
+    {
+      "bytes": 2476,
+      "path": "research/v8/06_BOUNCE_ANALYSIS.md",
+      "sha256": "397cc4b2a1aa65968c818df0911593c075bef7dbef0bf9b21c77a4b1f632f4d8"
+    },
+    {
+      "bytes": 1514,
+      "path": "research/v8/07_CURVATURE_AND_REGULARITY.md",
+      "sha256": "2f324ee6452b06022a1c8385a42da92e039ab1a65e9d4a7096d714ee34bc971e"
+    },
+    {
+      "bytes": 1307,
+      "path": "research/v8/08_HORIZON_AND_CAUSAL_ANALYSIS.md",
+      "sha256": "912be72128a9cf413e0f78fba28001b5d497bd0d0481f90f1cd895f7aed3d859"
+    },
+    {
+      "bytes": 1560,
+      "path": "research/v8/09_EXTERIOR_MATCHING.md",
+      "sha256": "4d7487110042576d813f3fe3c66d2a3dcc62125968426757f1ec1b2387ae0acd"
+    },
+    {
+      "bytes": 1602,
+      "path": "research/v8/10_INDEPENDENT_VALIDATION.md",
+      "sha256": "14a25f6a70372f4ee6ed9c452f2ed71a719034e1119751d5c2ce656359117d47"
+    },
+    {
+      "bytes": 3593,
+      "path": "research/v8/11_FINAL_SCIENTIFIC_DECISION.md",
+      "sha256": "b297abdb9fddf4d62b58ea97f828c6f283ccb3f5d043aa878a2124a9cd8bfcd8"
+    },
+    {
+      "bytes": 2356,
+      "path": "research/v8/12_LIMITATIONS_AND_NEXT_STEPS.md",
+      "sha256": "06e0886d5fb10c0c97def0413b225590265a331fd8afd9dbe4bda348096d8af4"
+    },
+    {
+      "bytes": 2794,
+      "path": "research/v8/artifacts/independent_phase8_audit.json",
+      "sha256": "e906c969b97b64f0209638011c4a4f899be95a8df47f9646bebc0f40b046a284"
+    },
+    {
+      "bytes": 2367,
+      "path": "research/v8/artifacts/phase8_results.json",
+      "sha256": "84dd64ddf3e88ee28c24d8ce857e04e8dbb9aab23d8f4eb7fb15de97233e1055"
+    },
+    {
+      "bytes": 130,
+      "path": "research/v8/artifacts/reproduction_command.txt",
+      "sha256": "568c669c2e188c9948d85863ba6e91feabcbf56cc2e275516f4473074e3cdefd"
+    },
+    {
+      "bytes": 597,
+      "path": "research/v8/artifacts/software_environment.json",
+      "sha256": "223734a057e41facf7473e1fbbdd8976e073b1d593ce5351e2a8ed0c121da736"
+    },
+    {
+      "bytes": 6159,
+      "path": "research/v8/artifacts/source_bibliography.json",
+      "sha256": "39c75d969e8b4b4a6098ba215220c552c82b066e2a0d34017ce7658aee0a65e7"
+    },
+    {
+      "bytes": 472,
+      "path": "research/v8/engine/README.md",
+      "sha256": "17c101306400a5c1f98d09e75e6c74cd38064e66f4ff7e6e3df30f67a90f9cee"
+    },
+    {
+      "bytes": 12719,
+      "path": "research/v8/experiments/phase8_investigation_register.json",
+      "sha256": "1b829333b3f959146103e7d834e20783591b061c424f05439f19d870b7362fce"
+    },
+    {
+      "bytes": 268,
+      "path": "research/v8/experiments/README.md",
+      "sha256": "dad2de7afd8de5bbcb3ee445cad0eabd4d46ccde64aaa2e1effcc6856a90692d"
+    },
+    {
+      "bytes": 3690,
+      "path": "research/v8/README.md",
+      "sha256": "8dbd6119f35661c3022a0efceecabf9417d8b8da2ca296be5058a121b4676b01"
+    },
+    {
+      "bytes": 6026,
+      "path": "research/v8/sources/bibliography.json",
+      "sha256": "c14d7f6b1d3e9b8b203927f1156536d8889eed152aa105cd4ef659964766b003"
+    },
+    {
+      "bytes": 435,
+      "path": "research/v8/sources/README.md",
+      "sha256": "1e525fa773d68cbbc7b233ac886d18431dd3256728957f64fd785e3db874d3ac"
+    },
+    {
+      "bytes": 21,
+      "path": "research/v8/tests/__init__.py",
+      "sha256": "d88b5febae016deaf55b4ecb52c400654aeb23878ec66d2dc72c77f79c461c1e"
+    },
+    {
+      "bytes": 2741,
+      "path": "research/v8/tests/test_phase8_gate.py",
+      "sha256": "6b023439275b14c7725ae846ad0e877ec43c498005b35448fc59449dd6c1ba18"
+    },
+    {
+      "bytes": 55,
+      "path": "research/v8/validation/__init__.py",
+      "sha256": "c6f792c6a2272080a3a0b59f2b781f05795e112095d9b248486094f10e083b34"
+    },
+    {
+      "bytes": 8792,
+      "path": "research/v8/validation/run_phase8_validation.py",
+      "sha256": "65999f7ddb416d54fedaeb9e2ac3ae792e1d04fc6d0d0e39b707b1cf01da6086"
+    },
+    {
+      "bytes": 51,
+      "path": "research/v8/verification/__init__.py",
+      "sha256": "e15bf3024047a352d3e1f00f71de923ea2f059fc1cd8ef7e2f345d4f55106764"
+    },
+    {
+      "bytes": 16150,
+      "path": "research/v8/verification/independent_phase8_audit.py",
+      "sha256": "d090bb411e9cf7594db345e188bed8ca8bd9e53880f065656a06edecc2ed1a8d"
+    }
+  ],
+  "manifest_id": "V8-SHA256-001",
+  "note": "The manifest excludes itself and generated Python caches.",
+  "phase": 8,
+  "root": "research/v8"
+}

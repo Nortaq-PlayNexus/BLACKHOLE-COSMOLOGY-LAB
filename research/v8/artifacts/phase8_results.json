@@ -1,0 +1,60 @@
+{
+  "artifact_manifest": {
+    "file_count": 30,
+    "path": "research/v8/artifacts/sha256_manifest.json"
+  },
+  "blocked_dynamical_or_numerical_experiments": 9,
+  "bounce": "NOT_ESTABLISHED",
+  "causal_domain_analysis": {
+    "interpretation": "standard causal matter-domain bound is reached first",
+    "radiation_positive_acceleration_threshold": "q > rho/2",
+    "radiation_sound_speed_bound": "q <= 2*rho/9"
+  },
+  "completed_analytical_or_literature_audits": 6,
+  "current_branch": "research/v8-dynamical-collapse",
+  "current_head": "d6be95eaa5376143caacbb554a5948a8e380a9cb",
+  "curvature_history": "NOT_AVAILABLE",
+  "decision": "NO-GO",
+  "experiment_count": 15,
+  "exterior_matching": "UNRESOLVED",
+  "independent_audit": "PASS",
+  "inhomogeneous_collapse": "NOT_ESTABLISHED",
+  "phase": 8,
+  "preservation": {
+    "current_branch": "research/v8-dynamical-collapse",
+    "current_head": "d6be95eaa5376143caacbb554a5948a8e380a9cb",
+    "historical_and_production_preserved": true,
+    "outside_phase8_new_paths": [],
+    "preexisting_allowed_untracked": [
+      "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v4.zip",
+      "research/zenodo/UPLOAD_INSTRUCTIONS.md",
+      "research/zenodo/bisect_metadata.ps1",
+      "research/zenodo/build_bundle.py",
+      "research/zenodo/bundle_manifest.json",
+      "research/zenodo/controlled_browser_window.png",
+      "research/zenodo/draft_record.json",
+      "research/zenodo/fetch_draft.ps1",
+      "research/zenodo/fetch_history.ps1",
+      "research/zenodo/published_depositions.json",
+      "research/zenodo/update_draft.ps1",
+      "research/zenodo/update_draft_legacy.ps1",
+      "research/zenodo/upload_to_zenodo.ps1",
+      "research/zenodo/zenodo_metadata.json"
+    ],
+    "starting_head": "64a8d58c76abcf056ab74fd7a1cdf24408b550cc",
+    "tracked_worktree_changes": [],
+    "zenodo_material_modified_by_phase8": false
+  },
+  "results_id": "V8-RESULTS-001",
+  "solver_authorized": false,
+  "solver_implemented": false,
+  "source_bibliography": "research/v8/sources/bibliography.json",
+  "starting_head": "64a8d58c76abcf056ab74fd7a1cdf24408b550cc",
+  "status_counts": {
+    "BLOCKED": 9,
+    "COMPLETED_ANALYTICAL_ONLY": 5,
+    "COMPLETED_LITERATURE_AUDIT": 1
+  },
+  "trajectory_artifacts": [],
+  "trapped_surface_evolution": "NOT_TESTED"
+}

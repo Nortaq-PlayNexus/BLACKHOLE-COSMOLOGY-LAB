@@ -1,0 +1,133 @@
+{
+  "bibliography_id": "V8-SOURCES-001",
+  "external_sources": [
+    {
+      "citation": "Hehl, F. W., von der Heyde, P., Kerlick, G. D. (1974), General relativity with spin and torsion and its deviations from Einstein's theory, Physical Review D 10, 1066.",
+      "id": "S1",
+      "role": "foundational Einstein–Cartan spin-fluid reference",
+      "url": "https://doi.org/10.1103/PhysRevD.10.1066"
+    },
+    {
+      "citation": "Popławski, N. (2012), Nonsingular, Big-Bounce Cosmology from Spinor-Torsion Coupling, arXiv:1111.4595v2.",
+      "id": "S2",
+      "role": "Cartan equation, Dirac branch, and Weyssenhoff comparison",
+      "url": "https://arxiv.org/html/1111.4595v2"
+    },
+    {
+      "citation": "Popławski, N. (2016), Cosmology with Torsion: An Alternative to Cosmic Inflation, arXiv:1410.3881v2.",
+      "id": "S3",
+      "role": "random-spin-fluid reduction and homogeneous equations",
+      "url": "https://arxiv.org/html/1410.3881v2"
+    },
+    {
+      "citation": "Cubero, D. and Popławski, N. (2020), arXiv:1906.11824v1.",
+      "id": "S4",
+      "role": "distinct Dirac-spinor thermodynamic branch; not mixed into Phase 8",
+      "url": "https://arxiv.org/html/1906.11824v1"
+    },
+    {
+      "citation": "Popławski, N. (2021), Gravitational collapse of a fluid with torsion into a universe in a black hole, arXiv:2008.02136v2.",
+      "id": "S5",
+      "role": "historical Tolman-collapse source and homogeneous specialization",
+      "url": "https://arxiv.org/html/2008.02136v2"
+    },
+    {
+      "citation": "Brechet, S. D., Hobson, M. P., and Lasenby, A. N. (2007), Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1.",
+      "id": "S6",
+      "role": "derivative spin stress and spin-transport structure",
+      "url": "https://arxiv.org/abs/0706.2367"
+    },
+    {
+      "citation": "Arkuszewski, W., Kopczyński, W., and Ponomariev, V. N. (1975), Matching conditions in the Einstein-Cartan theory of gravitation, Communications in Mathematical Physics 45, 183–190.",
+      "id": "S7",
+      "role": "Einstein–Cartan matching conditions",
+      "url": "https://doi.org/10.1007/BF01629248"
+    },
+    {
+      "citation": "Bressange, G. F. (2000), On the extension of the concept of Thin Shells to the Einstein-Cartan Theory, Classical and Quantum Gravity 17, 2509.",
+      "id": "S8",
+      "role": "distributional shell and nonsymmetric-source conditions",
+      "url": "https://doi.org/10.1088/0264-9381/17/13/304"
+    },
+    {
+      "citation": "Khakshournia, S. and Mansouri, R. (2020), Revisiting the Israel junction conditions in Einstein-Cartan gravity, arXiv:2006.04044v1.",
+      "id": "S9",
+      "role": "generalized extrinsic curvature under explicit torsion-jump assumptions",
+      "url": "https://arxiv.org/abs/2006.04044"
+    },
+    {
+      "citation": "Luz, P. and Mena, F. C. (2025), Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1.",
+      "id": "S10",
+      "role": "geometric Cauchy result with prescribed sufficiently regular matter; scope limit",
+      "url": "https://arxiv.org/abs/2505.22590"
+    }
+  ],
+  "project_sources": [
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 3 source-convention reconciliation.",
+      "id": "P3-01",
+      "path": "research/v3/01_SOURCE_CONVENTION_RECONCILIATION.md",
+      "role": "separates the random-spin/Weyssenhoff and Dirac-spinor branches"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 3 independent Einstein–Cartan derivation.",
+      "id": "P3-02",
+      "path": "research/v3/02_INDEPENDENT_EC_DERIVATION.md",
+      "role": "selected coefficient, effective source, and homogeneous identities"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 4 homogeneous Tolman–Einstein–Cartan model specification.",
+      "id": "P4-01",
+      "path": "research/v4/00_MODEL_SPECIFICATION.md",
+      "role": "historical closed-FLRW reference and evidence limits"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 5 covariant spherical equations.",
+      "id": "P5-01",
+      "path": "research/v5/01_COVARIANT_EQUATIONS.md",
+      "role": "general spherical geometry and initial-slice identities"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 5 finite surface and matching specification.",
+      "id": "P5-02",
+      "path": "research/v5/04_BOUNDARY_AND_MATCHING_SPECIFICATION.md",
+      "role": "boundary and Einstein–Cartan junction evidence boundary"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 6 covariant equation audit.",
+      "id": "P6-01",
+      "path": "research/v6/01_COVARIANT_EQUATION_AUDIT.md",
+      "role": "spin derivative stress and transport closure deficit"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 6 initial-value and well-posedness.",
+      "id": "P6-02",
+      "path": "research/v6/03_INITIAL_VALUE_AND_WELL_POSEDNESS.md",
+      "role": "gauge, constraints, characteristic, center, and boundary gaps"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 random-spin and correlation analysis.",
+      "id": "P7-01",
+      "path": "research/v7/04_RANDOM_SPIN_AND_CORRELATION_ANALYSIS.md",
+      "role": "conditional isotropic moment and averaging assumptions"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 spherical closure and conservation.",
+      "id": "P7-02",
+      "path": "research/v7/06_SPHERICAL_CLOSURE_AND_CONSERVATION.md",
+      "role": "reduced equations, general source equations, and constraints"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 well-posedness and boundary analysis.",
+      "id": "P7-03",
+      "path": "research/v7/08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md",
+      "role": "local matter symbol and solver gate"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 final GO/NO-GO decision.",
+      "id": "P7-04",
+      "path": "research/v7/11_FINAL_GO_NO_GO_DECISION.md",
+      "role": "starting scientific decision"
+    }
+  ]
+}

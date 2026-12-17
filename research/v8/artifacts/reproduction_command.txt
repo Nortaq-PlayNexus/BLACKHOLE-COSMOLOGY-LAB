@@ -1,0 +1,2 @@
+python research/v8/validation/run_phase8_validation.py --output-dir research/v8/artifacts
+python -m pytest research/v8/tests -q
