@@ -1,0 +1,88 @@
+{
+  "model_id": "V4-HOMOGENEOUS-EC-RSF-1",
+  "independent_of": [
+    "core",
+    "research.v4.engine"
+  ],
+  "signature": "+---",
+  "riemann_convention": "R^rho_sigma_mu_nu = d_mu Gamma^rho_nu_sigma - d_nu Gamma^rho_mu_sigma + Gamma Gamma - Gamma Gamma",
+  "source_references": [
+    "https://arxiv.org/html/2008.02136v2",
+    "research/v4/01_EQUATION_DERIVATION.md"
+  ],
+  "metric": [
+    "g_xx=1",
+    "g_RR=-a(x)^2",
+    "g_theta_theta=-a(x)^2*sin(R)^2",
+    "g_phi_phi=-a(x)^2*sin(R)^2*sin(theta)^2"
+  ],
+  "nonzero_christoffel": {
+    "Gamma^x_RR": "a(x)*Derivative(a(x), x)",
+    "Gamma^x_thetatheta": "a(x)*sin(R)**2*Derivative(a(x), x)",
+    "Gamma^x_phiphi": "a(x)*sin(R)**2*sin(theta)**2*Derivative(a(x), x)",
+    "Gamma^R_xR": "Derivative(a(x), x)/a(x)",
+    "Gamma^R_Rx": "Derivative(a(x), x)/a(x)",
+    "Gamma^R_thetatheta": "-sin(2*R)/2",
+    "Gamma^R_phiphi": "-sin(R)*sin(theta)**2*cos(R)",
+    "Gamma^theta_xtheta": "Derivative(a(x), x)/a(x)",
+    "Gamma^theta_thetax": "Derivative(a(x), x)/a(x)",
+    "Gamma^theta_Rtheta": "1/tan(R)",
+    "Gamma^theta_thetaR": "1/tan(R)",
+    "Gamma^phi_xphi": "Derivative(a(x), x)/a(x)",
+    "Gamma^phi_phix": "Derivative(a(x), x)/a(x)",
+    "Gamma^phi_Rphi": "1/tan(R)",
+    "Gamma^phi_phiR": "1/tan(R)",
+    "Gamma^phi_thetaphi": "1/tan(theta)",
+    "Gamma^phi_phitheta": "1/tan(theta)"
+  },
+  "geometry": {
+    "expected": {
+      "G00": "(3*Derivative(a(x), x)**2 + 3)/a(x)**2",
+      "Gii": "(2*a(x)*Derivative(a(x), (x, 2)) + Derivative(a(x), x)**2 + 1)/a(x)**2",
+      "R_LC": "-6*(Derivative(a(x), x)**2 + 1)/a(x)**2 - 6*Derivative(a(x), (x, 2))/a(x)"
+    },
+    "residuals": {
+      "G00": "0",
+      "GRR": "0",
+      "Gtheta_theta": "0",
+      "Gphi_phi": "0",
+      "G0R": "0",
+      "ricci_scalar": "0"
+    },
+    "pass": true,
+    "checks": {
+      "G00": true,
+      "GRR": true,
+      "Gtheta_theta": true,
+      "Gphi_phi": true,
+      "G0R": true,
+      "ricci_scalar": true
+    }
+  },
+  "matter": {
+    "conservation_residual": "0",
+    "constraint_preservation_residual": "0",
+    "checks": {
+      "conservation": true,
+      "constraint_preservation": true
+    },
+    "pass": true,
+    "constraint_definition": "-a_state**2*kappa*(-q_state + rho_state)/3 + velocity**2 + 1"
+  },
+  "closed_reduction": {
+    "turning_polynomial": "y^2 - A*y + B = 0 for y=a^2",
+    "A": "a_ref**4*kappa*rho_ref/3",
+    "B": "a_ref**6*kappa*q_ref/3",
+    "velocity_squared_residual": "0",
+    "tolman_radial_integral_residual": "0",
+    "center_areal_radius_ratio": "1",
+    "misner_sharp_compactness_residual": "0",
+    "checks": {
+      "closed_constraint": true,
+      "tolman_radial_integral": true,
+      "center_regular_limit": true,
+      "misner_sharp_compactness": true
+    }
+  },
+  "all_checks_pass": true
+}
