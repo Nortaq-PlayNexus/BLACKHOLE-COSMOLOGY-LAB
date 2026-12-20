@@ -1,0 +1,549 @@
+{
+  "category_counts": {
+    "OBSOLETE_SUPERSEDED": 4,
+    "REPRODUCIBLE_BUILD_ARTIFACT": 53,
+    "REQUIRED_EVIDENCE": 10
+  },
+  "file_count": 67,
+  "inventory_id": "V13-ZENODO-RECOVERY-001",
+  "items": [
+    {
+      "bytes": 2719,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/bisect_metadata.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "acaf18a29bf878202935c734e10fce9f1e9d624f7367b3e0df156f50e9982164"
+    },
+    {
+      "bytes": 592078,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "8f8985acacfb8c38f38207b3b95815d0b23eba9165907b5aa22ae5bd018bb1d6"
+    },
+    {
+      "bytes": 756974,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part02.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "f4355bfe83bad3ca60373cabd962b96deb2329ef7bdac7fc843cacb3b2e3572f"
+    },
+    {
+      "bytes": 784879,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part03.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "e46891ec6958991fd35b89c3b501cd9abbcfa21638ceb2792e7581904b5fd456"
+    },
+    {
+      "bytes": 573476,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part04.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "c6f073b9b02fe2776b76a2f896fb50351e9a59dcf9730acfed072e62df2b7f14"
+    },
+    {
+      "bytes": 760117,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part05.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "6a27d7beeeec8d7d7c1f942e3a1f7d222665ddfab28c268ddb5c03563b25c8f4"
+    },
+    {
+      "bytes": 756687,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part06.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "60fcd401e4ede45b35ddeffba1cc5c7bf47db01ccdf31ee5dcfd60cc474ec197"
+    },
+    {
+      "bytes": 407267,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part07.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "4d85d08f40ede32aef5773e0fdcb282dc5be3eb99720e406e3e07c8c0c280f6a"
+    },
+    {
+      "bytes": 806691,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part08.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "2f9aaee5d4d92cd87c0000be3ab4544cbb84111b6b67fb6ba9debf2a158f6f1d"
+    },
+    {
+      "bytes": 774615,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part09.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "2b50147f8ceb72cdeec25f6c8985634d392afe5cd99d8c717bce9dbdd3d45dd1"
+    },
+    {
+      "bytes": 811574,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part10.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "4189f04c25675e84a35c29e970845ed2b87b53f4f1bf0caf5405149ae7948c37"
+    },
+    {
+      "bytes": 416723,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10-part11.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "dd469199c70c3c3f72b37d9e7144535fd03e00e082a4fe7070373ff758fa2cdd"
+    },
+    {
+      "bytes": 7425127,
+      "category": "OBSOLETE_SUPERSEDED",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10.zip",
+      "preservation_action": "RETAIN",
+      "reason": "superseded by a later split/published representation; retained for provenance",
+      "sha256": "69665d616c064c3c517034b0aeb667bee6b52591bbd0787bf4036e7f417ac003"
+    },
+    {
+      "bytes": 8084048,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v4.zip",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "6204317ef4f3d7b394d30cc951bab0614394395ff10c556ff113281e5a3e4da2"
+    },
+    {
+      "bytes": 10604,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/build_bundle.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "17eafab80654cdd2fd23e6383c71f3ef4fd9a58582cbc75ae5d1b6604a855f5b"
+    },
+    {
+      "bytes": 10610,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/build_bundle_v2.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "5f482520e370f86f6034de95c56844dbfb2fbbf4cd4d9a7155544010448e0cdd"
+    },
+    {
+      "bytes": 7704,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/build_bundle_v2_split.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "d37ae4e419788025d6c7755a7a75438cfa85846b2dedc44de2ff4ad0a325fee7"
+    },
+    {
+      "bytes": 4464,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/build_phase12_release_candidate.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "4f00944a8a4cd2622ced0e327ef61a35edcf223c1fc1d8c4c3f3a75d64e01554"
+    },
+    {
+      "bytes": 8640,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/build_stage_bundles.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "e826c5b34ea482f810e20f2dfb0dc69ef046b5732c13398cfedb56d64ad38e5d"
+    },
+    {
+      "bytes": 4638,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/bundle_manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "6891df69bc079d2db340f1378f52650516ba7be509fccadd7147f02a0ef45c63"
+    },
+    {
+      "bytes": 16344,
+      "category": "OBSOLETE_SUPERSEDED",
+      "path": "research/zenodo/bundle_manifest_v2.json",
+      "preservation_action": "RETAIN",
+      "reason": "superseded by a later split/published representation; retained for provenance",
+      "sha256": "e3a869111428e82690a2bd393dc8d853431f98ffd6274051e8c67275d9e3ff67"
+    },
+    {
+      "bytes": 20042,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/bundle_manifest_v2_split.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "aaa696e6b3f3d7621c6103c0fcecce4b8269ac52ed4655171e2cfa41dced2052"
+    },
+    {
+      "bytes": 236138,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/controlled_browser_window.png",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "49a0b5289b59e986646952a6c08303a803aa86a62f987a841613e4aa76a00720"
+    },
+    {
+      "bytes": 7618,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/draft_record.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "0e1ba1be90b6174c11ad1330541d13727bb1790fcd89e696b7911277f4b401d4"
+    },
+    {
+      "bytes": 9100,
+      "category": "OBSOLETE_SUPERSEDED",
+      "path": "research/zenodo/draft_record_v2.json",
+      "preservation_action": "RETAIN",
+      "reason": "superseded by a later split/published representation; retained for provenance",
+      "sha256": "cf4d3e26000b5a0fbede2e1ab40a27749d5482183c7f2c51e3072539251a4cef"
+    },
+    {
+      "bytes": 675,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/fetch_draft.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "d6591e84adfa6e04d128f9eb866310fa87967b7e4d427b2b445036adc6393255"
+    },
+    {
+      "bytes": 898,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/fetch_history.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "8c310f7f1a4f28388314c6631401497d1239e35731123d4d4c105a68e457f44d"
+    },
+    {
+      "bytes": 8916,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/publish_stage_chain.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "37a28bb8c7b3c494622f1eedaddc0b45d8c1735777fc5b0ae90566226a2b2404"
+    },
+    {
+      "bytes": 250607,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/published_depositions.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "c8ab9467cf5cc3c59eaf5771ccc1be3aa4484a6c3f082984dd939dcd0d32ba8c"
+    },
+    {
+      "bytes": 6000,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/stage_publication_receipt.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "65a90fe7954e9070a998754d793508ff317b4b3afc3ce402d7e3113e1cd81a1f"
+    },
+    {
+      "bytes": 776534,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase05/BLACKHOLE-COSMOLOGY-LAB-research-phase05-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "73576eb07296c2f19fa0f770f0fb51aa0f7d2c17d2bfb001759bb1ebae9ef017"
+    },
+    {
+      "bytes": 690514,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase05/BLACKHOLE-COSMOLOGY-LAB-research-phase05-part02.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "c7d583b7e01660fbbf007bf2424daddcd9be4d6f5a96fa168857a1ce99225055"
+    },
+    {
+      "bytes": 622594,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase05/BLACKHOLE-COSMOLOGY-LAB-research-phase05-part03.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "fb39eb36a63ab99a0aa31a49be2423279bcd395c32794c7109ed1668d065c7f6"
+    },
+    {
+      "bytes": 4400,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase05/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "b721f1aa57dbbfd73aad29e4683a9dc092611f8d2237041a7ec9d12956449c85"
+    },
+    {
+      "bytes": 1051,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase05/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "6265eec57607de1da65dbea58b30abe68e9b42a951ccea40e0543ff90a782620"
+    },
+    {
+      "bytes": 69563,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase06/BLACKHOLE-COSMOLOGY-LAB-research-phase06-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "f7df3faca2235d7ece8ca09b5aafc51e7196649629b29069d81a4a7f26c0dc7d"
+    },
+    {
+      "bytes": 3571,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase06/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "3e5bb55fd27846c0a296c49491063b4a21f6ccfcaf57549b81bd6494e15770f3"
+    },
+    {
+      "bytes": 950,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase06/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "f7202f588e2aa967c7f1d1827ae25788def02d86990b380e2b1228de3cc1f665"
+    },
+    {
+      "bytes": 62511,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase07/BLACKHOLE-COSMOLOGY-LAB-research-phase07-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "bb75111d76254ca0fecbb6bce4b16382b5ecc80566639a529facc0ef6b05338c"
+    },
+    {
+      "bytes": 2845,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase07/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "ffbf2587a69d825090c23eee4a02d99a691b3b1ce5e6995dcdfa39e1367018d4"
+    },
+    {
+      "bytes": 1008,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase07/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "ad64fe5decc1e7b4b1940450c515c0d54dd611421b13c935dccc015e83a779a2"
+    },
+    {
+      "bytes": 56830,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase08/BLACKHOLE-COSMOLOGY-LAB-research-phase08-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "cec1948ea4c9e3ee1d7239e35498ea1c91da738f5ba5fc79577267f5d06b7218"
+    },
+    {
+      "bytes": 2953,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase08/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "7aba127d07836e82bc6d78463e60fa09773ff8aa5cb971e8fb51bc315469ae3a"
+    },
+    {
+      "bytes": 1064,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase08/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "96c21cee5cc0fce5746e0b91254ec5d8b0a4dff2c032c09d1a92db467e109a0b"
+    },
+    {
+      "bytes": 97799,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase09/BLACKHOLE-COSMOLOGY-LAB-research-phase09-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "342313125fbd5fe1aa7ae12d67a78664c1c657b8a40cd2b90f5d189f64ec4a34"
+    },
+    {
+      "bytes": 3135,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase09/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "47973b1dac69881b7c0f482240a77f13ae966545cd3bda2636f57057e1e17349"
+    },
+    {
+      "bytes": 1037,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase09/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "bd15f1ecf01934c9696f46840e6c1c237546dc171c2cd178ead010b249d807e4"
+    },
+    {
+      "bytes": 143055,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase10/BLACKHOLE-COSMOLOGY-LAB-research-phase10-part01.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "37b9d6e32aa58e11376aa67663e20f9a18df880ce90079d9a3ca01cc2d5a0c64"
+    },
+    {
+      "bytes": 3978,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase10/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "36e6b832927ccbdb967211e1ffba5caf5b72bb1481b211159f614ebce308d97f"
+    },
+    {
+      "bytes": 1211,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase10/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "90cf109edf4d34df3ff5dc71482e73d77eb6c3c6644042d2e27c32039c102576"
+    },
+    {
+      "bytes": 82860,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase12-rc/BLACKHOLE-COSMOLOGY-LAB-research-phase12-rc.zip",
+      "preservation_action": "RETAIN",
+      "reason": "locally rebuilt archive part; reproducible from the recorded scripts and source trees",
+      "sha256": "a970703e7fa1282b1b971431f634e22a53fd88ca660eee5d17ddccdf7c240fa3"
+    },
+    {
+      "bytes": 3363,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase12-rc/manifest.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "405a9a93077807e173421872f453e2b30670549988ba876e833588d1257542d5"
+    },
+    {
+      "bytes": 1579,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/phase12-rc/metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "d0f83b18927c9c5c82fe45903a97b8178caa6b26f9bc915f24f5c03e7a53b0c7"
+    },
+    {
+      "bytes": 1397,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/stages/stage_summary.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "5cd593c626eb923c285b0f9bf9a6014f77187c17bf6bad24e06de750681204b4"
+    },
+    {
+      "bytes": 3589,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/update_draft.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "113d0a56154c912c2bfa8cef20564282348323e934f382f90a8c8dbb988664bc"
+    },
+    {
+      "bytes": 3326,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/update_draft_legacy.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "724db548f3799c0c91ceacbab0a21de7ada7a968f08abc677f117ab1b33c6e79"
+    },
+    {
+      "bytes": 5833,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/update_zenodo_v2.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "75b170c5bcd441fdd5eb058b8eccc4f406d38135028210bb2b771a8eb14ec69c"
+    },
+    {
+      "bytes": 2846,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/UPLOAD_INSTRUCTIONS.md",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "016ba47cdf6fc04c4c4482205898ecdc2defed28af15d5954bd9e396228febed"
+    },
+    {
+      "bytes": 1429,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/UPLOAD_INSTRUCTIONS_V2.md",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "361eb30c205fd7671e6dedba7d73fb17ad47e68725e6897fa0644773c0d1113d"
+    },
+    {
+      "bytes": 3221,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/upload_to_zenodo.ps1",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "f5de82aa213970d1402dde494af7e39fe693b83714f1c0d1179ad53d382a909e"
+    },
+    {
+      "bytes": 5379,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/upload_zenodo_parts.py",
+      "preservation_action": "RETAIN",
+      "reason": "build, upload or metadata script",
+      "sha256": "52b99a765fe2f5ed893116f83835f592f61e4ef001c277c5e1aa325818790ff1"
+    },
+    {
+      "bytes": 1601,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/v8_draft_receipt.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "ff9f3031aa4586e0fe889f0a6bbfe139ecbc9f5fd58cec0482e4342beede91cf"
+    },
+    {
+      "bytes": 4952,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/v8_draft_record.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "11224c15b7a16e1d071fb251625870012f7adc56dce8dfd2d2c92b330def9e24"
+    },
+    {
+      "bytes": 2102,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/zenodo_metadata.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "b462655d4e3af648baa3f4cf89f4e2fa868e0da36d9414a2f183a5837b0ed62e"
+    },
+    {
+      "bytes": 2190,
+      "category": "OBSOLETE_SUPERSEDED",
+      "path": "research/zenodo/zenodo_metadata_v2.json",
+      "preservation_action": "RETAIN",
+      "reason": "superseded by a later split/published representation; retained for provenance",
+      "sha256": "629ff2d317a4e60437baef49fe9f3afc97d3a42a0d2069ab57cbb46e6ad28b94"
+    },
+    {
+      "bytes": 2112,
+      "category": "REPRODUCIBLE_BUILD_ARTIFACT",
+      "path": "research/zenodo/zenodo_metadata_v2_split.json",
+      "preservation_action": "RETAIN",
+      "reason": "manifest, metadata or instruction generated by the recorded workflow",
+      "sha256": "2c691efe1edeb28528292182849468c047f45e938b829daef3aab8b4b9941190"
+    },
+    {
+      "bytes": 2984,
+      "category": "REQUIRED_EVIDENCE",
+      "path": "research/zenodo/zenodo_update_receipt.json",
+      "preservation_action": "RETAIN",
+      "reason": "historical API state, published archive, manifest, receipt or visual evidence",
+      "sha256": "9ea2905e53058b151916b4181a2909975fe757f848223befc6cad801592ca5e9"
+    }
+  ],
+  "rule": "Nothing is deleted. Categories describe provenance, not permission to remove.",
+  "starting_head": "418cec1"
+}

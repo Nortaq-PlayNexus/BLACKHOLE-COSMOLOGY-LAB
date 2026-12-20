@@ -1,0 +1,244 @@
+{
+  "audit_id": "V13-INDEPENDENT-SYMBOLIC-001",
+  "checks": {
+    "anisotropic_covariance_is_direction_dependent": {
+      "note": "the scalar n^T Pi n depends on direction when Pi is nonzero",
+      "pass": true,
+      "residual": "2",
+      "status": "PASS"
+    },
+    "constraint_projection_can_diagonalize": {
+      "pass": true,
+      "residual": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "constraint_removing_coupled_acoustic_mode_diagonalizes": {
+      "pass": true,
+      "residual": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        true
+      ],
+      "status": "PASS"
+    },
+    "constraint_removing_spin_mode_diagonalizes": {
+      "pass": true,
+      "residual": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        true
+      ],
+      "status": "PASS"
+    },
+    "defective_control_has_no_positive_symmetrizer": {
+      "note": "positive definiteness requires s11>0, but the symmetry equations force s11=0",
+      "pass": true,
+      "residual": [
+        [
+          "0",
+          "s11",
+          "-s11",
+          "0"
+        ],
+        [
+          {
+            "s11": "0"
+          }
+        ]
+      ],
+      "status": "PASS"
+    },
+    "defective_control_not_diagonalizable": {
+      "pass": true,
+      "residual": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "frenkel_condition_leaves_three_spin_components": {
+      "note": "the Frenkel condition imposes S_0i=0, leaving S_ij (three independent spatial components)",
+      "pass": true,
+      "residual": [
+        [
+          "s01",
+          "s02",
+          "s03"
+        ],
+        [
+          "s12",
+          "s13",
+          "s23"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "gauge_quotient_can_remove_jordan_block": {
+      "note": "the same Jordan block can look like a gauge artifact if its kernel is quotiented out",
+      "pass": true,
+      "residual": [
+        false,
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ]
+      ],
+      "status": "PASS"
+    },
+    "jordan_block_alone_does_not_classify_physicality": {
+      "note": "a constraint algebra or conserved charge is needed to decide whether the quotient is legitimate",
+      "pass": true,
+      "residual": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "naive_constraint_substitution_changes_spectrum": {
+      "note": "a constraint must be propagated; substituting it into only one equation can invent or remove modes",
+      "pass": true,
+      "residual": [
+        {
+          "0": 1,
+          "1": 1
+        },
+        {
+          "0": 2
+        }
+      ],
+      "status": "PASS"
+    },
+    "naive_degree_of_freedom_count": {
+      "note": "this count assumes four diffeomorphisms and four gravitational constraints; the constrained spin algebra is not derived",
+      "pass": true,
+      "residual": {
+        "covariance": 6,
+        "metric": 2,
+        "spin": 3
+      },
+      "status": "PASS"
+    },
+    "phase9_gap_identity": {
+      "pass": true,
+      "residual": "-w*(w + 1)/2 + 3*w/4 - (1 - w)*(2*w + 1)/4 + 1/4",
+      "status": "PASS"
+    },
+    "seeded_psd_covariance_sweep": {
+      "note": "the construction enforces sigma^2/3+eigenvalues(Pi)>=0",
+      "pass": true,
+      "residual": {
+        "accepted": 100,
+        "seed": 0,
+        "total": 100
+      },
+      "status": "PASS"
+    },
+    "unconstrained_zero_speed_not_diagonalizable": {
+      "pass": true,
+      "residual": [
+        {
+          "0": 3
+        },
+        2,
+        false
+      ],
+      "status": "PASS"
+    },
+    "wave_control_has_symmetrizer": {
+      "pass": true,
+      "residual": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "wave_equation_strongly_hyperbolic_control": {
+      "note": "real eigenvalues plus a complete eigenbasis for the standard wave control",
+      "pass": true,
+      "residual": [
+        {
+          "-1": 1,
+          "0": 1,
+          "1": 1
+        },
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "status": "PASS"
+    }
+  },
+  "failed_checks": [],
+  "imports_historical_research": false,
+  "independent": true,
+  "interpretation": "The Phase 12 Jordan block is not intrinsic from matrix data alone: it can be removed by a constraint or a gauge quotient, or can persist depending on the constraint algebra. No complete constrained EC-Weyssenhoff symbol exists here, so the physical case is undecided.",
+  "phase": 13,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "scope": "controlled zero-speed matrices, constraint/gauge quotients, constraint propagation, known hyperbolic and defective controls, Frenkel spin count, and naive DOF count",
+  "solver_implemented": false,
+  "status": "PASS"
+}

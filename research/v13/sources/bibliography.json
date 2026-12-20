@@ -1,0 +1,15 @@
+{
+  "bibliography_id": "V13-SOURCES-001",
+  "phase": 13,
+  "project_sources": [
+    {"id": "P11", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 11 derivative-spin principal-symbol audit.", "path": "research/v11/", "establishes": "Conditional factorization of the ideal unpolarized spin sector.", "does_not_establish": "Strong hyperbolicity."},
+    {"id": "P12", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 12 spin-covariance audit.", "path": "research/v12/", "establishes": "Covariance decomposition, isotropic q limit, and the zero-speed Jordan-block risk.", "does_not_establish": "The fully constrained physical Jordan structure."}
+  ],
+  "external_sources": [
+    {"id": "S1", "citation": "Brechet, S. D., Hobson, M. P., Lasenby, A. N. (2007), Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1.", "url": "https://arxiv.org/abs/0706.2367", "establishes": "The Weyssenhoff derivative spin stress and separate spin transport.", "does_not_establish": "A complete constrained principal symbol."},
+    {"id": "S2", "citation": "Obukhov, Y. N. and Korotky, V. A. (1987), The Weyssenhoff fluid in Einstein-Cartan theory, Classical and Quantum Gravity 4, 1633-1657.", "url": "https://doi.org/10.1088/0264-9381/4/6/021", "establishes": "A variational spinning-fluid formulation and the need for an equation of state.", "does_not_establish": "A unique gauge-fixed hyperbolic formulation."},
+    {"id": "S3", "citation": "Florkowski, W., Friman, B., Jaiswal, A., Speranza, E. (2018), Relativistic fluid dynamics with spin, Physical Review C 97, 041901, arXiv:1705.00587.", "url": "https://arxiv.org/abs/1705.00587", "establishes": "Spin-hydrodynamic framework context.", "does_not_establish": "A closed cosmological model."},
+    {"id": "S4", "citation": "Luz, P. and Mena, F. C. (2025), Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1.", "url": "https://arxiv.org/abs/2505.22590", "establishes": "A local geometric Cauchy result for prescribed regular matter.", "does_not_establish": "A Weyssenhoff matter closure or strong hyperbolicity."},
+    {"id": "S5", "citation": "Khakshournia, S. and Mansouri, R. (2020), Revisiting the Israel junction conditions in Einstein-Cartan gravity, arXiv:2006.04044v1.", "url": "https://arxiv.org/abs/2006.04044", "establishes": "Junction conditions depend on torsion jumps and surface sources.", "does_not_establish": "A unique exterior."}
+  ]
+}

@@ -1,0 +1,3 @@
+python research/v13/verification/independent_phase13_audit.py --output research/v13/artifacts/independent_phase13_audit.json
+python research/v13/validation/run_phase13_validation.py --output-dir research/v13/artifacts
+python -m pytest research/v13/tests -q

@@ -1,0 +1,64 @@
+{
+  "manifests": {
+    "10": {
+      "file_count": 44,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v10\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "11": {
+      "file_count": 24,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v11\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "8": {
+      "file_count": 31,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v8\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "9": {
+      "file_count": 35,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB\\research\\v9\\artifacts\\sha256_manifest.json",
+      "status": "PASS"
+    },
+    "zenodo": {
+      "file_count": 14,
+      "hash_failures": [],
+      "path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\phase7_zenodo_pre_hashes.json",
+      "status": "PASS"
+    }
+  },
+  "protected_manifests": [
+    {
+      "committed_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c",
+      "path": "research/v8/artifacts/sha256_manifest.json",
+      "unchanged": true,
+      "working_blob": "089a63483d82c7f4888c1ee11662c191e0c46b3c"
+    },
+    {
+      "committed_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491",
+      "path": "research/v9/artifacts/sha256_manifest.json",
+      "unchanged": true,
+      "working_blob": "dae2135d5a0f58e7f3e417cfb45ac08592a94491"
+    },
+    {
+      "committed_blob": "f60ee4ce4baeb15387f8bc4a667ec923de310900",
+      "path": "research/v10/artifacts/sha256_manifest.json",
+      "unchanged": true,
+      "working_blob": "f60ee4ce4baeb15387f8bc4a667ec923de310900"
+    },
+    {
+      "committed_blob": "a6ccd1a4611618de112aba634da5bbdcef85f1f1",
+      "path": "research/v11/artifacts/sha256_manifest.json",
+      "unchanged": true,
+      "working_blob": "a6ccd1a4611618de112aba634da5bbdcef85f1f1"
+    }
+  ],
+  "starting_head": "83e723c",
+  "status": "PASS",
+  "tracked_diff_outside_research_v13": [],
+  "untracked_or_modified_outside_research_v13_and_zenodo": []
+}

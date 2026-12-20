@@ -1,0 +1,103 @@
+{
+  "algorithm": "sha256",
+  "file_count": 19,
+  "files": [
+    {
+      "bytes": 3373,
+      "path": "research/v13/01_EQUATION_INVENTORY_AND_PRINCIPAL_SYMBOL.md",
+      "sha256": "1033d6bd54d654885aa461f1cd3d9fa17b4702fe9f8cf067acfdf04b949a9591"
+    },
+    {
+      "bytes": 2796,
+      "path": "research/v13/02_CONSTRAINT_AND_GAUGE_ANALYSIS.md",
+      "sha256": "a06bb50c2c901a6c2841245bf7a662c4ddbf6e2bc45bf123d66b2c71ef098977"
+    },
+    {
+      "bytes": 2938,
+      "path": "research/v13/03_JORDAN_CHAIN_ANALYSIS.md",
+      "sha256": "aefc2e74c7ff3cb341ec30af3115d1d68441706043218b640cb7415810b4b506"
+    },
+    {
+      "bytes": 3267,
+      "path": "research/v13/04_STRONG_HYPERBOLICITY_ASSESSMENT.md",
+      "sha256": "fc058e7a00132f107f627651d881f8f88d2467afabb82485cb1cae1b32659041"
+    },
+    {
+      "bytes": 3716,
+      "path": "research/v13/05_FINAL_PHASE13_REPORT.md",
+      "sha256": "a0504d27a5d4712b58fd0635c562818afb4002a3fbec5c1ffb43d0e10876b3dd"
+    },
+    {
+      "bytes": 5702,
+      "path": "research/v13/artifacts/independent_phase13_audit.json",
+      "sha256": "4ddb7d1465a17e7f541d6e3b342ce6ac256010808091247eb529c5b8b1d16d51"
+    },
+    {
+      "bytes": 4383,
+      "path": "research/v13/artifacts/phase13_results.json",
+      "sha256": "5ee175d2f524f251af464526005b6613a657bf605ef31b33910952e8d972e2f0"
+    },
+    {
+      "bytes": 874,
+      "path": "research/v13/artifacts/preservation_pre_receipt.json",
+      "sha256": "826d373d05cfe99e0068749240225687669afd31d86af53ae04afff3b36f56c3"
+    },
+    {
+      "bytes": 2211,
+      "path": "research/v13/artifacts/preservation_receipt.json",
+      "sha256": "c4e3dffb96dc855842abdf77b932509a22303a2a76e01d8185df46cfbb37885f"
+    },
+    {
+      "bytes": 260,
+      "path": "research/v13/artifacts/reproduction_command.txt",
+      "sha256": "c05d93be793163639607ec6e610757e1657c4d47ecfea2cea889f6eb3d286ea4"
+    },
+    {
+      "bytes": 566,
+      "path": "research/v13/artifacts/software_environment.json",
+      "sha256": "1f96a053a4761eb690e354378a327716a7acc88d0ba194ae6187c4e1f933afb6"
+    },
+    {
+      "bytes": 2753,
+      "path": "research/v13/artifacts/source_bibliography.json",
+      "sha256": "936cdc6664f4b5c7df88203b9a9fe7ad78bd6898a651de5ff093b3aec6da7e6c"
+    },
+    {
+      "bytes": 4447,
+      "path": "research/v13/experiments/phase13_experiment_register.json",
+      "sha256": "917feb6e7931fa9c5998260e83bdbcda29509c2d9e6df2cd3d4407c69a033e67"
+    },
+    {
+      "bytes": 24982,
+      "path": "research/v13/recovery/zenodo_inventory.json",
+      "sha256": "988a2a672016980bdcf3e3d350221f9ff39598f7f0e389c8d53ff2d201cde739"
+    },
+    {
+      "bytes": 7647,
+      "path": "research/v13/RECOVERY_AND_RESEARCH_PLAN.md",
+      "sha256": "460f247528493c2b9ca2a8dd1ca7bea0b20f2cabafa6078ed437f55266bc8f3c"
+    },
+    {
+      "bytes": 2444,
+      "path": "research/v13/sources/bibliography.json",
+      "sha256": "53b9a356c6557dcbd7af2fa01b20461268cbea478685c2a8279ee46d59bce617"
+    },
+    {
+      "bytes": 2751,
+      "path": "research/v13/tests/test_phase13.py",
+      "sha256": "ee362ff0451bbf01d7035a6602c79c23390a39f5e43901e72fa3f1e86bf09976"
+    },
+    {
+      "bytes": 8817,
+      "path": "research/v13/validation/run_phase13_validation.py",
+      "sha256": "92b55b3f75191ac63252d35e8d313a2455c291242e6b6e8050614726bf40ecd4"
+    },
+    {
+      "bytes": 11750,
+      "path": "research/v13/verification/independent_phase13_audit.py",
+      "sha256": "9ddc117082546015d707637e365bc3016e4bd41e7019d79d716d49bc38e4f5d7"
+    }
+  ],
+  "manifest_id": "V13-SHA256-001",
+  "root": "."
+}
