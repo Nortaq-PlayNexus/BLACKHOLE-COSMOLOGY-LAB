@@ -1,0 +1,53 @@
+{
+  "register_id": "V14C-SOURCES-001",
+  "sources": [
+    {
+      "id": "OK1987",
+      "citation": "Obukhov and Korotky (1987), Classical and Quantum Gravity 4, 1633.",
+      "doi": "10.1088/0264-9381/4/6/021",
+      "access_status": "FULL_TEXT_UNAVAILABLE",
+      "equations_inspected": []
+    },
+    {
+      "id": "RS1983",
+      "citation": "Ray and Smalley (1983), Physical Review D 27, 1383.",
+      "doi": "10.1103/PhysRevD.27.1383",
+      "access_status": "FULL_TEXT_UNAVAILABLE",
+      "equations_inspected": []
+    },
+    {
+      "id": "RS1987",
+      "citation": "Ray and Smalley (1987), Physical Review D 35, 1185.",
+      "doi": "10.1103/PhysRevD.35.1185",
+      "access_status": "FULL_TEXT_UNAVAILABLE",
+      "equations_inspected": []
+    },
+    {
+      "id": "BHL2007",
+      "citation": "Brechet, Hobson and Lasenby (2007), Classical and Quantum Gravity 24, 2459, arXiv:0706.2367v2.",
+      "doi": "10.1088/0264-9381/24/24/011",
+      "access_status": "FULL_TEXT_INSPECTED",
+      "equations_inspected": [
+        "(22)",
+        "(23)",
+        "(24)",
+        "(28)",
+        "(29)"
+      ]
+    },
+    {
+      "id": "PN2022",
+      "citation": "Giri et al. (2022), European Physical Journal C 82, 628, arXiv:2206.12907v1.",
+      "doi": "10.1140/epjc/s10052-022-10558-9",
+      "access_status": "FULL_TEXT_INSPECTED",
+      "equations_inspected": [
+        "(5a)",
+        "(5b)",
+        "(5c)",
+        "(6)",
+        "(7a)",
+        "(7b)"
+      ]
+    }
+  ]
+}

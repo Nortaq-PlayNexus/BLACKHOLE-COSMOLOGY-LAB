@@ -1,0 +1,65 @@
+{
+  "register_id": "V14C-ASSUMPTIONS-001",
+  "entries": [
+    {
+      "id": "A1",
+      "statement": "BHL S_ab and project S_ab are the same tensor.",
+      "classification": "UNVERIFIED",
+      "status": "agreement would require lambda=1/2 for coefficients to match"
+    },
+    {
+      "id": "A2",
+      "statement": "s^2=(hbar*c*n_f)^2/8 is a random-spin statistical average.",
+      "classification": "CONDITIONAL RESULT",
+      "status": "Poplawski source; not derived from OK/RS"
+    },
+    {
+      "id": "A3",
+      "statement": "The transport derivative is Levi-Civita after torsion elimination.",
+      "classification": "UNRESOLVED",
+      "status": "not stated in project; BHL context suggests effective GR"
+    },
+    {
+      "id": "A4",
+      "statement": "Frenkel is imposed after variation.",
+      "classification": "UNRESOLVED",
+      "status": "BHL says OK derives it; project imposes it"
+    },
+    {
+      "id": "A5",
+      "statement": "Ensemble averaging commutes with differentiation.",
+      "classification": "CONDITIONAL RESULT",
+      "status": "required for mean derivative stress to vanish"
+    },
+    {
+      "id": "A6",
+      "statement": "The ensemble second moment is isotropic.",
+      "classification": "CONDITIONAL RESULT",
+      "status": "not implied by spherical symmetry"
+    },
+    {
+      "id": "A7",
+      "statement": "The reduced acoustic bound is the full EC bound.",
+      "classification": "REJECTED",
+      "status": "matter-block only"
+    },
+    {
+      "id": "A8",
+      "statement": "A positive spin normalization preserves the no-overlap conclusion.",
+      "classification": "DERIVATION",
+      "status": "gap=(1-w)(1+2w)/(4R)>0 for 0<=w<1"
+    },
+    {
+      "id": "A9",
+      "statement": "The bounce scale is normalization-independent.",
+      "classification": "REJECTED",
+      "status": "a_b scales as sqrt(R)"
+    },
+    {
+      "id": "A10",
+      "statement": "A Jordan block in a reduced matrix is a physical defect.",
+      "classification": "UNRESOLVED",
+      "status": "Phase 13: formulation-dependent"
+    }
+  ]
+}

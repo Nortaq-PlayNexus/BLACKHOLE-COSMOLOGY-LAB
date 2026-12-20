@@ -1,0 +1,38 @@
+{
+  "D": [
+    [
+      "0",
+      "c*(Derivative(sxy(t, x, y, z), y) + Derivative(sxz(t, x, y, z), z))",
+      "c*(-Derivative(sxy(t, x, y, z), x) + Derivative(syz(t, x, y, z), z))",
+      "c*(-Derivative(sxz(t, x, y, z), x) - Derivative(syz(t, x, y, z), y))"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "D_pure_flux": true,
+  "D_flux_matches": true,
+  "divergence": [
+    "0",
+    "c*(Derivative(sxy(t, x, y, z), t, y) + Derivative(sxz(t, x, y, z), t, z))",
+    "c*(-Derivative(sxy(t, x, y, z), t, x) + Derivative(syz(t, x, y, z), t, z))",
+    "-c*(Derivative(sxz(t, x, y, z), t, x) + Derivative(syz(t, x, y, z), t, y))"
+  ],
+  "divergence_is_time_derivative_of_flux": true,
+  "divergence_generically_nonzero": true
+}

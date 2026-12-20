@@ -1,0 +1,16 @@
+{
+  "register_id": "V14B-ASSUMPTIONS-001",
+  "entries": [
+    {"id": "A1", "assumption": "The project transport equation uses the same antisymmetrization convention as BHL Eq. (29).", "classification": "DERIVATION (structural identity checked)", "status": "PASS WITH QUALIFICATIONS"},
+    {"id": "A2", "assumption": "The derivative in the transport equation is the torsion-eliminated Levi-Civita derivative.", "classification": "UNRESOLVED", "status": "not proven"},
+    {"id": "A3", "assumption": "The Frenkel condition is imposed after variation, as in the OK formulation described by BHL.", "classification": "UNRESOLVED", "status": "project imposes it as a model condition"},
+    {"id": "A4", "assumption": "The project spin scalar s^2 equals BHL's S^2.", "classification": "REJECTED as established; no conversion", "status": "if equal, coefficients differ by factor 4"},
+    {"id": "A5", "assumption": "s^2=(hbar*c*n_f)^2/8 is a statistical random-spin average.", "classification": "CONDITIONAL RESULT", "status": "from Poplawski source; not from OK/RS"},
+    {"id": "A6", "assumption": "The isotropic second moment is preserved under evolution.", "classification": "CONDITIONAL RESULT", "status": "requires common flow, commuting average, ideal transport, no boundary source"},
+    {"id": "A7", "assumption": "The acoustic bound q<=w(1+w)rho/2 is exact for the reduced matter block.", "classification": "DERIVATION", "status": "CONFIRMED in Phases 9-10"},
+    {"id": "A8", "assumption": "The acoustic bound is the full EC characteristic bound.", "classification": "REJECTED", "status": "matter-block only"},
+    {"id": "A9", "assumption": "Anisotropic spin covariance can be treated in a single FLRW background.", "classification": "REJECTED", "status": "p_r!=p_t is incompatible with one scale factor"},
+    {"id": "A10", "assumption": "A Jordan block in a reduced matrix is a physical characteristic defect.", "classification": "UNRESOLVED", "status": "formulation-dependent in Phases 12-13"},
+    {"id": "A11", "assumption": "The full OK and Ray-Smalley actions are available for reconstruction.", "classification": "FACT (negative)", "status": "full text unavailable"}
+  ]
+}
