@@ -1,0 +1,100 @@
+{
+  "register_id": "V12-EXPERIMENTS-001",
+  "phase": 12,
+  "branch": "research/v12-spin-covariance-acoustic-coupling",
+  "starting_head": "7ce9739",
+  "scope": "Spin-covariance and acoustic-principal-symbol audit; no solver.",
+  "experiments": [
+    {
+      "id": "P12-001",
+      "name": "Zero-variance reproduction",
+      "research_question": "Does the zero-variance, zero-anisotropy limit reproduce the Phase 11 determinant?",
+      "equations": "C_ij=(sigma_s^2/3)h_ij+Pi_ij; sigma_s^2=0, Pi_ij=0; det(M_x-lambda*M_t)=lambda[-W*lambda^2+w(1+w)rho-2q].",
+      "assumptions": ["Phase 11 ideal unpolarized ensemble", "local inertial frame"],
+      "method": "Symbolic substitution and direct determinant comparison.",
+      "expected_diagnostic": "Exact agreement with the Phase 11 acoustic polynomial and no extra residual.",
+      "actual_result": "Reproduced: the covariance modes contribute (-lambda)^m and the acoustic polynomial is unchanged.",
+      "limitations": ["symbolic local block only"],
+      "reproducibility": "python research/v12/verification/independent_phase12_audit.py --output research/v12/artifacts/independent_phase12_audit.json",
+      "status": "PASS"
+    },
+    {
+      "id": "P12-002",
+      "name": "Isotropic finite spin variance",
+      "research_question": "Does finite isotropic variance change the acoustic principal symbol beyond the existing q(n) background coefficient?",
+      "equations": "sigma_s^2>0, Pi_ij=0; q=kappa*sigma_s^2/4; W=(1+w)rho-2q.",
+      "assumptions": ["isotropic covariance", "ideal transport", "mean spin zero"],
+      "method": "Trace decomposition, q identification, block determinant.",
+      "expected_diagnostic": "If variance is purely algebraic, only the q coefficient changes; no new derivative mode appears.",
+      "actual_result": "The variance changes the background q and the effective pressure/density, but the covariance perturbation is advective and adds no nonzero acoustic root. The acoustic polynomial retains the Phase 9 form with q(n).",
+      "limitations": ["the stress-to-q map is convention-dependent", "no self-consistent background solution"],
+      "reproducibility": "python research/v12/verification/independent_phase12_audit.py --output research/v12/artifacts/independent_phase12_audit.json",
+      "status": "PASS"
+    },
+    {
+      "id": "P12-003",
+      "name": "Anisotropic spin covariance",
+      "research_question": "Does a trace-free covariance Pi_ij introduce direction-dependent acoustic speeds?",
+      "equations": "Pi_ij=Pi_ji, Pi^i_i=0; C PSD iff sigma_s^2/3+eigenvalues(Pi)>=0.",
+      "assumptions": ["ideal transport", "homogeneous covariance", "anisotropic stress algebraic"],
+      "method": "PSD analysis, trace decomposition, block determinant, FLRW consistency test.",
+      "expected_diagnostic": "Directional speeds would require the anisotropic stress to enter the principal derivative matrix or the background geometry to become anisotropic.",
+      "actual_result": "In the local FLRW block the anisotropic covariance contributes an algebraic traceless stress, not a derivative term. A nonzero traceless stress is incompatible with a single FLRW scale factor (p_r!=p_t), so directional acoustic speeds require a separate anisotropic background that is not constructed.",
+      "limitations": ["no Bianchi/anisotropic solution", "no full characteristic analysis in that background"],
+      "reproducibility": "python research/v12/verification/independent_phase12_audit.py --output research/v12/artifacts/independent_phase12_audit.json",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "P12-004",
+      "name": "Nonzero background polarisation",
+      "research_question": "Does a nonzero mean spin couple the spin and acoustic sectors?",
+      "equations": "S_background!=0; derivative stress contains S_background*d(delta u) and shear/vorticity terms.",
+      "assumptions": ["controlled background polarisation", "same local metric"],
+      "method": "Phase 11 negative control extended structurally.",
+      "expected_diagnostic": "A velocity-gradient term in the acoustic block changes the determinant.",
+      "actual_result": "Yes: nonzero polarisation can add velocity-gradient terms and invalidates the simple factorization. The exact physical range is not derived from an action.",
+      "limitations": ["no specified polarised background solution", "no microscopic closure"],
+      "reproducibility": "python research/v12/verification/independent_phase12_audit.py --output research/v12/artifacts/independent_phase12_audit.json",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "P12-005",
+      "name": "Non-ideal spin transport",
+      "research_question": "Can relaxation, diffusion, spin-fluid coupling or time-derivative couplings change the characteristic structure?",
+      "equations": "D_u S_mn = ideal terms + relaxation/diffusion/source terms.",
+      "assumptions": ["no constitutive model selected"],
+      "method": "Closure audit and structural counterexample.",
+      "expected_diagnostic": "A spin time-derivative coupling or a velocity-gradient source changes the Schur complement.",
+      "actual_result": "A covariance shear source changes the determinant in the structural counterexample. No physically justified relaxation or diffusion coefficients are available, so the physical case is blocked.",
+      "limitations": ["no constitutive theory", "no transport coefficients"],
+      "reproducibility": "Documented in research/v12/04_COVARIANCE_TRANSPORT_AND_STRONG_HYPERBOLICITY.md",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "P12-006",
+      "name": "Averaging and correlation audit",
+      "research_question": "When does averaging commute with differentiation, and which correlations survive?",
+      "equations": "<S_ab>=0 versus <S_ab S_cd>=Sigma_abcd; <S_ab nabla_mu S_cd>.",
+      "assumptions": ["commuting average for the main lemma"],
+      "method": "Moment hierarchy and tensor decomposition.",
+      "expected_diagnostic": "Zero mean does not imply zero variance or zero correlation.",
+      "actual_result": "The second moment is nonzero by construction and is the source of q and Pi. If the average does not commute, <S dS> or <dS> can survive. The project has no microphysical model selecting the commutation rule.",
+      "limitations": ["no kinetic model", "no boundary data"],
+      "reproducibility": "Documented in research/v12/05_AVERAGING_CORRELATIONS_AND_COUNTEREXAMPLES.md",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "P12-007",
+      "name": "Adversarial counterexamples",
+      "research_question": "Can the Phase 11 conclusion be broken by a mathematically valid example?",
+      "equations": "Block matrix M_t=[[A,0],[C_t,I]], M_x=[[B,D],[C_x,0]]; Jordan block J=[[0,1,0],[0,0,1],[0,0,0]].",
+      "assumptions": ["structural examples, not necessarily physical"],
+      "method": "Symbolic Jordan-form and determinant counterexamples.",
+      "expected_diagnostic": "Real eigenvalues plus a non-diagonalizable zero-speed sector would defeat strong hyperbolicity.",
+      "actual_result": "A nonzero spin coupling at lambda=0 produces a Jordan block; the system can be weakly but not strongly hyperbolic. A shear source in the covariance equation and a nonzero polarisation also change the determinant. These are mathematical counterexamples; their physical admissibility is not established.",
+      "limitations": ["counterexamples are structural", "no full physical model"],
+      "reproducibility": "python research/v12/verification/independent_phase12_audit.py --output research/v12/artifacts/independent_phase12_audit.json",
+      "status": "PASS"
+    }
+  ]
+}

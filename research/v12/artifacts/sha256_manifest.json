@@ -1,0 +1,128 @@
+{
+  "algorithm": "sha256",
+  "file_count": 24,
+  "files": [
+    {
+      "bytes": 3183,
+      "path": "research/v12/00_REPOSITORY_RECOVERY_AND_SCOPE.md",
+      "sha256": "cb28c33947b4072a1fb4c3621abc332255aa31b0b811f040340aca05205cab45"
+    },
+    {
+      "bytes": 2431,
+      "path": "research/v12/01_PHASE11_REPRODUCTION.md",
+      "sha256": "3ed8fcc4992c85e9cc5e0cdacec430e8fa233963b58e944ac2962d70334d6145"
+    },
+    {
+      "bytes": 3030,
+      "path": "research/v12/02_COVARIANCE_DECOMPOSITION_AND_ISOTROPIC_LIMIT.md",
+      "sha256": "e9c2eacc526099a60c9e3045788121a3cf282c5807cd021f72f0813a8e679ccb"
+    },
+    {
+      "bytes": 3159,
+      "path": "research/v12/03_PRINCIPAL_SYMBOL_AND_STRONG_HYPERBOLICITY.md",
+      "sha256": "2cf73b720883be2b6aa92c58adc20966a3e7bc6d4ba325735a7e5ad73f2d52f9"
+    },
+    {
+      "bytes": 3788,
+      "path": "research/v12/04_COVARIANCE_TRANSPORT_AND_STRONG_HYPERBOLICITY.md",
+      "sha256": "10ba8e0d0d355b05ebc86867989a0e76413358d40164ad359e225e0914e114c2"
+    },
+    {
+      "bytes": 4075,
+      "path": "research/v12/05_FINAL_SCIENTIFIC_DECISION.md",
+      "sha256": "9d2e5cd21998c0cc87e25d1efb6061adee39ee7964563e3789130425f460e613"
+    },
+    {
+      "bytes": 3758,
+      "path": "research/v12/06_PHASE13_RESEARCH_ROADMAP.md",
+      "sha256": "ff4dcc8b347840e5cc078fc663c5d792131edcba3beb1cd4ad5f08d2219e8ac1"
+    },
+    {
+      "bytes": 72,
+      "path": "research/v12/__init__.py",
+      "sha256": "95f18ff3baf9b8801a9a58f6b5418f8b48460327754de191d47ee048cba32fdf"
+    },
+    {
+      "bytes": 4693,
+      "path": "research/v12/artifacts/independent_phase12_audit.json",
+      "sha256": "7b9f9ffce696d92083a25fb316ff909c0a3940d6b89a850510f7075bccc3d37f"
+    },
+    {
+      "bytes": 4379,
+      "path": "research/v12/artifacts/phase12_results.json",
+      "sha256": "420a2a1123e6800ac90328bc58058017e0bc3fe342175da34b30bbf7ff1d5b12"
+    },
+    {
+      "bytes": 801,
+      "path": "research/v12/artifacts/preservation_pre_receipt.json",
+      "sha256": "7e39f80a2cb893ad74494aceaa4dbeb0a99275211e2781e736cc00e00fd4915f"
+    },
+    {
+      "bytes": 2211,
+      "path": "research/v12/artifacts/preservation_receipt.json",
+      "sha256": "21b1721daed0c1c36d2ad9a199ac4db46c15c3a6cd322fbdca759efbbd381dc2"
+    },
+    {
+      "bytes": 260,
+      "path": "research/v12/artifacts/reproduction_command.txt",
+      "sha256": "bb3324fb02f09fb8106f8b9892054fe521f7c2428a7b745f77dde68d35b5afd3"
+    },
+    {
+      "bytes": 566,
+      "path": "research/v12/artifacts/software_environment.json",
+      "sha256": "1f96a053a4761eb690e354378a327716a7acc88d0ba194ae6187c4e1f933afb6"
+    },
+    {
+      "bytes": 3511,
+      "path": "research/v12/artifacts/source_bibliography.json",
+      "sha256": "ee104105fce23641c0ce40053c0c42a63a57f7c5070fd537b6ad6a0c0b50cbb3"
+    },
+    {
+      "bytes": 7680,
+      "path": "research/v12/experiments/phase12_experiment_register.json",
+      "sha256": "9dc1915920ef0acb33326bc1058739ad0bccc4af22c9804aee23e01f4f041c93"
+    },
+    {
+      "bytes": 3831,
+      "path": "research/v12/README.md",
+      "sha256": "fbcc50c3164c233fd998f8cc7bc9c8484cd7dabbb6f7f518ac934e06888f30f6"
+    },
+    {
+      "bytes": 3376,
+      "path": "research/v12/sources/bibliography.json",
+      "sha256": "7eaa94ff77b17166c2fd7270bb0f6310b6394f27311f13080d17c6a44466a1fd"
+    },
+    {
+      "bytes": 22,
+      "path": "research/v12/tests/__init__.py",
+      "sha256": "c3737476250a349bf3e725e6b6825ae76f6600b0e633a004f258878365b93cc0"
+    },
+    {
+      "bytes": 2666,
+      "path": "research/v12/tests/test_phase12.py",
+      "sha256": "8f94f294c47871677290d6e16bb2cc4aee6a3af8adbb2d8378f68b52635ce97b"
+    },
+    {
+      "bytes": 51,
+      "path": "research/v12/validation/__init__.py",
+      "sha256": "5d986088bf7135f18687ebcb93f67f885c2e0d8e1132bf69583a3475b672e268"
+    },
+    {
+      "bytes": 8762,
+      "path": "research/v12/validation/run_phase12_validation.py",
+      "sha256": "91491f8fe35130fbc389df0c350e96664b0be3591c3d3f7b93df85a4ece58214"
+    },
+    {
+      "bytes": 54,
+      "path": "research/v12/verification/__init__.py",
+      "sha256": "2640a3abb7ab30aff2cb66b71e6552469594db79f571fcf755e7cc79ec9ecdb3"
+    },
+    {
+      "bytes": 11205,
+      "path": "research/v12/verification/independent_phase12_audit.py",
+      "sha256": "1815e6c3954a6caf0404f03dc8012ed77d7348fa23baba549ba54d41287f6adc"
+    }
+  ],
+  "manifest_id": "V12-SHA256-001",
+  "root": "."
+}

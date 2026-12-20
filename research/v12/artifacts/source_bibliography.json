@@ -1,0 +1,63 @@
+{
+  "bibliography_id": "V12-SOURCES-001",
+  "convention_rule": "Spin normalizations, pressure signs and averaging assumptions stay with their source formulation.",
+  "external_sources": [
+    {
+      "citation": "Brechet, S. D., Hobson, M. P., Lasenby, A. N. (2007), Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1.",
+      "does_not_establish": "The project's ensemble closure.",
+      "establishes": "The Weyssenhoff derivative spin stress and separate spin transport.",
+      "id": "S1",
+      "inspected_material": "Secs. 2-3 and the stress/spin-transport equations as recorded in the Phase 6/7 registers.",
+      "url": "https://arxiv.org/abs/0706.2367"
+    },
+    {
+      "citation": "Obukhov, Y. N. and Korotky, V. A. (1987), The Weyssenhoff fluid in Einstein-Cartan theory, Classical and Quantum Gravity 4, 1633-1657.",
+      "does_not_establish": "A unique spin covariance or principal symbol.",
+      "establishes": "A constitutive origin for Weyssenhoff spin fluids and the need for an equation of state.",
+      "id": "S2",
+      "inspected_material": "Variational ideal spinning-fluid formulation as recorded in the Phase 7 register.",
+      "url": "https://doi.org/10.1088/0264-9381/4/6/021"
+    },
+    {
+      "citation": "Florkowski, W., Friman, B., Jaiswal, A., Speranza, E. (2018), Relativistic fluid dynamics with spin, Physical Review C 97, 041901, arXiv:1705.00587.",
+      "does_not_establish": "A closed cosmological model or the project's q(n_f).",
+      "establishes": "Spin polarization and dissipative spin-hydrodynamic framework context.",
+      "id": "S3",
+      "inspected_material": "Spin-hydrodynamic framework as recorded in the Phase 7 register.",
+      "url": "https://arxiv.org/abs/1705.00587"
+    },
+    {
+      "citation": "Luz, P. and Mena, F. C. (2025), Local well-posedness of the initial value problem in Einstein-Cartan theory, arXiv:2505.22590v1.",
+      "does_not_establish": "A Weyssenhoff matter closure or strong hyperbolicity of this reduced system.",
+      "establishes": "A local geometric initial-value result.",
+      "id": "S4",
+      "inspected_material": "Geometric Cauchy theorem for prescribed regular matter as recorded in the Phase 7 register.",
+      "url": "https://arxiv.org/abs/2505.22590"
+    },
+    {
+      "citation": "Khakshournia, S. and Mansouri, R. (2020), Revisiting the Israel junction conditions in Einstein-Cartan gravity, arXiv:2006.04044v1.",
+      "does_not_establish": "A unique exterior or a global bounce.",
+      "establishes": "Boundary data depend on the torsion jump and surface spin.",
+      "id": "S5",
+      "inspected_material": "Junction conditions under torsion discontinuity as recorded in the Phase 7 register.",
+      "url": "https://arxiv.org/abs/2006.04044"
+    }
+  ],
+  "phase": 12,
+  "project_sources": [
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 10 full retrospective audit.",
+      "does_not_establish": "A new closure.",
+      "establishes": "Overall decision B; full Weyssenhoff principal symbol is the strongest lead.",
+      "id": "P10",
+      "path": "research/v10/"
+    },
+    {
+      "citation": "BLACKHOLE COSMOLOGY LAB, Phase 11 derivative-spin principal-symbol audit.",
+      "does_not_establish": "Anisotropic covariance or strong hyperbolicity.",
+      "establishes": "Conditional factorization of the ideal unpolarized spin sector.",
+      "id": "P11",
+      "path": "research/v11/"
+    }
+  ]
+}

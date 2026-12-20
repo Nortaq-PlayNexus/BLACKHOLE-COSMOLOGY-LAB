@@ -1,0 +1,12 @@
+{
+  "protected_manifest_sha256": {
+    "research/v10/artifacts/sha256_manifest.json": "c5b8034527c7f7bb9880e8b6d2f6c3cabdf222da8dc0f81cdf1fce0ee256037e",
+    "research/v11/artifacts/sha256_manifest.json": "432fe3a3f9f0adb4f383e6be8449944405c68ca81c51885aab34164857d45c6c",
+    "research/v8/artifacts/sha256_manifest.json": "e33162b2542256331c4e17282105a04d7ff334d4ece85d7e30acb0ddf5a9c2bf",
+    "research/v9/artifacts/sha256_manifest.json": "09dca89db8322b109d6b444ae467eb2378fdb967e6b20532fac04ab24a4fd715"
+  },
+  "recorded_before_phase12_files": true,
+  "starting_branch": "research/v12-spin-covariance-acoustic-coupling",
+  "starting_head": "7ce97390bef2dcb70d20bc8c388f0884e2990c1d",
+  "zenodo_receipt": "C:/Users/PlayNexus/AppData/Local/Temp/opencode/phase7_zenodo_pre_hashes.json"
+}

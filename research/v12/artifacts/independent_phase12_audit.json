@@ -1,0 +1,153 @@
+{
+  "audit_id": "V12-INDEPENDENT-SYMBOLIC-001",
+  "checks": {
+    "acoustic_speed_unchanged": {
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "anisotropic_covariance_zero_trace": {
+      "note": "the anisotropic part cannot change the isotropic q at the trace level",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "bivector_to_vector_convention": {
+      "note": "in the rest frame (1/2) S_ij S^ij = s_i s^i for S_ij=epsilon_ijk s^k",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "covariance_block_factorizes": {
+      "note": "covariance modes with M_t=I, M_x=0 contribute (-lambda)^m and do not change the acoustic determinant",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "covariance_decomposition_trace": {
+      "note": "sigma_sq is the trace and Pi is symmetric and trace-free",
+      "pass": true,
+      "residual": [
+        "0",
+        "0",
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "status": "PASS"
+    },
+    "covariance_positive_semidefinite_conditions": {
+      "note": "C is PSD iff sigma_sq/3 + eigenvalues(Pi) >= 0; a valid Pi can still make C indefinite if it is too negative",
+      "pass": true,
+      "residual": [
+        [
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "-2/3",
+          "-2/3",
+          "7/3"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "flrw_requires_isotropic_pressure": {
+      "note": "a nonzero traceless stress is incompatible with a single FLRW scale factor",
+      "pass": true,
+      "residual": "p_r - p_t",
+      "status": "PASS"
+    },
+    "ideal_covariance_transport_scaling": {
+      "note": "when D_u n=-Theta n, C proportional to n^2 solves D_u C+2 Theta C=0",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "isotropic_variance_is_q": {
+      "note": "with sigma_sq=(hbar*c*n_f)^2/8 the isotropic variance reproduces the selected q",
+      "pass": true,
+      "residual": "0",
+      "status": "PASS"
+    },
+    "negative_control_covariance_shear_source": {
+      "note": "a covariance equation with a velocity-gradient source invalidates the simple factorization",
+      "pass": true,
+      "residual": "-lambda*(lambda + 1)*(a11*a22*lambda**2 - a11*b22*lambda - a12*a21*lambda**2 + a12*b21*lambda + a21*b12*lambda - a22*b11*lambda + b11*b22 - b12*b21)",
+      "status": "PASS"
+    },
+    "phase9_gap_identity": {
+      "pass": true,
+      "residual": "-w*(w + 1)/2 + 3*w/4 - (1 - w)*(2*w + 1)/4 + 1/4",
+      "status": "PASS"
+    },
+    "spin_coupling_can_create_jordan_block": {
+      "note": "unless the coupling vanishes or the spin mode is constrained away, the zero-speed sector is not diagonalizable",
+      "pass": true,
+      "residual": [
+        true,
+        false
+      ],
+      "status": "PASS"
+    },
+    "stress_is_algebraic_in_covariance": {
+      "note": "the quadratic Cartan term contains no derivative of Sigma; a covariance perturbation enters as an algebraic source",
+      "pass": true,
+      "residual": [
+        [
+          "dSigma",
+          "2*dSigma",
+          "0"
+        ],
+        [
+          "2*dSigma",
+          "-dSigma",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "status": "PASS"
+    },
+    "zero_speed_nilpotent_not_diagonalizable": {
+      "note": "real eigenvalues do not imply strong hyperbolicity",
+      "pass": true,
+      "residual": [
+        {
+          "0": 3
+        },
+        1,
+        false
+      ],
+      "status": "PASS"
+    }
+  },
+  "failed_checks": [],
+  "imports_historical_research": false,
+  "independent": true,
+  "interpretation": "Finite variance and anisotropic covariance do not add nonzero acoustic speeds in the local ideal-transport FLRW block, but the zero-speed sector is not guaranteed to be strongly hyperbolic, and a shear source or nonzero polarization can change the principal structure.",
+  "phase": 12,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "scope": "covariance decomposition, positivity, isotropic limit, algebraic stress, ideal transport, block determinant, zero-speed Jordan structure, and negative controls; no full Einstein-Cartan dynamics",
+  "solver_implemented": false,
+  "status": "PASS"
+}
