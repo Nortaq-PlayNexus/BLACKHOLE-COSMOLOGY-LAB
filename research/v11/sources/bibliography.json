@@ -1,0 +1,32 @@
+{
+  "bibliography_id": "V11-SOURCES-001",
+  "phase": 11,
+  "convention_rule": "Each spin formulation keeps its own normalization, pressure sign and conservation law.",
+  "project_sources": [
+    {"id": "P6", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 6 covariant closure audit.", "path": "research/v6/", "establishes": "The full Weyssenhoff matter closure has derivative spin stress, anisotropy, heat flux and boundary spin deficits.", "does_not_establish": "A closed principal symbol."},
+    {"id": "P7", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 7 conditional statistical-moment theory.", "path": "research/v7/", "establishes": "The isotropic zero-mean reduction and its local matter symbol under explicit assumptions.", "does_not_establish": "That the assumptions survive generic radial evolution."},
+    {"id": "P8", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 8 dynamical collapse gate.", "path": "research/v8/", "establishes": "The coupled-system solver gate is NO-GO.", "does_not_establish": "A full EC characteristic analysis."},
+    {"id": "P9", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 9 causal-bounce investigation.", "path": "research/v9/", "establishes": "The reduced matter causal bound precedes the positive-acceleration threshold for 0<=w<1.", "does_not_establish": "That the full spin-current sector is included."},
+    {"id": "P10", "citation": "BLACKHOLE COSMOLOGY LAB, Phase 10 full retrospective audit.", "path": "research/v10/", "establishes": "Overall decision B: confirmed with qualifications; full Weyssenhoff principal symbol remains a lead.", "does_not_establish": "A new matter closure."}
+  ],
+  "external_sources": [
+    {
+      "id": "S2",
+      "citation": "Brechet, S. D., Hobson, M. P., Lasenby, A. N. (2007), Weyssenhoff fluid dynamics in a 1+3 covariant approach, arXiv:0706.2367v1.",
+      "url": "https://arxiv.org/abs/0706.2367",
+      "inspected_material": "Eqs. (24) and (29) as recorded in the Phase 6/7 registers: derivative spin stress and spin transport.",
+      "conventions": "Source-specific spin normalization; not transplanted.",
+      "establishes": "The Weyssenhoff derivative spin stress contains heat-flux, anisotropy, acceleration and shear couplings, and spin obeys a separate transport law.",
+      "does_not_establish": "That the ensemble average is zero or that the reduced scalar source is complete."
+    },
+    {
+      "id": "S3",
+      "citation": "Hehl, F. W., von der Heyde, P., Kerlick, G. D. (1974), General relativity with spin and torsion and its deviations from Einstein's theory, Physical Review D 10, 1066.",
+      "url": "https://doi.org/10.1103/PhysRevD.10.1066",
+      "inspected_material": "Foundational spin-fluid result as recorded in prior registers.",
+      "conventions": "Historical normalization.",
+      "establishes": "The quadratic spin contribution can be gravitationally repulsive in a spin fluid.",
+      "does_not_establish": "The project's ensemble closure or causal bound."
+    }
+  ]
+}

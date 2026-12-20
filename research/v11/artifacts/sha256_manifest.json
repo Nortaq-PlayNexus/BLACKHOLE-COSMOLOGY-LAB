@@ -1,0 +1,128 @@
+{
+  "algorithm": "sha256",
+  "file_count": 24,
+  "files": [
+    {
+      "bytes": 2849,
+      "path": "research/v11/00_INITIALIZATION_AND_SCOPE.md",
+      "sha256": "9db8226e7a78eb3969a7e8d181b13c363a458a15496b648c02b869f7eec46fbb"
+    },
+    {
+      "bytes": 3158,
+      "path": "research/v11/01_SOURCE_CONVENTIONS_AND_WEYSSENHOFF_STRESS.md",
+      "sha256": "fe40830903ebd62bd7fea9f6f6c308815658038904f22c07ad7cb251cd2f3714"
+    },
+    {
+      "bytes": 3300,
+      "path": "research/v11/02_LINEARIZED_ENSEMBLE_AND_SPIN_TRANSPORT.md",
+      "sha256": "dc58c7902d14b0a276d852f3e95d13e38cf8337727e5972e4720ee11a9695f1b"
+    },
+    {
+      "bytes": 3203,
+      "path": "research/v11/03_PRINCIPAL_SYMBOL_FACTORIZATION.md",
+      "sha256": "a739dbd269ae842f97bc3f3deccaa264528910fa41135790e9260624c55001c6"
+    },
+    {
+      "bytes": 3506,
+      "path": "research/v11/04_NEGATIVE_CONTROLS_AND_SCOPE_LIMITS.md",
+      "sha256": "5218cce21b592fced140f3c3c12a6118c503f2e37cae9d69a10fe49763e4757b"
+    },
+    {
+      "bytes": 3026,
+      "path": "research/v11/05_RELATION_TO_PHASE9_CAUSAL_BOUND.md",
+      "sha256": "4443d982233896fb3e27724f887156f89033aee9820580d214ea54910a72afc7"
+    },
+    {
+      "bytes": 3804,
+      "path": "research/v11/06_FINAL_SCIENTIFIC_DECISION.md",
+      "sha256": "c689edfdc8d9ffa592bd4f7e7905906c282d937f850b376aebfa21889f4e1e80"
+    },
+    {
+      "bytes": 3216,
+      "path": "research/v11/07_LIMITATIONS_AND_NEXT_STEPS.md",
+      "sha256": "1e070f152ebe5b3c926525b0bbeb0f311c54685ce4b5ca091239cb3e9fa8cb76"
+    },
+    {
+      "bytes": 68,
+      "path": "research/v11/__init__.py",
+      "sha256": "07cee8f2f276450f9b47f3fa91835cf462333cd2219dc115f373a0878b4abf7e"
+    },
+    {
+      "bytes": 4994,
+      "path": "research/v11/artifacts/independent_phase11_audit.json",
+      "sha256": "89b75fcf149c6d7744f620acd4cebd1352e7399bcd5cc9edb21a5c6e3a58309f"
+    },
+    {
+      "bytes": 3850,
+      "path": "research/v11/artifacts/phase11_results.json",
+      "sha256": "cd4fe9b5998aade08e41249a6190bb8271d70f6455780bd9637f1f8517ad044f"
+    },
+    {
+      "bytes": 1778,
+      "path": "research/v11/artifacts/preservation_receipt.json",
+      "sha256": "a8fbc578229c80347b96445ecc620d6083a520e39793c1e1fecc5a29e0996ce0"
+    },
+    {
+      "bytes": 260,
+      "path": "research/v11/artifacts/reproduction_command.txt",
+      "sha256": "dd6e52e5661c3f14aa55e14de80645af21ba8e9b506b1ead09c788df3d00bb4f"
+    },
+    {
+      "bytes": 566,
+      "path": "research/v11/artifacts/software_environment.json",
+      "sha256": "714b8d43012d3fcea87ef5cfc2e4b8341041eb0043d71060b2fc1353fa45e541"
+    },
+    {
+      "bytes": 3224,
+      "path": "research/v11/artifacts/source_bibliography.json",
+      "sha256": "2c34677882ba5b80798c5c302fabd0c08f2ed28005c5f720a8369e0b688317d8"
+    },
+    {
+      "bytes": 7406,
+      "path": "research/v11/experiments/phase11_experiment_register.json",
+      "sha256": "bd79b9cf228746d43a9b4ebcf6c20b298698825ef0614f96791b721795a41f29"
+    },
+    {
+      "bytes": 3802,
+      "path": "research/v11/README.md",
+      "sha256": "3338f7a697efde4d97f71eea752b5974479bf0a133532c4e308671d3498cab46"
+    },
+    {
+      "bytes": 2982,
+      "path": "research/v11/sources/bibliography.json",
+      "sha256": "8f4d8f079734b0dd752e432ef309bdb2ad5fbfdb91625f97f8a5b20a058f06f4"
+    },
+    {
+      "bytes": 22,
+      "path": "research/v11/tests/__init__.py",
+      "sha256": "7291024c41037914479906072b599459317eae21abb1a5f03b3969f941a8788d"
+    },
+    {
+      "bytes": 2598,
+      "path": "research/v11/tests/test_phase11.py",
+      "sha256": "fb0a5ab9bca65efc4058855047a316bb569849d85c11ff33486225b432739e33"
+    },
+    {
+      "bytes": 51,
+      "path": "research/v11/validation/__init__.py",
+      "sha256": "7f367ebfe9237ba9964b2734043364a66362c0bd4b21f71f24b663bf2d6fc85c"
+    },
+    {
+      "bytes": 9225,
+      "path": "research/v11/validation/run_phase11_validation.py",
+      "sha256": "7a3def23527ecec16c3ff5f1ef16ee0dbcc46e12b834ac4cfe25e539c01e7ac4"
+    },
+    {
+      "bytes": 54,
+      "path": "research/v11/verification/__init__.py",
+      "sha256": "1eba896f2d859779c0dfa8006ca0cb066219839a3b4762a2e6eb9233884c5385"
+    },
+    {
+      "bytes": 10529,
+      "path": "research/v11/verification/independent_phase11_audit.py",
+      "sha256": "f79a7dd05554d846ead4262a62560e660f0eeeba8719cf1fc6454dda6d7c99ef"
+    }
+  ],
+  "manifest_id": "V11-SHA256-001",
+  "root": "."
+}

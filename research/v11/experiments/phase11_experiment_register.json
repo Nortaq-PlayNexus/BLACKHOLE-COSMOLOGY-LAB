@@ -1,0 +1,101 @@
+{
+  "register_id": "V11-EXPERIMENTS-001",
+  "phase": 11,
+  "branch": "research/v11-weyssenhoff-principal-symbol",
+  "starting_head": "c1bfbac",
+  "starting_zenodo_record": "25367373 (version 7.0.0, Phase 10)",
+  "scope": "Principal-symbol audit of the derivative spin stress in the declared ideal zero-mean Weyssenhoff ensemble. No solver.",
+  "experiments": [
+    {
+      "id": "V11-001",
+      "name": "Ensemble-mean effective stress reconstruction",
+      "research_question": "Under the Phase 7 assumptions, is the averaged stress exactly the isotropic perfect fluid with rho_eff=rho-q and p_eff=p-q?",
+      "derivation": "The linear derivative spin term is <D S>. Commuting the average gives D<S>, and <S>=0, so the term vanishes. The quadratic Cartan term gives q=alpha*n_f^2.",
+      "assumptions": ["<S_ab>=0", "<D_a S_bc>=D_a<S_bc>", "isotropic second moment", "common flow"],
+      "source_references": ["S6", "P7"],
+      "result": "The mean stress is diag(rho-q, -(p-q), -(p-q), -(p-q)).",
+      "independent_verification": "V11 symbolic check ensemble_mean_effective_stress.",
+      "limitations": ["the averaging assumptions are not derived from an action"],
+      "status": "PASS",
+      "reproducibility": "python research/v11/verification/independent_phase11_audit.py --output research/v11/artifacts/independent_phase11_audit.json"
+    },
+    {
+      "id": "V11-002",
+      "name": "Linearized derivative spin-current structure",
+      "research_question": "What tensor structure does the derivative spin stress have at linear order in a zero-background-spin ensemble?",
+      "derivation": "For u^a=(1,0,0,0) and Frenkel S_0i=0, K_mn^l=u_(m S_n)^l is nonzero only with one time index on m,n for a spatial derivative index l. The derivative term -2 P^{rl} D_r K_mn_l therefore has only mixed T_0i components at linear order.",
+      "assumptions": ["local inertial frame", "Frenkel condition", "zero background spin"],
+      "source_references": ["S6", "P6"],
+      "result": "The linear derivative term is a pure heat-flux contribution, not a radial pressure perturbation.",
+      "independent_verification": "V11 checks derivative_spin_current_has_one_time_index and linear_derivative_stress_is_heat_flux.",
+      "limitations": ["nonzero background polarization changes the decomposition"],
+      "status": "PASS",
+      "reproducibility": "python research/v11/verification/independent_phase11_audit.py --output research/v11/artifacts/independent_phase11_audit.json"
+    },
+    {
+      "id": "V11-003",
+      "name": "Spin transport principal part",
+      "research_question": "Does the ideal spin-transport equation couple the linearized spin perturbation to velocity gradients when the background spin is zero?",
+      "derivation": "The BHL transport RHS is linear in the spin tensor. At a zero background, any term containing a velocity derivative multiplies the background spin and vanishes. The principal part is advection along the flow.",
+      "assumptions": ["ideal Weyssenhoff transport", "zero background polarization"],
+      "source_references": ["S6", "P7"],
+      "result": "The spin perturbation is advective at leading order; the velocity-coupling RHS vanishes for an unpolarized background.",
+      "independent_verification": "V11 check spin_transport_rhs_vanishes_for_unpolarized_background.",
+      "limitations": ["the projection constraints and nonideal terms are not fully solved"],
+      "status": "CONDITIONAL",
+      "reproducibility": "python research/v11/verification/independent_phase11_audit.py --output research/v11/artifacts/independent_phase11_audit.json"
+    },
+    {
+      "id": "V11-004",
+      "name": "Principal-determinant factorization",
+      "research_question": "Does a spin sector with M_t=I, M_x=0 change the acoustic determinant?",
+      "derivation": "For block matrices M_t=[[A,0],[C_t,I]] and M_x=[[B,D],[C_x,0]], setting C_t=0 gives det(M_x-lambda M_t)=(-lambda)^m det(B-lambda A), independent of D.",
+      "assumptions": ["no spin time-derivative coupling into the acoustic block"],
+      "source_references": ["P7", "P9"],
+      "result": "The acoustic determinant is unchanged by the derivative coupling D.",
+      "independent_verification": "V11 check principal_determinant_factorizes.",
+      "limitations": ["the lemma fails if C_t is nonzero"],
+      "status": "PASS",
+      "reproducibility": "python research/v11/verification/independent_phase11_audit.py --output research/v11/artifacts/independent_phase11_audit.json"
+    },
+    {
+      "id": "V11-005",
+      "name": "Negative controls",
+      "research_question": "Which assumptions are essential to the invariance result?",
+      "derivation": "Two counterexamples: a nonzero spin time-derivative coupling C_t, and a nonzero background spin S0 adding a velocity-gradient term to the acoustic block. Both change the determinant.",
+      "assumptions": ["controlled counterexamples"],
+      "source_references": ["S6", "P7"],
+      "result": "The invariance is conditional; nonzero polarization or nonideal spin dynamics invalidates it.",
+      "independent_verification": "V11 checks negative_control_spin_time_coupling and negative_control_nonzero_background_spin.",
+      "limitations": ["the counterexamples are structural, not physical solutions"],
+      "status": "PASS",
+      "reproducibility": "python research/v11/verification/independent_phase11_audit.py --output research/v11/artifacts/independent_phase11_audit.json"
+    },
+    {
+      "id": "V11-006",
+      "name": "Relation to the Phase 9 causal bound",
+      "research_question": "Does Phase 11 weaken or strengthen the Phase 9 reduced bound?",
+      "derivation": "The mean-field acoustic block is the Phase 9 block. The derivative spin sector adds no acoustic root under the declared assumptions. The Phase 9 bound remains the mean-field bound.",
+      "assumptions": ["Phase 7 ensemble assumptions"],
+      "source_references": ["P8", "P9", "P10"],
+      "result": "Conditional confirmation: no new acoustic mode from the derivative stress in the averaged model.",
+      "independent_verification": "V11 check quadratic_spin_perturbation_is_in_acoustic_block and the factorization lemma.",
+      "limitations": ["does not prove the ensemble assumptions", "does not establish full tensor spin dynamics"],
+      "status": "CONDITIONAL",
+      "reproducibility": "python research/v11/validation/run_phase11_validation.py --output-dir research/v11/artifacts"
+    },
+    {
+      "id": "V11-007",
+      "name": "Final closure assessment",
+      "research_question": "Is the full Weyssenhoff principal-symbol question now settled?",
+      "derivation": "It is settled only for the averaged ideal sector with zero background polarization and commuting averaging. Nonzero polarization, spin-variance anisotropy, boundary spin and nonideal transport remain unresolved.",
+      "assumptions": ["all preceding dispositions"],
+      "source_references": ["P6", "P7", "P9", "P10"],
+      "result": "No unique full Weyssenhoff principal symbol is established. A conditional invariance lemma is established instead.",
+      "independent_verification": "V11 audit plus the Phase 10 retrospective.",
+      "limitations": ["no full action-level closure"],
+      "status": "CONDITIONAL",
+      "reproducibility": "python research/v11/validation/run_phase11_validation.py --output-dir research/v11/artifacts"
+    }
+  ]
+}
