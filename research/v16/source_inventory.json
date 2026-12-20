@@ -1,0 +1,61 @@
+{
+  "register_id": "V16-SOURCES-001",
+  "retrieved_utc": "2026-12-20",
+  "sources": [
+    {
+      "id": "NEGREANU2018",
+      "citation": "Negreanu, C. S. (2018), Modified Gravity with Torsion, PhD thesis, University of Cambridge.",
+      "doi": "10.17863/CAM.40690",
+      "url": "https://www.repository.cam.ac.uk/bitstreams/fabad4e5-c486-4a68-920a-307136f50f85/download",
+      "access_status": "FULL_TEXT_INSPECTED",
+      "bytes": 1255437,
+      "sha256": "510e7f519e5ef8c75a81452f054c6455a1b08b0e2bf2a007ebcf44b9cbe3440b",
+      "sections_inspected": ["Chapter 4.1 pp. 105-108", "Appendix A pp. 141-145"],
+      "equations_recorded": ["(4.1)", "(4.2)", "(4.3)", "(4.4)", "(4.5)", "(4.6)", "(4.7)", "(4.8)", "(4.9)"],
+      "model_type": "classical Weyssenhoff plus a separate Dirac/geometric-algebra construction",
+      "relationship": "secondary transcription of Obukhov-Korotky; not the original article"
+    },
+    {
+      "id": "PASMATSIOU2016",
+      "citation": "Pasmatsiou, K., Tsagas, C. G. and Barrow, J. D., Kinematics of Einstein-Cartan universes.",
+      "url": "https://www.repository.cam.ac.uk/bitstream/1810/266780/1/cartanpaper.pdf",
+      "arxiv": "1611.07878",
+      "access_status": "FULL_TEXT_RETRIEVED_NOT_YET_AUDITED",
+      "bytes": 160441,
+      "sha256": "267866944a6871291e1af815d3e5ae1b039942bb5da9607229b83935e5390233"
+    },
+    {
+      "id": "RAY_SMALLEY1983",
+      "citation": "Ray, J. R. and Smalley, L. L. (1983), Spinning fluids in the Einstein-Cartan theory, Physical Review D 27, 1383.",
+      "doi": "10.1103/PhysRevD.27.1383",
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review%20D/PhysRevD%201982-1994/root/data/PhysRevD%201982-1994/pdf/PRD_v27_i06_p1383_1.pdf",
+      "access_status": "RETRIEVAL_FAILED_CONNECTION_RESET",
+      "equations_inspected": []
+    },
+    {
+      "id": "DE_RITIS1983",
+      "citation": "de Ritis, R., Lavorgna, M., Platania, G. and Stornaiolo, C. (1983), Spin fluid in Einstein-Cartan theory: A variational principle and an extension of the velocity potential representation, Physical Review D 28, 713.",
+      "doi": "10.1103/PhysRevD.28.713",
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review%20D/PhysRevD%201982-1994/root/data/PhysRevD%201982-1994/pdf/PRD_v28_i04_p0713_1.pdf",
+      "access_status": "RETRIEVAL_FAILED_CONNECTION_RESET",
+      "equations_inspected": []
+    },
+    {
+      "id": "HASHEMI2015",
+      "citation": "Hashemi, M. et al. (2015), Collapse and dispersal of a homogeneous spin fluid in Einstein-Cartan theory, European Physical Journal C 75, 191.",
+      "doi": "10.1140/epjc/s10052-015-3276-1",
+      "url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-015-3276-1.pdf",
+      "access_status": "RETURNED_HTML_NOT_PDF",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "equations_inspected": []
+    },
+    {
+      "id": "OBUKHOV_KOROTKY1987",
+      "citation": "Obukhov, Y. N. and Korotky, V. A. (1987), The Weyssenhoff fluid in Einstein-Cartan theory, Classical and Quantum Gravity 4, 1633.",
+      "doi": "10.1088/0264-9381/4/6/021",
+      "access_status": "FULL_TEXT_UNAVAILABLE",
+      "equations_inspected": []
+    }
+  ]
+}

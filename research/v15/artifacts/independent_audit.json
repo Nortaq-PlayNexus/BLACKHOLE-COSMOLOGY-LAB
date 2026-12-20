@@ -1,0 +1,18 @@
+{
+  "all_checks_pass": true,
+  "closure_unique_s_equals_2": true,
+  "effective_continuity_formula": "Theta*alpha*n**s*(s - 2)",
+  "effective_continuity_residual": true,
+  "flat_turn_W": true,
+  "flat_turn_sound_speed": true,
+  "gap_general_s": "(3*s*w + s - 4*w**2 - 4*w)/(4*s)",
+  "gap_s2_identity": true,
+  "general_s_overlap_boundary": "4*w*(w + 1)/(3*w + 1)",
+  "rescaled_gap": true,
+  "s2_no_overlap_0_to_1": true,
+  "sound_speed_general_s": "(q*s - rho*w**2 - rho*w)/(2*q - rho*w - rho)",
+  "sound_speed_s2": true,
+  "turn_y_ranges_separated": true,
+  "w1_W_at_x1": true,
+  "w1_thresholds_meet": true
+}

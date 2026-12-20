@@ -1,0 +1,44 @@
+{
+  "destination": "D:\\BLACKHOLE-COSMOLOGY-LAB-preservation\\2026-12-20-v13",
+  "destination_volume": "D: (physical disk 0)",
+  "extra_file_comparisons": {
+    "phase7_zenodo_pre_hashes.json": {
+      "backup_sha256": "203889abb5062e224dfb893d0540f76f19a3d52adf893c936488ba58cf84e077",
+      "match": true,
+      "source_sha256": "203889abb5062e224dfb893d0540f76f19a3d52adf893c936488ba58cf84e077"
+    },
+    "research/v13/artifacts/zenodo_complete_preservation_manifest.json": {
+      "backup_sha256": "61743e73ac210a13ff56a37755764e4efbc264fcd8c7aa0a588e03062cd9d653",
+      "match": true,
+      "source_sha256": "61743e73ac210a13ff56a37755764e4efbc264fcd8c7aa0a588e03062cd9d653"
+    },
+    "research/v13/validation/preservation_hardened.py": {
+      "backup_sha256": "b108b0300d0b939ecaaebb7c88dc26f5d427ab8ddb238ab8f4fa6c3d15cad994",
+      "match": true,
+      "source_sha256": "b108b0300d0b939ecaaebb7c88dc26f5d427ab8ddb238ab8f4fa6c3d15cad994"
+    },
+    "research/v13/validation/run_phase13_preservation_checks.py": {
+      "backup_sha256": "85364ccb46867cc773d5519bf67785d6057b15fcfe747a1b91bf7daade1b4cd7",
+      "match": true,
+      "source_sha256": "85364ccb46867cc773d5519bf67785d6057b15fcfe747a1b91bf7daade1b4cd7"
+    },
+    "research/v13/validation/verify_zenodo_complete_manifest.py": {
+      "backup_sha256": "d2db0d57cdfb347a9087f7c5f72f84131593bc3408eded19b2a261af6551a235",
+      "match": true,
+      "source_sha256": "d2db0d57cdfb347a9087f7c5f72f84131593bc3408eded19b2a261af6551a235"
+    }
+  },
+  "independent_physical_disk": true,
+  "offsite": false,
+  "source_volume": "C: (physical disk 1)",
+  "verified_utc": "2026-12-20T08:27:00.314343+00:00",
+  "zenodo_manifest_verification": {
+    "actual_count": 72,
+    "expected_count": 72,
+    "file_count": 72,
+    "manifest": "research\\v13\\artifacts\\zenodo_complete_preservation_manifest.json",
+    "status": "PASS",
+    "violations": [],
+    "zenodo_root": "D:\\BLACKHOLE-COSMOLOGY-LAB-preservation\\2026-12-20-v13\\research\\zenodo"
+  }
+}
