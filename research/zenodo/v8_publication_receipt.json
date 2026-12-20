@@ -1,0 +1,32 @@
+{
+  "record_id": 25442142,
+  "version": "8.0.0",
+  "title": "BLACKHOLE COSMOLOGY LAB research record: spin covariance, principal symbols and strong hyperbolicity (Phases 11-12)",
+  "doi": "10.5281/zenodo.25442142",
+  "doi_url": "https://doi.org/10.5281/zenodo.25442142",
+  "concept_doi": "10.5281/zenodo.25312341",
+  "record_url": "https://zenodo.org/records/25442142",
+  "published": true,
+  "verification": {
+    "version_doi_resolves_to_record": true,
+    "version_doi_final_url": "https://zenodo.org/records/25442142",
+    "concept_doi_resolves_to_latest_record": true,
+    "concept_doi_final_url": "https://zenodo.org/records/25442142",
+    "latest_version_in_concept": "8.0.0",
+    "downloaded_file_size_bytes": 82860,
+    "local_file_size_bytes": 82860,
+    "downloaded_md5": "abd8220a5ff77f608df77325f552c8d1",
+    "local_md5": "abd8220a5ff77f608df77325f552c8d1",
+    "downloaded_sha256": "a970703e7fa1282b1b971431f634e22a53fd88ca660eee5d17ddccdf7c240fa3",
+    "local_sha256": "a970703e7fa1282b1b971431f634e22a53fd88ca660eee5d17ddccdf7c240fa3",
+    "byte_for_byte_match": true
+  },
+  "publication_date": "2026-12-20",
+  "previous_version": {
+    "record_id": 25367373,
+    "version": "7.0.0",
+    "doi": "10.5281/zenodo.25367373",
+    "still_public": true
+  },
+  "notes": "Published version 8.0.0. The publish API call returned 404, but independent public verification of the record, DOI resolution, concept linkage, download and checksum establishes state 3."
+}
