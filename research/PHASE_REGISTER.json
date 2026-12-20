@@ -1,0 +1,1012 @@
+{
+  "register_id": "BHLAB-PHASE-REGISTER-001",
+  "generated_utc": "2026-12-20T12:04:55.641401+00:00",
+  "repository": "C:\\Users\\PlayNexus\\BLACKHOLE-COSMOLOGY-LAB",
+  "branch": "research/v16-variational-spin-action",
+  "head": "ad378c69bdd6d46fed6685079c8196e56d8ddc28",
+  "branches": [
+    "development/v1-implementation",
+    "research/full-retrospective-audit-v10",
+    "research/v11-weyssenhoff-principal-symbol",
+    "research/v12-spin-covariance-acoustic-coupling",
+    "research/v13-constrained-principal-symbol",
+    "research/v14-full-ec-principal-symbol",
+    "research/v15-spin-averaging-closure-theorem",
+    "research/v16-variational-spin-action",
+    "research/v2-independent-validation",
+    "research/v3-source-reconciliation",
+    "research/v4-homogeneous-tolman-prototype",
+    "research/v5-inhomogeneous-ec-collapse",
+    "research/v6-dynamical-ec-collapse",
+    "research/v7-spin-fluid-closure",
+    "research/v8-dynamical-collapse",
+    "research/v9-causal-bounce-investigation"
+  ],
+  "worktrees": [
+    "C:/Users/PlayNexus/BLACKHOLE-COSMOLOGY-LAB"
+  ],
+  "remote_configured": false,
+  "phase_count": 54,
+  "phases": [
+    {
+      "phase": "v2",
+      "path": "research/v2",
+      "file_count": 5,
+      "tracked_file_count": 4,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "7d5e974",
+      "top_level_reports": [
+        "PHASE2_AUDIT_REPORT.md",
+        "README.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v3",
+      "path": "research/v3",
+      "file_count": 22,
+      "tracked_file_count": 15,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "82caf0e",
+      "top_level_reports": [
+        "01_SOURCE_CONVENTION_RECONCILIATION.md",
+        "02_INDEPENDENT_EC_DERIVATION.md",
+        "03_DIMENSIONAL_AND_SYMBOL_AUDIT.md",
+        "04_BOUNCE_REPRODUCTION_AND_SENSITIVITY.md",
+        "05_TOLMAN_MATCHING_FEASIBILITY.md",
+        "06_PERTURBATION_OBSERVATIONAL_ROADMAP.md",
+        "07_IMPLEMENTATION_DECISION.md",
+        "README.md"
+      ],
+      "classification_hint": "**Status:** all independent symbolic checks pass.",
+      "classification_source": "03_DIMENSIONAL_AND_SYMBOL_AUDIT.md"
+    },
+    {
+      "phase": "v4",
+      "path": "research/v4",
+      "file_count": 67,
+      "tracked_file_count": 56,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "17b3f07",
+      "top_level_reports": [
+        "00_MODEL_SPECIFICATION.md",
+        "01_EQUATION_DERIVATION.md",
+        "02_SOURCE_AND_CONVENTION_REGISTER.md",
+        "03_VALIDATION_PLAN.md",
+        "04_EXPERIMENT_RESULTS.md",
+        "05_NUMERICAL_VALIDATION_REPORT.md",
+        "06_GEOMETRY_AND_BOUNDARY_REPORT.md",
+        "07_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "* solver status and failure reason;",
+      "classification_source": "00_MODEL_SPECIFICATION.md"
+    },
+    {
+      "phase": "v5",
+      "path": "research/v5",
+      "file_count": 85,
+      "tracked_file_count": 75,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "a71006c",
+      "top_level_reports": [
+        "00_MODEL_SPECIFICATION.md",
+        "01_COVARIANT_EQUATIONS.md",
+        "02_SPIN_FLUID_DERIVATION.md",
+        "03_GAUGE_AND_COORDINATES.md",
+        "04_BOUNDARY_AND_MATCHING_SPECIFICATION.md",
+        "05_VALIDATION_PLAN.md",
+        "06_EXPERIMENT_RESULTS.md",
+        "07_NUMERICAL_VALIDATION.md",
+        "08_CENTER_AND_BOUNDARY_ANALYSIS.md",
+        "09_HORIZON_AND_CAUSAL_STRUCTURE.md",
+        "10_EXTERIOR_MATCHING_REPORT.md",
+        "11_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "**Status:** specification gate passed for an initial-data/diagnostics prototype;",
+      "classification_source": "00_MODEL_SPECIFICATION.md"
+    },
+    {
+      "phase": "v6",
+      "path": "research/v6",
+      "file_count": 53,
+      "tracked_file_count": 43,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "aad6b6d",
+      "top_level_reports": [
+        "00_PHASE6_SPECIFICATION.md",
+        "01_COVARIANT_EQUATION_AUDIT.md",
+        "02_SPIN_TRANSPORT_AND_CLOSURE.md",
+        "03_INITIAL_VALUE_AND_WELL_POSEDNESS.md",
+        "04_NUMERICAL_METHOD_SPECIFICATION.md",
+        "05_DYNAMICAL_EXPERIMENT_RESULTS.md",
+        "06_CONSTRAINT_AND_CONSERVATION_VALIDATION.md",
+        "07_CURVATURE_AND_REGULARITY_ANALYSIS.md",
+        "08_TRAPPED_SURFACE_EVOLUTION.md",
+        "09_TURNING_POINT_AND_POST_COLLAPSE_ANALYSIS.md",
+        "10_INDEPENDENT_VALIDATION_REPORT.md",
+        "11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.md",
+        "12_PHASE6_FINAL_SCIENTIFIC_VERDICT.md",
+        "README.md"
+      ],
+      "classification_hint": "**Decision:** **NO-GO**",
+      "classification_source": "00_PHASE6_SPECIFICATION.md"
+    },
+    {
+      "phase": "v7",
+      "path": "research/v7",
+      "file_count": 32,
+      "tracked_file_count": 28,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "64a8d58",
+      "top_level_reports": [
+        "00_PHASE7_INITIALIZATION_AND_SCOPE.md",
+        "01_SOURCE_AND_CONVENTION_REGISTER.md",
+        "02_COVARIANT_WEYSSENHOFF_RECONSTRUCTION.md",
+        "03_SPIN_TRANSPORT_DERIVATION.md",
+        "04_RANDOM_SPIN_AND_CORRELATION_ANALYSIS.md",
+        "05_EFFECTIVE_STRESS_ENERGY_DECOMPOSITION.md",
+        "06_SPHERICAL_CLOSURE_AND_CONSERVATION.md",
+        "07_CANDIDATE_MODEL_COMPARISON.md",
+        "08_WELL_POSEDNESS_AND_BOUNDARY_ANALYSIS.md",
+        "09_INDEPENDENT_VERIFICATION_REPORT.md",
+        "10_INVESTIGATION_RESULTS.md",
+        "11_FINAL_GO_NO_GO_DECISION.md",
+        "12_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "**Classification:** **NO-GO for solver authorization in Phase 7**. It remains",
+      "classification_source": "07_CANDIDATE_MODEL_COMPARISON.md"
+    },
+    {
+      "phase": "v8",
+      "path": "research/v8",
+      "file_count": 39,
+      "tracked_file_count": 32,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "5c7a13a",
+      "top_level_reports": [
+        "00_INITIALIZATION_AND_SCOPE.md",
+        "01_PHASE7_MODEL_RECONSTRUCTION.md",
+        "02_DYNAMICAL_EQUATIONS.md",
+        "03_INITIAL_DATA_AND_CONSTRAINTS.md",
+        "04_NUMERICAL_METHOD.md",
+        "05_EXPERIMENT_RESULTS.md",
+        "06_BOUNCE_ANALYSIS.md",
+        "07_CURVATURE_AND_REGULARITY.md",
+        "08_HORIZON_AND_CAUSAL_ANALYSIS.md",
+        "09_EXTERIOR_MATCHING.md",
+        "10_INDEPENDENT_VALIDATION.md",
+        "11_FINAL_SCIENTIFIC_DECISION.md",
+        "12_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "| Phase 7 decision | conditional GO for explicit statistical moments; NO-GO for generic full Weyssenhoff solver |",
+      "classification_source": "00_INITIALIZATION_AND_SCOPE.md"
+    },
+    {
+      "phase": "v9",
+      "path": "research/v9",
+      "file_count": 46,
+      "tracked_file_count": 36,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "b4ee633",
+      "top_level_reports": [
+        "00_INITIALIZATION_AND_SCOPE.md",
+        "01_PHASE8_RECONSTRUCTION.md",
+        "02_CAUSAL_BOUND_DERIVATION.md",
+        "03_BOUNCE_CONDITION_DERIVATION.md",
+        "04_PARAMETER_SPACE_ANALYSIS.md",
+        "05_EQUATION_OF_STATE_INVESTIGATION.md",
+        "06_CAUSALITY_AND_ENERGY_CONDITIONS.md",
+        "07_ALTERNATIVE_SPIN_MODELS.md",
+        "08_ALTERNATIVE_BOUNCE_CONDITIONS.md",
+        "09_CURVATURE_AND_SINGULARITY_ANALYSIS.md",
+        "10_INDEPENDENT_VERIFICATION.md",
+        "11_FINAL_SCIENTIFIC_DECISION.md",
+        "12_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "Phase 8 decision:      C, NO-GO for a dynamical solver",
+      "classification_source": "01_PHASE8_RECONSTRUCTION.md"
+    },
+    {
+      "phase": "v10",
+      "path": "research/v10",
+      "file_count": 55,
+      "tracked_file_count": 45,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "c1bfbac",
+      "top_level_reports": [
+        "00_PHASE10_SCOPE_AND_INITIAL_STATE.md",
+        "01_COMPLETE_PHASE_CHRONOLOGY.md",
+        "02_FUNDAMENTAL_EC_EQUATION_AUDIT.md",
+        "03_PHASE4_BOUNCE_RECONSTRUCTION.md",
+        "04_PHASE9_CAUSAL_BOUND_RECONSTRUCTION.md",
+        "05_BOUNCE_CAUSALITY_COMPATIBILITY.md",
+        "06_ENERGY_CONDITION_AND_STABILITY_AUDIT.md",
+        "07_INHOMOGENEOUS_COLLAPSE_REASSESSMENT.md",
+        "08_SPIN_MODEL_COMPARISON.md",
+        "09_NUMERICAL_AND_SOFTWARE_AUDIT.md",
+        "10_OVERLOOKED_FINDINGS_AND_NEW_LEADS.md",
+        "11_INDEPENDENT_VALIDATION_REPORT.md",
+        "12_FINAL_PHASE10_DECISION.md",
+        "13_LIMITATIONS_AND_RECOMMENDED_NEXT_RESEARCH.md",
+        "README.md"
+      ],
+      "classification_hint": "Decision: **C / NO-GO** for a solver. It also recorded the analytical warning that the reduced causal bound precedes the positive-acceleration threshold for `0<=w<1`.",
+      "classification_source": "01_COMPLETE_PHASE_CHRONOLOGY.md"
+    },
+    {
+      "phase": "v11",
+      "path": "research/v11",
+      "file_count": 34,
+      "tracked_file_count": 25,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "7ce9739",
+      "top_level_reports": [
+        "00_INITIALIZATION_AND_SCOPE.md",
+        "01_SOURCE_CONVENTIONS_AND_WEYSSENHOFF_STRESS.md",
+        "02_LINEARIZED_ENSEMBLE_AND_SPIN_TRANSPORT.md",
+        "03_PRINCIPAL_SYMBOL_FACTORIZATION.md",
+        "04_NEGATIVE_CONTROLS_AND_SCOPE_LIMITS.md",
+        "05_RELATION_TO_PHASE9_CAUSAL_BOUND.md",
+        "06_FINAL_SCIENTIFIC_DECISION.md",
+        "07_LIMITATIONS_AND_NEXT_STEPS.md",
+        "README.md"
+      ],
+      "classification_hint": "| Assumption | What fails if it is dropped | Classification |",
+      "classification_source": "04_NEGATIVE_CONTROLS_AND_SCOPE_LIMITS.md"
+    },
+    {
+      "phase": "v12",
+      "path": "research/v12",
+      "file_count": 34,
+      "tracked_file_count": 25,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "83e723c",
+      "top_level_reports": [
+        "00_REPOSITORY_RECOVERY_AND_SCOPE.md",
+        "01_PHASE11_REPRODUCTION.md",
+        "02_COVARIANCE_DECOMPOSITION_AND_ISOTROPIC_LIMIT.md",
+        "03_PRINCIPAL_SYMBOL_AND_STRONG_HYPERBOLICITY.md",
+        "04_COVARIANCE_TRANSPORT_AND_STRONG_HYPERBOLICITY.md",
+        "05_FINAL_SCIENTIFIC_DECISION.md",
+        "06_PHASE13_RESEARCH_ROADMAP.md",
+        "README.md"
+      ],
+      "classification_hint": "| Phase 11 decision CONDITIONAL | present in `research/v11/06_FINAL_SCIENTIFIC_DECISION.md` |",
+      "classification_source": "00_REPOSITORY_RECOVERY_AND_SCOPE.md"
+    },
+    {
+      "phase": "v13",
+      "path": "research/v13",
+      "file_count": 38,
+      "tracked_file_count": 29,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "01_EQUATION_INVENTORY_AND_PRINCIPAL_SYMBOL.md",
+        "02_CONSTRAINT_AND_GAUGE_ANALYSIS.md",
+        "03_JORDAN_CHAIN_ANALYSIS.md",
+        "04_STRONG_HYPERBOLICITY_ASSESSMENT.md",
+        "05_FINAL_PHASE13_REPORT.md",
+        "PHASE13_ENVIRONMENT_REPORT.md",
+        "RECOVERY_AND_RESEARCH_PLAN.md"
+      ],
+      "classification_hint": "Classification rule: categories describe provenance, not permission to delete. Every file is marked `RETAIN`.",
+      "classification_source": "RECOVERY_AND_RESEARCH_PLAN.md"
+    },
+    {
+      "phase": "v14",
+      "path": "research/v14",
+      "file_count": 4,
+      "tracked_file_count": 4,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "field_equation_derivation.md",
+        "phase14_research_plan.md",
+        "phase14_results.md",
+        "spin_current_closure.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v14b",
+      "path": "research/v14b",
+      "file_count": 12,
+      "tracked_file_count": 12,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "averaging_vs_linearization.md",
+        "literature_equation_comparison.md",
+        "matter_principal_symbol.md",
+        "phase14b_results.md",
+        "random_spin_normalization_audit.md",
+        "transport_equation_reconciliation.md",
+        "unaveraged_matter_equations.md",
+        "variational_action_obukhov_korotky.md",
+        "variational_action_ray_smalley.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v14c",
+      "path": "research/v14c",
+      "file_count": 15,
+      "tracked_file_count": 13,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "averaging_linearization_comparison.md",
+        "bhl_equation_reconstruction.md",
+        "bounce_sensitivity_to_spin_normalization.md",
+        "matter_principal_symbol_v2.md",
+        "obukhov_ray_smalley_access_audit.md",
+        "phase14c_results.md",
+        "random_spin_coefficient_derivation.md",
+        "spin_notation_and_normalization.md",
+        "transport_equation_full_audit.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v14d",
+      "path": "research/v14d",
+      "file_count": 20,
+      "tracked_file_count": 14,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "averaging_commutator_results.md",
+        "averaging_operator_derivation.md",
+        "causal_domain_intersection.md",
+        "full_ec_hyperbolicity_dependency_map.md",
+        "phase14c_test_quality_audit.md",
+        "phase14d_results.md",
+        "reduced_bounce_derivation_independent.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v14e",
+      "path": "research/v14e",
+      "file_count": 7,
+      "tracked_file_count": 7,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "averaging_result_literature_and_novelty.md",
+        "bounce_model_assumption_audit.md",
+        "full_ec_physical_hyperbolicity_assessment.md",
+        "jordan_defect_physical_status.md",
+        "phase14e_results.md",
+        "physical_spin_fluid_action.md",
+        "spin_covariance_anisotropy.md"
+      ],
+      "classification_hint": "| Jordan defect physical status | UNRESOLVED |",
+      "classification_source": "phase14e_results.md"
+    },
+    {
+      "phase": "v14f",
+      "path": "research/v14f",
+      "file_count": 3,
+      "tracked_file_count": 3,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "action_and_variation_derivation.md",
+        "phase14f_results.md",
+        "zenodo_publication_audit.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v15",
+      "path": "research/v15",
+      "file_count": 6,
+      "tracked_file_count": 4,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase15_spin_averaging_closure_theorem.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v16",
+      "path": "research/v16",
+      "file_count": 6,
+      "tracked_file_count": 6,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "CONTINUOUS_RESEARCH_STATE.md",
+        "full_spin_tensor_evolution.md",
+        "phase16_literature_recovery.md",
+        "phase16_spin_action_blocker.md",
+        "spin_conservation_acceleration_clarification.md"
+      ],
+      "classification_hint": "status: PARTIAL; OK Lagrangian located via secondary transcription; direct OK/RS texts still unavailable",
+      "classification_source": "CONTINUOUS_RESEARCH_STATE.md"
+    },
+    {
+      "phase": "v17",
+      "path": "research/v17",
+      "file_count": 5,
+      "tracked_file_count": 5,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "constraint_propagation.md",
+        "covariant_spin_kinematics.md",
+        "pasmatsiou_equation_audit.md",
+        "phase15_compatibility.md",
+        "zero_speed_characteristic_audit.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v18",
+      "path": "research/v18",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "frenkel_preservation.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v19",
+      "path": "research/v19",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "covariant_frenkel_audit.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v20",
+      "path": "research/v20",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase20_variational_status.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v21",
+      "path": "research/v21",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "ponomarev_variational_recovery.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v22",
+      "path": "research/v22",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase22_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v23",
+      "path": "research/v23",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase23_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v24",
+      "path": "research/v24",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase24_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v25",
+      "path": "research/v25",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase25_report.md"
+      ],
+      "classification_hint": "Decision: UNRESOLVED (source-dependent derivation stopped)",
+      "classification_source": "phase25_report.md"
+    },
+    {
+      "phase": "v26",
+      "path": "research/v26",
+      "file_count": 5,
+      "tracked_file_count": 5,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "obukhov_korotky_local_pdf_audit.md",
+        "original_spin_equation_transcription.md",
+        "phase26_report.md",
+        "ponomarev_original_source_comparison.md"
+      ],
+      "classification_hint": "Decision: CONDITIONAL",
+      "classification_source": "phase26_report.md"
+    },
+    {
+      "phase": "v27",
+      "path": "research/v27",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "corrected_matrix_symmetry_audit.md",
+        "phase27_report.md"
+      ],
+      "classification_hint": "Decision: CONDITIONAL",
+      "classification_source": "phase27_report.md"
+    },
+    {
+      "phase": "v28",
+      "path": "research/v28",
+      "file_count": 6,
+      "tracked_file_count": 6,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "literal_transcription.md",
+        "normalized_transcription.md",
+        "phase28_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v30",
+      "path": "research/v30",
+      "file_count": 5,
+      "tracked_file_count": 5,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "equation_330_literal_transcription.md",
+        "equation_330_notation_audit.md",
+        "phase30_report.md"
+      ],
+      "classification_hint": "Decision: PARTIAL DERIVATION (B)",
+      "classification_source": "phase30_report.md"
+    },
+    {
+      "phase": "v31",
+      "path": "research/v31",
+      "file_count": 3,
+      "tracked_file_count": 3,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "dotted_index_evidence.md",
+        "phase31_report.md"
+      ],
+      "classification_hint": "**Classification: UNRESOLVED (source-limited).**",
+      "classification_source": "dotted_index_evidence.md"
+    },
+    {
+      "phase": "v32",
+      "path": "research/v32",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase32_report.md"
+      ],
+      "classification_hint": "Decision: C - mathematically underdetermined from the available source evidence",
+      "classification_source": "phase32_report.md"
+    },
+    {
+      "phase": "v33_falsification",
+      "path": "research/v33_falsification",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase33_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v34_variational_reconstruction",
+      "path": "research/v34_variational_reconstruction",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase34_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v35_source_recovery",
+      "path": "research/v35_source_recovery",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase35_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v36_spin_current_uniqueness",
+      "path": "research/v36_spin_current_uniqueness",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase36_report.md"
+      ],
+      "classification_hint": "GENERAL TRANSPORT CLASSIFICATION: C - UNDERDETERMINED",
+      "classification_source": "phase36_report.md"
+    },
+    {
+      "phase": "v37_identifiability",
+      "path": "research/v37_identifiability",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase37_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v38_physical_equivalence",
+      "path": "research/v38_physical_equivalence",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "fc8ae41",
+      "top_level_reports": [
+        "phase38_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v39_explicit_transport_test",
+      "path": "research/v39_explicit_transport_test",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase39_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v40_original_variational_reconstruction",
+      "path": "research/v40_original_variational_reconstruction",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase40_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v41_spin_current_reconstruction",
+      "path": "research/v41_spin_current_reconstruction",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase41_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v42_effective_fluid_verification",
+      "path": "research/v42_effective_fluid_verification",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase42_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v43_pbo_derivative_spin",
+      "path": "research/v43_pbo_derivative_spin",
+      "file_count": 2,
+      "tracked_file_count": 2,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase43_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v44_pbo_conservation",
+      "path": "research/v44_pbo_conservation",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase44_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v45_transport_independent_divergence",
+      "path": "research/v45_transport_independent_divergence",
+      "file_count": 3,
+      "tracked_file_count": 3,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase45_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v46_frenkel_counterexample",
+      "path": "research/v46_frenkel_counterexample",
+      "file_count": 3,
+      "tracked_file_count": 3,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase46_report.md"
+      ],
+      "classification_hint": null,
+      "classification_source": null
+    },
+    {
+      "phase": "v47_source_dynamics_test",
+      "path": "research/v47_source_dynamics_test",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase47_report.md"
+      ],
+      "classification_hint": "Decision: C - UNDERDETERMINED",
+      "classification_source": "phase47_report.md"
+    },
+    {
+      "phase": "v48_source_notation_resolution",
+      "path": "research/v48_source_notation_resolution",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "9301ed2",
+      "top_level_reports": [
+        "phase48_report.md"
+      ],
+      "classification_hint": "Decision: C - UNDERDETERMINED",
+      "classification_source": "phase48_report.md"
+    },
+    {
+      "phase": "v49c_second_derivative",
+      "path": "research/v49c_second_derivative",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "aa5265c",
+      "top_level_reports": [
+        "phase49c_report.md"
+      ],
+      "classification_hint": "Decision: PARTIAL / C",
+      "classification_source": "phase49c_report.md"
+    },
+    {
+      "phase": "v49d_frenkel_rank",
+      "path": "research/v49d_frenkel_rank",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "402599b",
+      "top_level_reports": [
+        "phase49d_report.md"
+      ],
+      "classification_hint": "Decision: PARTIAL / C",
+      "classification_source": "phase49d_report.md"
+    },
+    {
+      "phase": "v49e_second_frenkel",
+      "path": "research/v49e_second_frenkel",
+      "file_count": 1,
+      "tracked_file_count": 1,
+      "untracked_count": 0,
+      "modified_count": 0,
+      "git_state": "committed",
+      "latest_commit": "ad378c6",
+      "top_level_reports": [
+        "phase49e_report.md"
+      ],
+      "classification_hint": "Decision: PARTIAL / B for the rank count; C for divergence",
+      "classification_source": "phase49e_report.md"
+    }
+  ],
+  "notes": [
+    "Inventory generated from the actual Git index and working tree.",
+    "classification_hint is an automated text hint, not an independent scientific re-audit.",
+    "A phase is not marked complete merely because a report contains PASS."
+  ]
+}
