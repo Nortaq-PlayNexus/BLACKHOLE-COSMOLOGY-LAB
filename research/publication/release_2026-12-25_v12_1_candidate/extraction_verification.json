@@ -1,0 +1,21 @@
+{
+ "verification_id": "RELEASE_V12_1_CANDIDATE_INDEPENDENT_EXTRACTION",
+ "generated_utc": "2026-12-24T19:00:30Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-1.zip",
+ "archive_sha256": "9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc",
+ "archive_bytes": 2333776,
+ "testzip_bad_member": null,
+ "manifest_file_count": 188,
+ "zip_member_count": 188,
+ "extracted_file_count": 188,
+ "total_payload_bytes": 3852204,
+ "missing": [],
+ "mismatch": [],
+ "extra": [],
+ "sha256sums_entries": 188,
+ "sha256sums_match_manifest": true,
+ "forbidden_files_present": [],
+ "excluded_corrupt_originals_present": [],
+ "extraction_directory": "fresh temporary directory (independent of repository and payload staging)",
+ "result": "PASS"
+}

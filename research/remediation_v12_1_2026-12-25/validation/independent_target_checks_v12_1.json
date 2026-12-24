@@ -1,0 +1,278 @@
+{
+ "generated_utc": "2026-12-24T19:00:15.328320+00:00",
+ "artifact": "v12_1_independent_target_checks",
+ "sections": {
+  "T-HSECTOR": {
+   "frenkel": {
+    "rows": 30,
+    "columns": 60,
+    "rank": 30,
+    "nullity": 30,
+    "matrix_is_selection_identity_block_up_to_permutation": true,
+    "nullspace_is_standard_free_columns": true
+   },
+   "restricted": {
+    "rows": 42,
+    "rank": 42,
+    "nullity": 18,
+    "matrix_is_selection_identity_block_up_to_permutation": true,
+    "nullspace_is_standard_free_columns": true,
+    "free_columns_count": 18,
+    "free_columns_all_spatial_deriv_x_spatial_spin": true,
+    "transport_fixed_columns_count": 12,
+    "transport_fixed_columns": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "frenkel_fixed_count": 30,
+    "rank_equals_30_plus_12": true
+   },
+   "interpretation": "Selection/projection matrices for second-derivative components; rank/nullity are algebraic and do not count physical degrees of freedom; the 12 restricted columns are second-derivative directions H_{0mu,ij} set to zero by the flat ideal-transport ansatz.",
+   "pass": true
+  },
+  "T-62": {
+   "originals": {
+    "phase62_symbolic_results.json": {
+     "present": false,
+     "expected_sha256_from_quarantine_record": "1386bff17a8c6c42bc4a3e0d13b31ba158bfbcbf941a5e0b22c6bed8cc6a4a0b",
+     "absent_as_expected_in_public_archive": true
+    },
+    "phase62_symbolic_verification.py": {
+     "present": false,
+     "expected_sha256_from_quarantine_record": "2cceebe80e3ec417719d569355542dab7e38c7ae8a8ac46e6965e2d9ad088344",
+     "absent_as_expected_in_public_archive": true
+    }
+   },
+   "originals_ok": true,
+   "normalization": {
+    "plus_minus_minus_minus": {
+     "S2_over_8_defA": true,
+     "S2_tilde_over_4_defB": true,
+     "independent_of_a": true
+    },
+    "minus_plus_plus_plus": {
+     "S2_over_8_defA": true,
+     "S2_tilde_over_4_defB": true,
+     "independent_of_a": true
+    }
+   },
+   "exponents": {
+    "plus_minus_minus_minus": {
+     "S_lower": "-1",
+     "S_upper": "-5",
+     "S_squared": "-6",
+     "sigma": "-3"
+    },
+    "minus_plus_plus_plus": {
+     "S_lower": "-1",
+     "S_upper": "-5",
+     "S_squared": "-6",
+     "sigma": "-3"
+    }
+   },
+   "successor": {
+    "json_present": true,
+    "script_present": true,
+    "script_clean_no_if_false": true,
+    "script_no_hardcoded_minus6": true,
+    "archived_norm_flags": {
+     "S2_over_8": true,
+     "S2_tilde_over_4": true
+    },
+    "archived_exponents_match_independent": true
+   },
+   "pass": true
+  },
+  "T-49S": {
+   "curvature_antisymmetric_mu_alpha_any_connection": true,
+   "b_antisymmetric": true,
+   "symmetric_projection_identically_zero": true,
+   "b_generically_nonzero": true,
+   "torsion_cannot_rescue": true,
+   "pass": true
+  },
+  "T-52": {
+   "plus_minus_minus_minus": {
+    "Gamma_trace": "3*Derivative(a(t), t)/a(t)",
+    "div_lower_equals_dot_plus_H": true,
+    "div_upper_equals_dot_plus_5H": true,
+    "naive_3H_residual": "-2*s11(t)*Derivative(a(t), t)/a(t)"
+   },
+   "minus_plus_plus_plus": {
+    "Gamma_trace": "3*Derivative(a(t), t)/a(t)",
+    "div_lower_equals_dot_plus_H": true,
+    "div_upper_equals_dot_plus_5H": true,
+    "naive_3H_residual": "-2*s11(t)*Derivative(a(t), t)/a(t)"
+   },
+   "scaling": {
+    "S_low": "-1",
+    "S_up": "-5",
+    "S2": "-6",
+    "sigma": "-3"
+   },
+   "pass": true
+  },
+  "T-SPIN": {
+   "frenkel": true,
+   "rotation_only_zero": true,
+   "acceleration_only_equals_weyssenhoff": true,
+   "full_equals_weyssenhoff": true,
+   "frenkel_preserved": true,
+   "projected_derivative_zero": true,
+   "opposite_sign_convention_matches": false,
+   "random_numeric": {
+    "trials": 12,
+    "max_residual": 2.220446049250313e-16,
+    "max_frenkel_residual": 2.220446049250313e-16
+   },
+   "pass": true
+  },
+  "T-54": {
+   "plus_minus_minus_minus": {
+    "S2_over_8": true,
+    "S2_tilde_over_4": true,
+    "independent_of_a": true,
+    "old_a4_over_correct": "4*a**4"
+   },
+   "minus_plus_plus_plus": {
+    "S2_over_8": true,
+    "S2_tilde_over_4": true,
+    "independent_of_a": true,
+    "old_a4_over_correct": "4*a**4"
+   },
+   "pass": true
+  }
+ },
+ "summary": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "ALL PASS",
+  "results": {
+   "T-HSECTOR": true,
+   "T-62": true,
+   "T-49S": true,
+   "T-52": true,
+   "T-SPIN": true,
+   "T-54": true
+  }
+ }
+}

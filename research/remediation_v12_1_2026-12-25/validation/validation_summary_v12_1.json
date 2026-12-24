@@ -1,0 +1,153 @@
+{
+ "generated_utc": "2026-12-24T19:00:19.408600+00:00",
+ "artifact": "v12_1_validation_summary",
+ "command": "python -B -X utf8 research/remediation_v12_1_2026-12-25/scripts/run_validation_v12_1.py",
+ "environment": {
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sympy": "1.14.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+ },
+ "script_results": {
+  "normalization_audit.py": {
+   "returncode": 0,
+   "stdout_tail": "written <ARCHIVE_ROOT>\\research\\remediation_v12_1_2026-12-25\\validation\\normalization_results.json\ntorsion relation -2*S_ik*c\nfactor4 classification B - normalization conversion between Poplawski s-tensor and OK/BHL/PBO S-tensor (s=2S, s^2=4S^2, kappa s^2/4 = kappa S^2)\nmicro q ratios {'poplawski_2016_spin_fluid': '1', 'pbo_2017_printed_fermion_average': '4', 'fixed_magnitude_spin_half_classical': '2', 'unpolarized_quantum_spin_half_casimir': '6', 'dirac_spinor_branch_cubero_poplawski': '18'}",
+   "stderr_tail": ""
+  },
+  "cosmology_models_v12_1.py": {
+   "returncode": 0,
+   "stdout_tail": "written <ARCHIVE_ROOT>\\research\\remediation_v12_1_2026-12-25\\validation\\cosmology_models_results.json\nM1_Poplawski_Cubero_baseline_1_32 c= 0.03125 q0= 0.04 a_b= 0.2 t_b= 0.185097 addot_b= 1047.1976 NEC_b= -416.667\nM2_fixed_magnitude_spin_half_1_16 c= 0.0625 q0= 0.08 a_b= 0.282843 t_b= 0.19244 addot_b= 370.2402 NEC_b= -104.167\nM3_PBO_printed_average_1_8 c= 0.125 q0= 0.16 a_b= 0.4 t_b= 0.201631 addot_b= 130.8997 NEC_b= -26.042\nM4_quantum_Casimir_3_16 c= 0.1875 q0= 0.24 a_b= 0.489898 t_b= 0.206171 addot_b= 71.2528 NEC_b= -11.574\ncontinuity residual Dirac: 27*kappa*n0**2*Derivative(a(t), t)/(8*a(t)**7) equals6HqD True",
+   "stderr_tail": ""
+  },
+  "independent_target_checks_v12_1.py": {
+   "returncode": 0,
+   "stdout_tail": "written <ARCHIVE_ROOT>\\research\\remediation_v12_1_2026-12-25\\validation\\independent_target_checks_v12_1.json\nT-HSECTOR PASS \nT-62 PASS \nT-49S PASS \nT-52 PASS \nT-SPIN PASS \nT-54 PASS \nSUMMARY ALL PASS 6 / 6",
+   "stderr_tail": ""
+  },
+  "build_v12_1_registers.py": {
+   "returncode": 0,
+   "stdout_tail": "wrote <ARCHIVE_ROOT>\\research\\remediation_v12_1_2026-12-25\\PHASE_REGISTER_V12_1.json\nwrote <ARCHIVE_ROOT>\\research\\remediation_v12_1_2026-12-25\\DEPENDENCY_PROPAGATION_V12_1.json\n{'phase_register_rows': 85, 'phase_status_counts': {'PARTIAL': 28, 'C': 32, 'UNRESOLVED': 7, 'PASS': 12, 'FAIL': 6}, 'updated_phases': ['42', '43', '48', '55', '58', '59', '61', '62', '49N'], 'dependency_entries': 14, 'new_dependency_ids': ['DEP-08', 'DEP-09', 'DEP-10', 'DEP-11', 'DEP-12', 'DEP-13', 'DEP-14']}",
+   "stderr_tail": ""
+  }
+ },
+ "target_checks": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "ALL PASS",
+  "results": {
+   "T-HSECTOR": true,
+   "T-62": true,
+   "T-49S": true,
+   "T-52": true,
+   "T-SPIN": true,
+   "T-54": true
+  }
+ },
+ "normalization": {
+  "factor4_classification": "B - normalization conversion between Poplawski s-tensor and OK/BHL/PBO S-tensor (s=2S, s^2=4S^2, kappa s^2/4 = kappa S^2)",
+  "torsion_relation": "-2*S_ik",
+  "q_equality": true,
+  "alpha_over_baseline": {
+   "poplawski_2016_spin_fluid": "1",
+   "pbo_2017_printed_fermion_average": "4",
+   "fixed_magnitude_spin_half_classical": "2",
+   "unpolarized_quantum_spin_half_casimir": "6",
+   "dirac_spinor_branch_cubero_poplawski": "18"
+  },
+  "micro_discrepancy_classification": "D (unresolved source/microscopic ambiguity for the 1/8 value; PBO-printed vs Poplawski-converted factor 4 is not resolved by tensor conversion alone)"
+ },
+ "cosmology_models": [
+  {
+   "model": "M1_Poplawski_Cubero_baseline_1_32",
+   "c": 0.03125,
+   "q0": 0.04,
+   "a_bounce": 0.2,
+   "t_bounce": 0.18509730966224558,
+   "a_ddot_bounce": 1047.1975511965973,
+   "NEC_at_bounce": -416.6666666666664,
+   "SEC_at_bounce": -1249.9999999999995,
+   "constraint_residual_max": 7.60201146476902e-09
+  },
+  {
+   "model": "M2_fixed_magnitude_spin_half_1_16",
+   "c": 0.0625,
+   "q0": 0.08,
+   "a_bounce": 0.282842712474619,
+   "t_bounce": 0.19243971829383122,
+   "a_ddot_bounce": 370.24024484653063,
+   "NEC_at_bounce": -104.16666666666671,
+   "SEC_at_bounce": -312.5000000000001,
+   "constraint_residual_max": 2.1414905404526507e-09
+  },
+  {
+   "model": "M3_PBO_printed_average_1_8",
+   "c": 0.125,
+   "q0": 0.16,
+   "a_bounce": 0.4,
+   "t_bounce": 0.20163090679325524,
+   "a_ddot_bounce": 130.89969389957466,
+   "NEC_at_bounce": -26.04166666666665,
+   "SEC_at_bounce": -78.12499999999997,
+   "constraint_residual_max": 2.5996627073254786e-10
+  },
+  {
+   "model": "M4_quantum_Casimir_3_16",
+   "c": 0.1875,
+   "q0": 0.24000000000000002,
+   "a_bounce": 0.48989794855663565,
+   "t_bounce": 0.20617143777777547,
+   "a_ddot_bounce": 71.25276834232577,
+   "NEC_at_bounce": -11.574074074074073,
+   "SEC_at_bounce": -34.722222222222214,
+   "constraint_residual_max": 2.5980995133068063e-11
+  }
+ ],
+ "dirac_branch": {
+  "residual_equals_6H_qD": true,
+  "verdict": "Separate Dirac-spinor matter action; raw radiation scaling with p_eff=p+q_D is not continuous: residual 6H q_D. Requires the Cubero-Poplawski temperature/first-law closure; no bounce numbers are claimed here."
+ },
+ "registers": {
+  "phase_register_rows": 85,
+  "phase_status_counts": {
+   "PARTIAL": 28,
+   "C": 32,
+   "UNRESOLVED": 7,
+   "PASS": 12,
+   "FAIL": 6
+  },
+  "updated_phases": [
+   "42",
+   "43",
+   "48",
+   "55",
+   "58",
+   "59",
+   "61",
+   "62",
+   "49N"
+  ],
+  "dependency_entries": 14,
+  "new_dependency_ids": [
+   "DEP-08",
+   "DEP-09",
+   "DEP-10",
+   "DEP-11",
+   "DEP-12",
+   "DEP-13",
+   "DEP-14"
+  ]
+ },
+ "pytest": {
+  "passed": 11,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "returncode": 0,
+  "log": "validation/pytest_v12_1.log",
+  "command": "python -B -X utf8 -m pytest -q -p no:cacheprovider research/remediation_v12_1_2026-12-25/tests/test_v12_1_regressions.py"
+ },
+ "overall_status": "PASS"
+}

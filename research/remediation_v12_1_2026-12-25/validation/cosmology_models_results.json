@@ -1,0 +1,360 @@
+{
+ "generated_utc": "2026-12-24T19:00:13.940307+00:00",
+ "artifact": "v12_1_cosmology_models_results",
+ "symbolic": {
+  "rho_eff": "-alpha*n0**2/a(t)**6 + rho_m0/a(t)**3 + rho_r0/a(t)**4 + rho_vac",
+  "p_eff": "-alpha*n0**2/a(t)**6 + rho_r0/(3*a(t)**4) - rho_vac",
+  "q": "alpha*n0**2/a(t)**6",
+  "Friedmann_H2": "(Lambda*a(t)**6 - 3*k*a(t)**4 + kappa*(-alpha*n0**2 + rho_m0*a(t)**3 + rho_r0*a(t)**2 + rho_vac*a(t)**6))/(3*a(t)**6)",
+  "acceleration_over_a": "Lambda/3 + 2*alpha*kappa*n0**2/(3*a(t)**6) - kappa*rho_m0/(6*a(t)**3) - kappa*rho_r0/(3*a(t)**4) + kappa*rho_vac/3",
+  "continuity_residual_zero": true,
+  "continuity_expression": "0",
+  "bounce_condition_Lambda0_at_H0": "a_ddot/a = -kappa*(rho_tot+3*p_tot-4q)/6 > 0  <=>  4q > rho_tot+3*p_tot",
+  "condition_expression_proportional": "-kappa*(4*alpha*n0**2 - rho_m0*a(t)**3 - 2*rho_r0*a(t)**2 + 2*rho_vac*a(t)**6)/(3*a(t)**6)",
+  "with_Lambda": "at H=0: a_ddot/a = -kappa*(rho_tot+3*p_tot-4q)/6 + Lambda/3 > 0; constraint kappa*(rho_tot-q)/3 - k/a^2 + Lambda/3 = 0",
+  "small_a_limit_a6_H2": "-alpha*kappa*n0**2/3",
+  "model_classification": "Effective homogeneous fluid truncation (B within homogeneous effective model); not a complete torsionful Einstein-Cartan spacetime solution."
+ },
+ "models": [
+  {
+   "model": "M1_Poplawski_Cubero_baseline_1_32",
+   "coefficient_c_q_over_kappa_hbarc2_n2": 0.03125,
+   "alpha": 0.7853981633974483,
+   "alpha_over_baseline": 1.0,
+   "description": "Pop\u0142awski 2016 / Cubero-Pop\u0142awski 2020: alpha=kappa(hbar c)^2/32; s_P^2=(hbar c n_f)^2/8; S_OK^2=(hbar c n_f)^2/32; q=alpha n_f^2",
+   "benchmark_parameters": {
+    "kappa": 25.132741228718345,
+    "rho_r0": 1.0,
+    "n0_squared": 0.050929581789406514,
+    "q0": 0.04,
+    "k": 0,
+    "Lambda": 0,
+    "a0": 1.0,
+    "H0": -2.8359261614488256
+   },
+   "torsion_contribution": {
+    "q_at_a0": 0.04,
+    "q_at_bounce": 624.9999999999998,
+    "rho_at_bounce": 624.9999999999999,
+    "q_over_rho_at_bounce": 0.9999999999999998,
+    "q_over_rho_at_a0": 0.04
+   },
+   "bounce_values": {
+    "a_bounce": 0.2,
+    "H_bounce": 0.0,
+    "rho": 624.9999999999999,
+    "p": 208.3333333333333,
+    "q": 624.9999999999998,
+    "rho_eff": 1.1368683772161603e-13,
+    "p_eff": -416.6666666666665,
+    "a_ddot_over_a": 5235.9877559829865,
+    "a_ddot": 1047.1975511965973
+   },
+   "minimum_scale_factor": 0.2,
+   "q_over_rho_at_bounce": 1.0,
+   "bounce_condition_4q_gt_rho_plus_3p_at_bounce": true,
+   "a_bounce_analytic": 0.2,
+   "a_bounce_ode": 0.19999999999998053,
+   "t_bounce_quadrature": 0.18509730966224558,
+   "t_bounce_ode": 0.18509730966224508,
+   "acceleration_over_a_at_bounce": 5235.9877559829865,
+   "a_ddot_at_bounce": 1047.1975511965973,
+   "curvature_invariants_at_bounce": {
+    "Ricci_scalar": -31415.92653589792,
+    "Ricci_squared": 328986813.369645,
+    "Kretschmann": 328986813.369645,
+    "Weyl_squared": 0.0
+   },
+   "energy_conditions_at_bounce": {
+    "NEC_rho_eff_plus_p_eff": -416.6666666666664,
+    "SEC_rho_eff_plus_3p_eff": -1249.9999999999995,
+    "WEC_holds": false,
+    "NEC_holds": false,
+    "SEC_holds": false,
+    "DEC_holds": false,
+    "violations": "NEC, SEC, WEC, DEC violated at bounce (NEC value negative)"
+   },
+   "along_contraction": {
+    "min_rho_eff": 1.1368683772161603e-13,
+    "max_rho_eff": 92.59226576503823,
+    "min_NEC": -416.6666666666664,
+    "max_NEC": 54.86890839589566,
+    "min_SEC": -1249.9999999999995,
+    "max_SEC": 46.2960602504555
+   },
+   "constraint_preservation": {
+    "ode_max_abs_constraint_residual": 7.60201146476902e-09,
+    "continuity_residual_analytic": 0.0
+   },
+   "regularity": "a_b>0, H=0, finite a_ddot and finite curvature invariants: regular within the effective homogeneous ODE; not a full EC spacetime regularity proof."
+  },
+  {
+   "model": "M2_fixed_magnitude_spin_half_1_16",
+   "coefficient_c_q_over_kappa_hbarc2_n2": 0.0625,
+   "alpha": 1.5707963267948966,
+   "alpha_over_baseline": 2.0,
+   "description": "Fixed-magnitude random spin-1/2: s_P^2=(hbar c n_f)^2/4 (2x Pop); q=2 alpha n_f^2",
+   "benchmark_parameters": {
+    "kappa": 25.132741228718345,
+    "rho_r0": 1.0,
+    "n0_squared": 0.050929581789406514,
+    "q0": 0.08,
+    "k": 0,
+    "Lambda": 0,
+    "a0": 1.0,
+    "H0": -2.7762157655353374
+   },
+   "torsion_contribution": {
+    "q_at_a0": 0.08,
+    "q_at_bounce": 156.25000000000003,
+    "rho_at_bounce": 156.25,
+    "q_over_rho_at_bounce": 1.0000000000000002,
+    "q_over_rho_at_a0": 0.08
+   },
+   "bounce_values": {
+    "a_bounce": 0.282842712474619,
+    "H_bounce": 0.0,
+    "rho": 156.25,
+    "p": 52.083333333333336,
+    "q": 156.25000000000003,
+    "rho_eff": -2.842170943040401e-14,
+    "p_eff": -104.16666666666669,
+    "a_ddot_over_a": 1308.9969389957475,
+    "a_ddot": 370.24024484653063
+   },
+   "minimum_scale_factor": 0.282842712474619,
+   "q_over_rho_at_bounce": 1.0,
+   "bounce_condition_4q_gt_rho_plus_3p_at_bounce": true,
+   "a_bounce_analytic": 0.282842712474619,
+   "a_bounce_ode": 0.2828427124745933,
+   "t_bounce_quadrature": 0.19243971829383122,
+   "t_bounce_ode": 0.19243971829382733,
+   "acceleration_over_a_at_bounce": 1308.9969389957475,
+   "a_ddot_at_bounce": 370.24024484653063,
+   "curvature_invariants_at_bounce": {
+    "Ricci_scalar": -7853.981633974484,
+    "Ricci_squared": 20561675.835602842,
+    "Kretschmann": 20561675.835602842,
+    "Weyl_squared": 0.0
+   },
+   "energy_conditions_at_bounce": {
+    "NEC_rho_eff_plus_p_eff": -104.16666666666671,
+    "SEC_rho_eff_plus_3p_eff": -312.5000000000001,
+    "WEC_holds": false,
+    "NEC_holds": false,
+    "SEC_holds": false,
+    "DEC_holds": false,
+    "violations": "NEC, SEC, WEC, DEC violated at bounce (NEC value negative)"
+   },
+   "along_contraction": {
+    "min_rho_eff": -2.842170943040401e-14,
+    "max_rho_eff": 23.148115864550995,
+    "min_NEC": -104.16666666666671,
+    "max_NEC": 13.717344687685552,
+    "min_SEC": -312.5000000000001,
+    "max_SEC": 11.57299501174491
+   },
+   "constraint_preservation": {
+    "ode_max_abs_constraint_residual": 2.1414905404526507e-09,
+    "continuity_residual_analytic": 0.0
+   },
+   "regularity": "a_b>0, H=0, finite a_ddot and finite curvature invariants: regular within the effective homogeneous ODE; not a full EC spacetime regularity proof."
+  },
+  {
+   "model": "M3_PBO_printed_average_1_8",
+   "coefficient_c_q_over_kappa_hbarc2_n2": 0.125,
+   "alpha": 3.141592653589793,
+   "alpha_over_baseline": 4.0,
+   "description": "PBO 2017 Eq.(4.43) printed S_OK^2=hbar^2 n_f^2/8 with q=kappa S_OK^2; q=4 alpha n_f^2",
+   "benchmark_parameters": {
+    "kappa": 25.132741228718345,
+    "rho_r0": 1.0,
+    "n0_squared": 0.050929581789406514,
+    "q0": 0.16,
+    "k": 0,
+    "Lambda": 0,
+    "a0": 1.0,
+    "H0": -2.652766017582617
+   },
+   "torsion_contribution": {
+    "q_at_a0": 0.16,
+    "q_at_bounce": 39.062499999999986,
+    "rho_at_bounce": 39.06249999999999,
+    "q_over_rho_at_bounce": 0.9999999999999998,
+    "q_over_rho_at_a0": 0.16
+   },
+   "bounce_values": {
+    "a_bounce": 0.4,
+    "H_bounce": 0.0,
+    "rho": 39.06249999999999,
+    "p": 13.02083333333333,
+    "q": 39.062499999999986,
+    "rho_eff": 7.105427357601002e-15,
+    "p_eff": -26.041666666666657,
+    "a_ddot_over_a": 327.24923474893666,
+    "a_ddot": 130.89969389957466
+   },
+   "minimum_scale_factor": 0.4,
+   "q_over_rho_at_bounce": 1.0,
+   "bounce_condition_4q_gt_rho_plus_3p_at_bounce": true,
+   "a_bounce_analytic": 0.4,
+   "a_bounce_ode": 0.3999999999999853,
+   "t_bounce_quadrature": 0.20163090679325524,
+   "t_bounce_ode": 0.20163090679329465,
+   "acceleration_over_a_at_bounce": 327.24923474893666,
+   "a_ddot_at_bounce": 130.89969389957466,
+   "curvature_invariants_at_bounce": {
+    "Ricci_scalar": -1963.49540849362,
+    "Ricci_squared": 1285104.7397251758,
+    "Kretschmann": 1285104.7397251758,
+    "Weyl_squared": 0.0
+   },
+   "energy_conditions_at_bounce": {
+    "NEC_rho_eff_plus_p_eff": -26.04166666666665,
+    "SEC_rho_eff_plus_3p_eff": -78.12499999999997,
+    "WEC_holds": false,
+    "NEC_holds": false,
+    "SEC_holds": false,
+    "DEC_holds": false,
+    "violations": "NEC, SEC, WEC, DEC violated at bounce (NEC value negative)"
+   },
+   "along_contraction": {
+    "min_rho_eff": 7.105427357601002e-15,
+    "max_rho_eff": 5.7870357594030555,
+    "min_NEC": -26.04166666666665,
+    "max_NEC": 3.4293522513720105,
+    "min_SEC": -78.12499999999997,
+    "max_SEC": 2.8934527147071174
+   },
+   "constraint_preservation": {
+    "ode_max_abs_constraint_residual": 2.5996627073254786e-10,
+    "continuity_residual_analytic": 0.0
+   },
+   "regularity": "a_b>0, H=0, finite a_ddot and finite curvature invariants: regular within the effective homogeneous ODE; not a full EC spacetime regularity proof."
+  },
+  {
+   "model": "M4_quantum_Casimir_3_16",
+   "coefficient_c_q_over_kappa_hbarc2_n2": 0.1875,
+   "alpha": 4.71238898038469,
+   "alpha_over_baseline": 6.0,
+   "description": "Unpolarized quantum spin-1/2 sum_i<S_i^2>=3 hbar^2/4: q=6 alpha n_f^2",
+   "benchmark_parameters": {
+    "kappa": 25.132741228718345,
+    "rho_r0": 1.0,
+    "n0_squared": 0.050929581789406514,
+    "q0": 0.24000000000000002,
+    "k": 0,
+    "Lambda": 0,
+    "a0": 1.0,
+    "H0": -2.523283795230991
+   },
+   "torsion_contribution": {
+    "q_at_a0": 0.24000000000000002,
+    "q_at_bounce": 17.361111111111107,
+    "rho_at_bounce": 17.361111111111107,
+    "q_over_rho_at_bounce": 1.0,
+    "q_over_rho_at_a0": 0.24000000000000002
+   },
+   "bounce_values": {
+    "a_bounce": 0.48989794855663565,
+    "H_bounce": 0.0,
+    "rho": 17.361111111111107,
+    "p": 5.787037037037035,
+    "q": 17.361111111111107,
+    "rho_eff": 0.0,
+    "p_eff": -11.574074074074073,
+    "a_ddot_over_a": 145.44410433286075,
+    "a_ddot": 71.25276834232577
+   },
+   "minimum_scale_factor": 0.48989794855663565,
+   "q_over_rho_at_bounce": 1.0,
+   "bounce_condition_4q_gt_rho_plus_3p_at_bounce": true,
+   "a_bounce_analytic": 0.48989794855663565,
+   "a_bounce_ode": 0.48989794855663216,
+   "t_bounce_quadrature": 0.20617143777777547,
+   "t_bounce_ode": 0.20617143777778815,
+   "acceleration_over_a_at_bounce": 145.44410433286075,
+   "a_ddot_at_bounce": 71.25276834232577,
+   "curvature_invariants_at_bounce": {
+    "Ricci_scalar": -872.6646259971645,
+    "Ricci_squared": 253847.84982225698,
+    "Kretschmann": 253847.84982225698,
+    "Weyl_squared": 0.0
+   },
+   "energy_conditions_at_bounce": {
+    "NEC_rho_eff_plus_p_eff": -11.574074074074073,
+    "SEC_rho_eff_plus_3p_eff": -34.722222222222214,
+    "WEC_holds": false,
+    "NEC_holds": false,
+    "SEC_holds": false,
+    "DEC_holds": false,
+    "violations": "NEC, SEC, WEC, DEC violated at bounce (NEC value negative)"
+   },
+   "along_contraction": {
+    "min_rho_eff": 0.0,
+    "max_rho_eff": 2.571932544295409,
+    "min_NEC": -11.574074074074073,
+    "max_NEC": 1.52415647971094,
+    "min_SEC": -34.722222222222214,
+    "max_SEC": 1.2860008435781651
+   },
+   "constraint_preservation": {
+    "ode_max_abs_constraint_residual": 2.5980995133068063e-11,
+    "continuity_residual_analytic": 0.0
+   },
+   "regularity": "a_b>0, H=0, finite a_ddot and finite curvature invariants: regular within the effective homogeneous ODE; not a full EC spacetime regularity proof."
+  }
+ ],
+ "dirac_branch": {
+  "q_D": "9*kappa*n0**2/(16*a**6)",
+  "rho_eff": "rho - q_D",
+  "p_eff": "p + q_D",
+  "continuity_residual": "27*kappa*n0**2*Derivative(a(t), t)/(8*a(t)**7)",
+  "residual_equals_6H_qD": true,
+  "verdict": "Separate Dirac-spinor matter action; raw radiation scaling with p_eff=p+q_D is not continuous: residual 6H q_D. Requires the Cubero-Poplawski temperature/first-law closure; no bounce numbers are claimed here."
+ },
+ "comparison": {
+  "a_bounce_formula_k0_Lambda0_radiation": "a_b = sqrt(q0/rho_r0); q0 = c*kappa*(hbar c)^2*n0^2",
+  "a_bounce_scaling_with_c": "a_b proportional to sqrt(c) at fixed n0,rho_r0 (i.e. c^0.5; equivalent to sqrt(q0/rho_r0))",
+  "parameter_choice": "n0_squared = 0.04/(kappa/32) is held fixed across M1-M4, so q0 = 0.04 * (c/(1/32)) = 0.04, 0.08, 0.16, 0.24; a_b is computed, not assumed.",
+  "scope": "Effective homogeneous fluid truncation (perfect fluid + algebraic spin-spin correction q=alpha n_f^2 with n_f ~ a^-3); flat k=0, Lambda=0, radiation only for the numerical table. This is NOT a complete torsionful Einstein-Cartan spacetime solution.",
+  "quantitative": [
+   {
+    "model": "M1_Poplawski_Cubero_baseline_1_32",
+    "c": 0.03125,
+    "q0": 0.04,
+    "a_bounce": 0.2,
+    "t_bounce": 0.18509730966224558,
+    "a_ddot_bounce": 1047.1975511965973,
+    "Ricci_scalar": -31415.92653589792
+   },
+   {
+    "model": "M2_fixed_magnitude_spin_half_1_16",
+    "c": 0.0625,
+    "q0": 0.08,
+    "a_bounce": 0.282842712474619,
+    "t_bounce": 0.19243971829383122,
+    "a_ddot_bounce": 370.24024484653063,
+    "Ricci_scalar": -7853.981633974484
+   },
+   {
+    "model": "M3_PBO_printed_average_1_8",
+    "c": 0.125,
+    "q0": 0.16,
+    "a_bounce": 0.4,
+    "t_bounce": 0.20163090679325524,
+    "a_ddot_bounce": 130.89969389957466,
+    "Ricci_scalar": -1963.49540849362
+   },
+   {
+    "model": "M4_quantum_Casimir_3_16",
+    "c": 0.1875,
+    "q0": 0.24000000000000002,
+    "a_bounce": 0.48989794855663565,
+    "t_bounce": 0.20617143777777547,
+    "a_ddot_bounce": 71.25276834232577,
+    "Ricci_scalar": -872.6646259971645
+   }
+  ]
+ }
+}

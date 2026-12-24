@@ -1,0 +1,28 @@
+{
+ "record_id": "V12_1_PHASE62_QUARANTINE_RECORD",
+ "generated_utc": "2026-12-25T05:30:00Z",
+ "policy": "Defective Phase 62 originals are preserved byte-for-byte in the repository working tree and in the external emergency preservation archive; they are NOT redistributed in public release archives and no validation in this package requires reading them.",
+ "originals": [
+  {
+   "path_in_repository": "research/v62_spin_normalization_audit/phase62_symbolic_results.json",
+   "bytes": 301,
+   "sha256": "1386bff17a8c6c42bc4a3e0d13b31ba158bfbcbf941a5e0b22c6bed8cc6a4a0b",
+   "defect": "Exactly 301 NUL (0x00) bytes; not valid JSON; carries no results.",
+   "public_archive_status": "excluded from public release archives"
+  },
+  {
+   "path_in_repository": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+   "bytes": 885,
+   "sha256": "2cceebe80e3ec417719d569355542dab7e38c7ae8a8ac46e6965e2d9ad088344",
+   "defect": "Scaling exponent emitted via constant-false conditional ('if False else \"-6\"'); not derived.",
+   "public_archive_status": "excluded from public release archives"
+  }
+ ],
+ "authoritative_successors": [
+  "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+  "research/v62_spin_normalization_audit/phase62_symbolic_results_successor_2026-12-21.json",
+  "research/v62_spin_normalization_audit/phase62_recovery_report_2026-12-21.md"
+ ],
+ "preservation_evidence": "The originals remain in the repository working tree; the external emergency preservation archive (SHA-256 e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471) contains both files and manifest entries with the hashes above.",
+ "validation_note": "v12.1 validation scripts/tests verify these recorded hashes and the successor artifacts; if an original is present in the local repository they are additionally hashed; their absence from a released archive is treated as expected and documented, not as a failure."
+}

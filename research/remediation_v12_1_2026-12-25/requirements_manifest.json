@@ -1,0 +1,58 @@
+{
+ "manifest_id": "V12_1_REQUIREMENTS_MANIFEST_2026-12-25",
+ "scope": "Exact runtime/test dependency manifest for reproducing all v12.1 validation scripts and regression tests from the extracted release archive.",
+ "python": "3.12.10",
+ "python_implementation": "CPython",
+ "platform_validated": "win32 (Windows 11, x86_64); scripts use only portable Python/stdlib/pip-installable packages",
+ "direct_dependencies": {
+  "sympy": "1.14.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+ },
+ "transitive_dependencies_installed_by_pip": {
+  "mpmath": "1.3.0",
+  "colorama": "0.4.6",
+  "iniconfig": "2.3.1",
+  "packaging": "26.4",
+  "pluggy": "1.7.0",
+  "Pygments": "2.21.1"
+ },
+ "pip_freeze_expected": [
+  "colorama==0.4.6",
+  "iniconfig==2.3.1",
+  "mpmath==1.3.0",
+  "numpy==2.5.4",
+  "packaging==26.4",
+  "pluggy==1.7.0",
+  "Pygments==2.21.1",
+  "pytest==9.2.0",
+  "scipy==1.18.1",
+  "sympy==1.14.0"
+ ],
+ "install_command": "python -m venv venv && venv/Scripts/python -m pip install --disable-pip-version-check --no-cache-dir sympy==1.14.0 numpy==2.5.4 scipy==1.18.1 pytest==9.2.0",
+ "install_command_posix": "python -m venv venv && venv/bin/python -m pip install --disable-pip-version-check --no-cache-dir sympy==1.14.0 numpy==2.5.4 scipy==1.18.1 pytest==9.2.0",
+ "reproduction_command": "python -B -X utf8 research/remediation_v12_1_2026-12-25/scripts/run_validation_v12_1.py",
+ "pytest_command": "python -B -X utf8 -m pytest -q -p no:cacheprovider research/remediation_v12_1_2026-12-25/tests/test_v12_1_regressions.py",
+ "stdlib_modules_used": [
+  "datetime",
+  "hashlib",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "pathlib",
+  "platform",
+  "re",
+  "subprocess",
+  "sys",
+  "zipfile"
+ ],
+ "external_inputs_required_to_run_validation": "none (all inputs are inside the extracted archive; no network access, no database, no original workspace access, and no corrupt Phase 62 originals are required)",
+ "optional_primary_sources_not_redistributed": [
+  "Obukhov & Korotky 1987 CQG 4 1633 (local PDF/OCR; cited with SHA-256 in SOURCE_EVIDENCE_AND_HASHES.md)",
+  "Ponomarev, Barvinsky & Obukhov 2017 book PDF (downloaded; cited with SHA-256 in SOURCE_EVIDENCE_AND_HASHES.md)",
+  "Popławski 2012 arXiv:1111.4595v2, Popławski 2016 arXiv:1410.3881v2, BHL 2007 arXiv:0706.2367v1, Cubero-Popławski 2020 arXiv:1906.11824v1 (arXiv HTML; hashes recorded)"
+ ],
+ "notes": "Validation scripts fail fast on missing pinned packages only in tests that compare runtime versions to this manifest; no other version is required beyond the standard library. The archive history v10 zip under research/archive_history/v10_phases_15_28/ is read by one regression test."
+}
