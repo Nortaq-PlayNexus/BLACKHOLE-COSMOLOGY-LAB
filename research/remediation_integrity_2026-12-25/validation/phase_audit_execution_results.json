@@ -1,0 +1,3046 @@
+{
+ "generated_utc": "2026-12-24T17:13:38.360894+00:00",
+ "phase_count": 85,
+ "phases": [
+  {
+   "canonical_phase": "15",
+   "phase_number": 15,
+   "directory": "research/v15",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "DERIVATION in reduced model; conditional",
+   "prior_strongest_result": "Reduced isotropic Weyssenhoff averaging closure: effective continuity selects power s=2; reduced causal and acceleration domains do not overlap for 0\u2264w<1; not a full EC result.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 15 research note: spin-averaging closure and the causal-bounce exclusion",
+   "files": [
+    {
+     "path": "research/v15/phase15_spin_averaging_closure_theorem.md",
+     "bytes": 2869
+    },
+    {
+     "path": "research/v15/artifacts/independent_audit.json",
+     "bytes": 627
+    },
+    {
+     "path": "research/v15/tests/test_spin_averaging_closure.py",
+     "bytes": 1105
+    },
+    {
+     "path": "research/v15/verification/spin_averaging_closure.py",
+     "bytes": 3188
+    }
+   ],
+   "json_valid": [
+    "research/v15/artifacts/independent_audit.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v15/tests/test_spin_averaging_closure.py",
+    "research/v15/verification/spin_averaging_closure.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v15/tests/test_spin_averaging_closure.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 3.36,
+     "stdout_len": 98,
+     "stderr_tail": "o the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n",
+     "stdout_json_parsed": false,
+     "stdout_head": ".....                                                                    [100%]\n5 passed in 2.25s\n"
+    },
+    {
+     "script": "research/v15/verification/spin_averaging_closure.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.23,
+     "stdout_len": 609,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "all_checks_pass",
+      "closure_unique_s_equals_2",
+      "effective_continuity_formula",
+      "effective_continuity_residual",
+      "flat_turn_W",
+      "flat_turn_sound_speed",
+      "gap_general_s",
+      "gap_s2_identity",
+      "general_s_overlap_boundary",
+      "rescaled_gap",
+      "s2_no_overlap_0_to_1",
+      "sound_speed_general_s",
+      "sound_speed_s2",
+      "turn_y_ranges_separated",
+      "w1_W_at_x1",
+      "w1_thresholds_meet"
+     ],
+     "stdout_head": "{\n  \"all_checks_pass\": true,\n  \"closure_unique_s_equals_2\": true,\n  \"effective_continuity_formula\": \"Theta*alpha*n**s*(s - 2)\",\n  \"effective_continuity_residual\": true,\n  \"flat_turn_W\": true,\n  \"flat_turn_sound_speed\": true,\n  \"gap_general_s\": \"(3*s*w + s - 4*w**2 - 4*w)/(4*s)\",\n  \"gap_s2_identity\": true,\n  \"general_s_overlap_boundary\": \"4*w*(w + 1)/(3*w + 1)\",\n  \"rescaled_gap\": true,\n  \"s2_no_ove"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "16",
+   "phase_number": 16,
+   "directory": "research/v16",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED \u2014 source-limited",
+   "prior_strongest_result": "Literature recovery and BHL Eq. (29)+Frenkel magnitude relation checked; OK original unavailable for part of phase; spin orientation, complete current, thermodynamic closure and boundary data unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Continuous research state",
+   "files": [
+    {
+     "path": "research/v16/CONTINUOUS_RESEARCH_STATE.md",
+     "bytes": 5837
+    },
+    {
+     "path": "research/v16/full_spin_tensor_evolution.md",
+     "bytes": 2981
+    },
+    {
+     "path": "research/v16/phase16_literature_recovery.md",
+     "bytes": 4305
+    },
+    {
+     "path": "research/v16/phase16_spin_action_blocker.md",
+     "bytes": 2001
+    },
+    {
+     "path": "research/v16/source_inventory.json",
+     "bytes": 3275
+    },
+    {
+     "path": "research/v16/spin_conservation_acceleration_clarification.md",
+     "bytes": 2392
+    }
+   ],
+   "json_valid": [
+    "research/v16/source_inventory.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "17",
+   "phase_number": 17,
+   "directory": "research/v17",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED",
+   "prior_strongest_result": "Covariant kinematics and zero-speed hyperbolic audit; full 1+3 identity not independently rederived; Frenkel under acceleration and nonvanishing second term unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Constraint propagation",
+   "files": [
+    {
+     "path": "research/v17/constraint_propagation.md",
+     "bytes": 1163
+    },
+    {
+     "path": "research/v17/covariant_spin_kinematics.md",
+     "bytes": 1685
+    },
+    {
+     "path": "research/v17/pasmatsiou_equation_audit.md",
+     "bytes": 1519
+    },
+    {
+     "path": "research/v17/phase15_compatibility.md",
+     "bytes": 1092
+    },
+    {
+     "path": "research/v17/zero_speed_characteristic_audit.md",
+     "bytes": 1547
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "18",
+   "phase_number": 18,
+   "directory": "research/v18",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED",
+   "prior_strongest_result": "Frenkel preservation, matter closure and constrained hyperbolicity; complete action, spin-current principal part and gauge-fixed constraint algebra unavailable.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 18: Frenkel preservation under acceleration",
+   "files": [
+    {
+     "path": "research/v18/frenkel_preservation.md",
+     "bytes": 1909
+    },
+    {
+     "path": "research/v18/frenkel_preservation.py",
+     "bytes": 871
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v18/frenkel_preservation.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v18/frenkel_preservation.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.01,
+     "stdout_len": 113,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "acceleration_parallel_condition",
+      "all_checks_pass",
+      "spin_tensor_definition"
+     ],
+     "stdout_head": "{\n  \"spin_tensor_definition\": \"True\",\n  \"acceleration_parallel_condition\": \"True\",\n  \"all_checks_pass\": \"True\"\n}\n"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "19",
+   "phase_number": 19,
+   "directory": "research/v19",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED; Phase 18 corrected, magnitude result retained",
+   "prior_strongest_result": "Frenkel under acceleration allows orientation/tilt evolution; no general parallel-acceleration restriction; extra supplementary-condition evolution needed; S_ij A^j=0 conditional for fixed zero tilt.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 19: covariant Frenkel audit",
+   "files": [
+    {
+     "path": "research/v19/covariant_frenkel_audit.md",
+     "bytes": 3738
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "20",
+   "phase_number": 20,
+   "directory": "research/v20",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED",
+   "prior_strongest_result": "Complete variational Weyssenhoff matter action not reconstructed from inspected sources; missing matter variables, multipliers, spin current, supplementary-condition evolution and constrained symbol.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 20: variational origin of the Weyssenhoff spin closure",
+   "files": [
+    {
+     "path": "research/v20/phase20_variational_status.md",
+     "bytes": 2670
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "21",
+   "phase_number": 21,
+   "directory": "research/v21",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED",
+   "prior_strongest_result": "Primary variational recovery and BHL equivalence test; symbolic check gives D_u sigma^2=0 and supports magnitude closure; Fourier/effective stress conversion unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 21: variational recovery from Ponomarev\u2013Obukhov\u2013Barvinsky",
+   "files": [
+    {
+     "path": "research/v21/ponomarev_variational_recovery.md",
+     "bytes": 5083
+    },
+    {
+     "path": "research/v21/spin_rotation_check.py",
+     "bytes": 1102
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v21/spin_rotation_check.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v21/spin_rotation_check.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.83,
+     "stdout_len": 56,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "contraction",
+      "magnitude_preserved"
+     ],
+     "stdout_head": "{\n  \"contraction\": \"0\",\n  \"magnitude_preserved\": true\n}\n"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "22",
+   "phase_number": 22,
+   "directory": "research/v22",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED",
+   "prior_strongest_result": "Material-frame dynamics, BHL equivalence and spin-stress normalization; variational equation with Omega terms not proven algebraically identical to BHL Eq. (29); coefficient mapping unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 22 report: material frame, spin density and BHL equivalence",
+   "files": [
+    {
+     "path": "research/v22/phase22_report.md",
+     "bytes": 4143
+    },
+    {
+     "path": "research/v22/spin_density_factor_check.py",
+     "bytes": 1344
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v22/spin_density_factor_check.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v22/spin_density_factor_check.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.85,
+     "stdout_len": 231,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "factor",
+      "relation_holds",
+      "specific_spin_squared",
+      "spin_density_squared"
+     ],
+     "stdout_head": "{\n  \"spin_density_squared\": \"(s11**2 + 2*s12**2 + 2*s13**2 + s22**2 + 2*s23**2 + s33**2)/8\",\n  \"specific_spin_squared\": \"(s11**2 + 2*s12**2 + 2*s13**2 + s22**2 + 2*s23**2 + s33**2)/2\",\n  \"factor\": \"1/4\",\n  \"relation_holds\": true\n}\n"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "23",
+   "phase_number": 23,
+   "directory": "research/v23",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED",
+   "prior_strongest_result": "Exact spacetime transport/BHL equivalence test; Omega index contraction and difference tensor unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 23 report: exact spacetime transport and BHL equivalence",
+   "files": [
+    {
+     "path": "research/v23/phase23_report.md",
+     "bytes": 2811
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "24",
+   "phase_number": 24,
+   "directory": "research/v24",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED",
+   "prior_strongest_result": "Original Weyssenhoff spin equation recovery; structural triad result only; printed equation and coefficient mapping unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 24 report: recovery of the printed Weyssenhoff spin equation",
+   "files": [
+    {
+     "path": "research/v24/phase24_report.md",
+     "bytes": 2961
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "25",
+   "phase_number": 25,
+   "directory": "research/v25",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED",
+   "prior_strongest_result": "Source recovery and spin-transport derivation; printed PBO page 60 equation ambiguous; original OK paper not yet obtained in this execution.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 25 report",
+   "files": [
+    {
+     "path": "research/v25/phase25_report.md",
+     "bytes": 2640
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "26",
+   "phase_number": 26,
+   "directory": "research/v26",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED; source status corrected",
+   "prior_strongest_result": "Verified PBO book PDF (SHA-256 d74dda\u20263677); printed page 60 glyphs remain ambiguous; OK PDF recovered and checked; matrix symmetry labels later corrected in Phase 27.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 26 report",
+   "files": [
+    {
+     "path": "research/v26/obukhov_korotky_local_pdf_audit.md",
+     "bytes": 765
+    },
+    {
+     "path": "research/v26/original_spin_equation_transcription.md",
+     "bytes": 2027
+    },
+    {
+     "path": "research/v26/phase26_report.md",
+     "bytes": 1417
+    },
+    {
+     "path": "research/v26/ponomarev_original_source_comparison.md",
+     "bytes": 1252
+    },
+    {
+     "path": "research/v26/spin_equation_candidate_test.py",
+     "bytes": 1199
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v26/spin_equation_candidate_test.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v26/spin_equation_candidate_test.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.14,
+     "stdout_len": 436,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "candidate_A_contracts_sigma_to_zero",
+      "candidate_A_symmetric",
+      "candidate_B_antisymmetric",
+      "candidate_B_is_algebraic_constraint_if_nonzero"
+     ],
+     "stdout_head": "{\n  \"candidate_A_symmetric\": true,\n  \"candidate_B_antisymmetric\": true,\n  \"candidate_A_contracts_sigma_to_zero\": true,\n  \"candidate_B_is_algebraic_constraint_if_nonzero\": \"Matrix([[0, o12*s11 + o12*s22 + o13*s23 - o23*s13, o12*s23 + o13*s11 + o13*s33 + o23*s12], [-o12*s11 - o12*s22 - o13*s23 + o23*s13, 0, -o12*s13 + o13*s12 + o23*s22 + o23*s33], [-o12*s23 - o13*s11 - o13*s33 - o23*s12, o12*s13 - o"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "27",
+   "phase_number": 27,
+   "directory": "research/v27",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED; matrix algebra corrected",
+   "prior_strongest_result": "Corrected antisymmetric/symmetric symmetry labels for [Omega,sigma] and {Omega,sigma}; exact glyph-level OK transcription remains OCR-limited.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 27 report",
+   "files": [
+    {
+     "path": "research/v27/corrected_matrix_symmetry_audit.md",
+     "bytes": 1405
+    },
+    {
+     "path": "research/v27/phase27_report.md",
+     "bytes": 1729
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "28",
+   "phase_number": 28,
+   "directory": "research/v28",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "Visual Eq. (3.31) inspection; UNRESOLVED dotted-index meaning",
+   "prior_strongest_result": "Direct visual inspection confirms printed derivative u^alpha partial_alpha mu^{ij} (not displayed covariant nabla) and omega^j{}_{.k} index ambiguity; no final complete transport equation.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 28 report",
+   "files": [
+    {
+     "path": "research/v28/equation_331_context_crop.png",
+     "bytes": 145022
+    },
+    {
+     "path": "research/v28/equation_331_crop.png",
+     "bytes": 32184
+    },
+    {
+     "path": "research/v28/equation_331_full_page.png",
+     "bytes": 512930
+    },
+    {
+     "path": "research/v28/literal_transcription.md",
+     "bytes": 673
+    },
+    {
+     "path": "research/v28/normalized_transcription.md",
+     "bytes": 1041
+    },
+    {
+     "path": "research/v28/phase28_report.md",
+     "bytes": 1300
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "29",
+   "phase_number": 29,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved; historical status preserved)",
+   "prior_outcome": "UNRESOLVED \u2014 chat response only; no files created",
+   "prior_strongest_result": "Result UNRESOLVED. Reports rotation+acceleration cancellation for antisymmetric sigma implying D_u S=0 for all flows (conflicts with OK Section 4), reports S^2=sigma^2/4 (later inconsistent with Phase 55/62 sigma^2/8 under project definitions), and leaves omega dotted-index unresolved.",
+   "prior_known_defects": "Chat-only attempt; no research/v29 created; msg 1389 falsely stated acceleration terms cancel in unprojected D_u S^{mu nu} and used S^2=sigma^2/4 without Definition B; OK Eq. (3.31) dotted index unresolved.",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "Reassessed independently in PHASE29_SOURCE_REASSESSMENT.md and scripts/reassess_phase29.py. Historical status UNRESOLVED preserved; research/v29 NOT created.",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "30",
+   "phase_number": 30,
+   "directory": "research/v30",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "B \u2014 PARTIAL DERIVATION",
+   "prior_strongest_result": "Recovered Eq. (3.30) material angular velocity; partial derivation; cannot resolve Eq. (3.31) dotted index yet.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 30 report",
+   "files": [
+    {
+     "path": "research/v30/equation_330_literal_transcription.md",
+     "bytes": 859
+    },
+    {
+     "path": "research/v30/equation_330_notation_audit.md",
+     "bytes": 1181
+    },
+    {
+     "path": "research/v30/ok_equation_330_crop.png",
+     "bytes": 82093
+    },
+    {
+     "path": "research/v30/ok_equation_330_full_page.png",
+     "bytes": 512930
+    },
+    {
+     "path": "research/v30/phase30_report.md",
+     "bytes": 918
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "31",
+   "phase_number": 31,
+   "directory": "research/v31",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 source-limited / UNRESOLVED",
+   "prior_strongest_result": "Dotted-index notation in OK Eq. (3.31) not deciphered; component expansion and BHL equivalence stopped rather than guessing.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 31 report",
+   "files": [
+    {
+     "path": "research/v31/dotted_index_evidence.md",
+     "bytes": 1733
+    },
+    {
+     "path": "research/v31/ok_eq330_331_context.png",
+     "bytes": 145022
+    },
+    {
+     "path": "research/v31/phase31_report.md",
+     "bytes": 1176
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "32",
+   "phase_number": 32,
+   "directory": "research/v32",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 mathematically underdetermined from available source evidence",
+   "prior_strongest_result": "Searched OK text layer for another dotted-index occurrence; none unambiguous. Two interpretations remain possible; status recorded complete at msg 1408.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 32 report",
+   "files": [
+    {
+     "path": "research/v32/notation_evidence_table.csv",
+     "bytes": 636
+    },
+    {
+     "path": "research/v32/phase32_report.md",
+     "bytes": 2409
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [
+    "research/v32/notation_evidence_table.csv"
+   ],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "33",
+   "phase_number": 33,
+   "directory": "research/v33_falsification",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "UNRESOLVED \u2014 no contradiction proven",
+   "prior_strongest_result": "Obukhov-Korotky falsification attempt and independent reconstruction path; no verified contradiction constructed; complete well-posed system remains open.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 33 report",
+   "files": [
+    {
+     "path": "research/v33_falsification/phase33_report.md",
+     "bytes": 3320
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "34",
+   "phase_number": 34,
+   "directory": "research/v34_variational_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Independent variational reconstruction and bounce falsification; complete collapse theory underdetermined; no A or D decision.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 34 report",
+   "files": [
+    {
+     "path": "research/v34_variational_reconstruction/phase34_report.md",
+     "bytes": 2162
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "35",
+   "phase_number": 35,
+   "directory": "research/v35_source_recovery",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "B \u2014 established under explicit assumptions; source recovery partial",
+   "prior_strongest_result": "Primary-source variational recovery and action completeness; OK 1987 and PBO 2017 actions inspected; exact equivalence not established; no reproducible contradiction.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 35 report",
+   "files": [
+    {
+     "path": "research/v35_source_recovery/phase35_report.md",
+     "bytes": 2700
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "36",
+   "phase_number": 36,
+   "directory": "research/v36_spin_current_uniqueness",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Spin-current non-uniqueness and competing closures; no physically inequivalent admissible pair constructed; source notation and full action missing.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 36 report",
+   "files": [
+    {
+     "path": "research/v36_spin_current_uniqueness/phase36_report.md",
+     "bytes": 2574
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "37",
+   "phase_number": 37,
+   "directory": "research/v37_identifiability",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Spin-transport identifiability and source-ambiguity resolution; principal-part completeness underdetermined.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 37 report",
+   "files": [
+    {
+     "path": "research/v37_identifiability/phase37_report.md",
+     "bytes": 2304
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "38",
+   "phase_number": 38,
+   "directory": "research/v38_physical_equivalence",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/C \u2014 physical equivalence not established",
+   "prior_strongest_result": "Transport-independent predictions and physical-equivalence test not closed; subsequent commit/release infrastructure followed.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 38 report",
+   "files": [
+    {
+     "path": "research/v38_physical_equivalence/phase38_report.md",
+     "bytes": 2338
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "39",
+   "phase_number": 39,
+   "directory": "research/v39_explicit_transport_test",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED",
+   "prior_strongest_result": "Explicit spin-transport construction or impossibility; local-frame result only; full deliverable set, symbolic suite and torsion/stress comparison not completed because constitutive relation and action-derived Omega unavailable.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 39 report",
+   "files": [
+    {
+     "path": "research/v39_explicit_transport_test/phase39_report.md",
+     "bytes": 2529
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "40",
+   "phase_number": 40,
+   "directory": "research/v40_original_variational_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Original variational action reconstruction incomplete; action completeness and principal-part completeness underdetermined; no D decision.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 40 report",
+   "files": [
+    {
+     "path": "research/v40_original_variational_reconstruction/phase40_report.md",
+     "bytes": 2733
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "41",
+   "phase_number": 41,
+   "directory": "research/v41_spin_current_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/UNRESOLVED",
+   "prior_strongest_result": "Spin-current reconstruction, normalization and Einstein-Cartan reduction; connection variation gives algebraic torsion-spin relation in minimal ECSK; full 11-file set and symbolic tests not completed.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 41 report",
+   "files": [
+    {
+     "path": "research/v41_spin_current_reconstruction/phase41_report.md",
+     "bytes": 2767
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "42",
+   "phase_number": 42,
+   "directory": "research/v42_effective_fluid_verification",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 source equations B; spin normalization/conversion C",
+   "prior_strongest_result": "PBO effective-fluid equation verification: PBO equation recovery A; effective density/pressure B under explicit assumptions; derivative-spin term present but exact index structure OCR-incomplete; coefficient conversion unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 42 report",
+   "files": [
+    {
+     "path": "research/v42_effective_fluid_verification/phase42_report.md",
+     "bytes": 3056
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "43",
+   "phase_number": 43,
+   "directory": "research/v43_pbo_derivative_spin",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "Exact PBO Eq. (4.7) visually recovered; exact spin equation C",
+   "prior_strongest_result": "Printed page 61 / PDF page 72 at 600 dpi recovered Eq. (4.7) including 2c(u^\u03b1u^\u03b2\u2212g^{\u03b1\u03b2}) \u2207_\u03b1(u_(\u03bc S_\u03bd)\u03b2); derivative-spin term previously omitted is present; exact spin equation remains index-ambiguous.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 43 report",
+   "files": [
+    {
+     "path": "research/v43_pbo_derivative_spin/eq47_crop.png",
+     "bytes": 309571
+    },
+    {
+     "path": "research/v43_pbo_derivative_spin/phase43_report.md",
+     "bytes": 4662
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "44",
+   "phase_number": 44,
+   "directory": "research/v44_pbo_conservation",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/C \u2014 Eq. (4.7) verification A; complete conservation C",
+   "prior_strongest_result": "Launched by Phase 43 assessment prompt (no prompt labelled 'Phase 44'). Exact Eq. (4.7) verified; full divergence, Frenkel-dependent cancellation, transport-dependent cancellation and complete PBO conservation unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 44 report",
+   "files": [
+    {
+     "path": "research/v44_pbo_conservation/phase44_report.md",
+     "bytes": 2635
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "45",
+   "phase_number": 45,
+   "directory": "research/v45_transport_independent_divergence",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 restricted calculation verified; general divergence C",
+   "prior_strongest_result": "Transport-independent divergence of PBO derivative-spin tensor; restricted flat/constant-velocity calculation verified; second derivatives of spin cannot be eliminated without curvature identity or transport law; complete conservation C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 45 report",
+   "files": [
+    {
+     "path": "research/v45_transport_independent_divergence/phase45_report.md",
+     "bytes": 2197
+    },
+    {
+     "path": "research/v45_transport_independent_divergence/symbolic_tests.py",
+     "bytes": 2328
+    },
+    {
+     "path": "research/v45_transport_independent_divergence/test_log.txt",
+     "bytes": 894
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v45_transport_independent_divergence/symbolic_tests.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v45_transport_independent_divergence/symbolic_tests.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.2,
+     "stdout_len": 856,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "D",
+      "D_flux_matches",
+      "D_pure_flux",
+      "divergence",
+      "divergence_generically_nonzero",
+      "divergence_is_time_derivative_of_flux"
+     ],
+     "stdout_head": "{\n  \"D\": [\n    [\n      \"0\",\n      \"c*(Derivative(sxy(t, x, y, z), y) + Derivative(sxz(t, x, y, z), z))\",\n      \"c*(-Derivative(sxy(t, x, y, z), x) + Derivative(syz(t, x, y, z), z))\",\n      \"c*(-Derivative(sxz(t, x, y, z), x) - Derivative(syz(t, x, y, z), y))\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n    "
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "46",
+   "phase_number": 46,
+   "directory": "research/v46_frenkel_counterexample",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "A (internal/formal)",
+   "prior_outcome": "EXPLICIT COUNTEREXAMPLE \u2014 Frenkel alone does not imply divergence zero",
+   "prior_strongest_result": "S_12=A t x^2, S_21=\u2212A t x^2 in flat Minkowski with constant u satisfies Frenkel everywhere, yet (\u2207^\u03bcD_\u03bc)_2=\u22122Acx is nonzero; disproves universal Frenkel-only cancellation claim.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 46 report",
+   "files": [
+    {
+     "path": "research/v46_frenkel_counterexample/phase46_report.md",
+     "bytes": 2711
+    },
+    {
+     "path": "research/v46_frenkel_counterexample/symbolic_tests.py",
+     "bytes": 2098
+    },
+    {
+     "path": "research/v46_frenkel_counterexample/test_log.txt",
+     "bytes": 844
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v46_frenkel_counterexample/symbolic_tests.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v46_frenkel_counterexample/symbolic_tests.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.02,
+     "stdout_len": 777,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "D",
+      "D_02",
+      "antisymmetric",
+      "divergence",
+      "divergence_2",
+      "frenkel_satisfied",
+      "no_transport_assumed",
+      "nonzero_divergence",
+      "spin_tensor",
+      "velocity_normalized"
+     ],
+     "stdout_head": "{\n  \"spin_tensor\": [\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"A*t*x**2\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"-A*t*x**2\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ]\n  ],\n  \"frenkel_satisfied\": true,\n  \"antisymmetric\": true,\n  \"velocity_normalized\": true,\n  \"D\": [\n    [\n      \"0\",\n      \"0\",\n      \"-2*A*c*"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "47",
+   "phase_number": 47,
+   "directory": "research/v47_source_dynamics_test",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Source-constrained admissibility of Phase 46 counterexample; PBO spin equation still ambiguous between two contractions; cannot classify compatibility or conservation.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 47 report",
+   "files": [
+    {
+     "path": "research/v47_source_dynamics_test/phase47_report.md",
+     "bytes": 2308
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "48",
+   "phase_number": 48,
+   "directory": "research/v48_source_notation_resolution",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "C \u2014 UNDERDETERMINED",
+   "prior_strongest_result": "Primary-source forensic resolution of PBO index ambiguity failed; no new evidence; Phase 46 field cannot be classified against the actual PBO equation; complete conservation unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 48 report",
+   "files": [
+    {
+     "path": "research/v48_source_notation_resolution/phase48_report.md",
+     "bytes": 1662
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49A",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED \u2014 declared unable to complete; no files created",
+   "prior_strongest_result": "Initial Phase 49 general covariant divergence theorem not completed. Assistant stated verified inner product-rule expansion, differentiated Frenkel identity and projector derivative, but refused to manufacture a general identity; no Phase 49 files.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49B",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED beyond curvature commutator; no files created",
+   "prior_strongest_result": "Second-derivative spin structure. Established curvature commutator identity at A-level under stated torsion-free Riemann convention; component counts, twice-differentiated Frenkel, divergence reduction and conservation remain C. No files created.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49C",
+   "phase_number": 49,
+   "directory": "research/v49c_second_derivative",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/C",
+   "prior_strongest_result": "Irreducible component classification of second spin derivative; formal component counts established; complete expansion/rank not completed.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49C report",
+   "files": [
+    {
+     "path": "research/v49c_second_derivative/phase49c_report.md",
+     "bytes": 2402
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49D",
+   "phase_number": 49,
+   "directory": "research/v49d_frenkel_rank",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/C",
+   "prior_strongest_result": "First differentiated Frenkel rank 12 established; second rank and divergence-contraction reduction not completed; no D decision.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49D report",
+   "files": [
+    {
+     "path": "research/v49d_frenkel_rank/phase49d_report.md",
+     "bytes": 1698
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49E",
+   "phase_number": 49,
+   "directory": "research/v49e_second_frenkel",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 formal rank B; local realizability/divergence C",
+   "prior_strongest_result": "Hand-derived twice-differentiated Frenkel formal pointwise rank/nullity (later encoded as 30\u00d760) and divergence contraction discussion; exact arithmetic/local realizability unresolved at this phase.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49E report",
+   "files": [
+    {
+     "path": "research/v49e_second_frenkel/phase49e_report.md",
+     "bytes": 2260
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49F",
+   "phase_number": 49,
+   "directory": "research/v49f_second_frenkel_reproducibility",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "A (internal/formal)",
+   "prior_outcome": "PARTIAL \u2014 exact encoded 30\u00d760 rank 30/nullity 30; structure hand-derived; historical audit not completed",
+   "prior_strongest_result": "constraint_matrix.py verifies 30\u00d760 identity-row matrix rank 30 and nullity 30; matrix encodes hand-derived H_(\u03bc \u03b1)0j=0 constraints, not an independent derivation from full twice-differentiated Frenkel. 0/54 historical phases re-audited.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49F report",
+   "files": [
+    {
+     "path": "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+     "bytes": 947
+    },
+    {
+     "path": "research/v49f_second_frenkel_reproducibility/phase49f_report.md",
+     "bytes": 2146
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v49f_second_frenkel_reproducibility/constraint_matrix.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.92,
+     "stdout_len": 173,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "expected_nullity",
+      "expected_rank",
+      "matrix_dimensions",
+      "nullity",
+      "nullspace_dimension",
+      "pass",
+      "rank"
+     ],
+     "stdout_head": "{\n  \"matrix_dimensions\": [\n    30,\n    60\n  ],\n  \"rank\": 30,\n  \"nullity\": 30,\n  \"nullspace_dimension\": 30,\n  \"expected_rank\": 30,\n  \"expected_nullity\": 30,\n  \"pass\": true\n}\n"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49G",
+   "phase_number": 49,
+   "directory": "research/v49g_divergence_nullspace",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/B restricted \u2014 restricted divergence map rank 3, kernel 27",
+   "prior_strongest_result": "In flat spacetime, constant u=(1,0,0,0), restricted divergence map on 30 formal residual components has rank 3 and kernel 27; explicit field S_12=A t x^2 shows at least one direction realizable; general rank C. Hand derivation.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49G report",
+   "files": [
+    {
+     "path": "research/v49g_divergence_nullspace/phase49g_report.md",
+     "bytes": 2817
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49H",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED \u2014 no files created",
+   "prior_strongest_result": "General divergence operator/exact rank/local realizability not completed. Assistant restated 49F matrix rank and 49G restricted rank 3/27; no Phase 49H deliverable files created.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49I",
+   "phase_number": 49,
+   "directory": "research/v49i_general_divergence_derivation",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Second-spin-derivative sector of general divergence derived exactly by hand; remaining first-derivative and velocity-gradient terms organized but not fully reduced; H coefficient hand-derived.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "General divergence expansion: second-spin-derivative sector",
+   "files": [
+    {
+     "path": "research/v49i_general_divergence_derivation/general_divergence_expansion.md",
+     "bytes": 1900
+    },
+    {
+     "path": "research/v49i_general_divergence_derivation/h_coefficient_tensor.json",
+     "bytes": 495
+    }
+   ],
+   "json_valid": [
+    "research/v49i_general_divergence_derivation/h_coefficient_tensor.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49J",
+   "phase_number": 49,
+   "directory": "research/v49j_curvature_and_symbolic_verification",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "H coefficient independently re-derived; curvature decomposition and complete divergence remain incomplete; exact symbolic verification of full system not completed.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49J report",
+   "files": [
+    {
+     "path": "research/v49j_curvature_and_symbolic_verification/phase49j_report.md",
+     "bytes": 2441
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49K",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED \u2014 no files created",
+   "prior_strongest_result": "Machine-verified general divergence and exact residual map not completed; exact failure point identified: full product-rule expansion plus independent exact twice-differentiated Frenkel reconstruction.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49L",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED \u2014 no files created",
+   "prior_strongest_result": "Exact twice-differentiated Frenkel constraint reconstruction not completed; no standalone exact-arithmetic tensor program written or executed; no files created.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49M",
+   "phase_number": 49,
+   "directory": null,
+   "directory_exists": false,
+   "prior_controlled_status": "MISSING",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "UNRESOLVED \u2014 no files created",
+   "prior_strongest_result": "Independent exact Frenkel tensor reconstruction not completed; no exact-arithmetic program, no null-space basis export, no files created.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": null,
+   "files": [],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_DIRECTORY",
+   "evidence": [],
+   "note": "Historical/absent phase; see recovery and remediation records."
+  },
+  {
+   "canonical_phase": "49N",
+   "phase_number": 49,
+   "directory": "research/v49n_minimal_h_sector_verification",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "A (internal/formal)",
+   "prior_outcome": "PASS for the formal H-sector \u2014 rank 30, nullity 30",
+   "prior_strongest_result": "Exact integer 30\u00d760 matrix: 60 unknowns (10 symmetric derivative pairs \u00d7 6 antisymmetric spin pairs), 30 constraints H_(\u03bc \u03b1)0j=0; rank 30, nullity 30, 30-vector rational kernel, C\u00b7N=0. Independent enumeration confirms 30 unique equations but is NOT a second rank computation.",
+   "prior_known_defects": "independent_enumeration.py checks 30 unique labels, NOT an independent rank computation; matrix rows are hand-derived.",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "Revalidated independently from equation coefficients + GF(32003) rank + negative controls (MATH-01).",
+   "objective_heading": "Phase 49N report",
+   "files": [
+    {
+     "path": "research/v49n_minimal_h_sector_verification/component_inventory.json",
+     "bytes": 1052
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/constraint_matrix.json",
+     "bytes": 20629
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+     "bytes": 1765
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+     "bytes": 1032
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/nullspace_basis.json",
+     "bytes": 18305
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/phase49n_report.md",
+     "bytes": 2308
+    },
+    {
+     "path": "research/v49n_minimal_h_sector_verification/test_log.txt",
+     "bytes": 166
+    }
+   ],
+   "json_valid": [
+    "research/v49n_minimal_h_sector_verification/component_inventory.json",
+    "research/v49n_minimal_h_sector_verification/constraint_matrix.json",
+    "research/v49n_minimal_h_sector_verification/nullspace_basis.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+    "research/v49n_minimal_h_sector_verification/independent_enumeration.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.9,
+     "stdout_len": 101,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "dimensions",
+      "nullity",
+      "nullspace_dimension",
+      "rank"
+     ],
+     "stdout_head": "{\n  \"dimensions\": [\n    30,\n    60\n  ],\n  \"rank\": 30,\n  \"nullity\": 30,\n  \"nullspace_dimension\": 30\n}\n"
+    },
+    {
+     "script": "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.79,
+     "stdout_len": 52,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "equation_count",
+      "symmetric_pairs"
+     ],
+     "stdout_head": "{\n  \"symmetric_pairs\": 10,\n  \"equation_count\": 30\n}\n"
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49O",
+   "phase_number": 49,
+   "directory": "research/v49o_complete_frenkel_source_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Complete identity written C H + b = 0; 30-dimensional formal residual survives for arbitrary lower-order data if curvature/normalization/commutator identities add no independent H rows; complete source not derived.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49O report",
+   "files": [
+    {
+     "path": "research/v49o_complete_frenkel_source_reconstruction/phase49o_report.md",
+     "bytes": 2355
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49P",
+   "phase_number": 49,
+   "directory": "research/v49p_frenkel_source_compatibility",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 temporal source compatibility resolved under assumptions",
+   "prior_strongest_result": "Symmetric b_(\u03bc \u03b1)0=0 established; complete formal solution dimension 30 if no extra H rows; antisymmetric temporal source not fully resolved at this phase.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49P report",
+   "files": [
+    {
+     "path": "research/v49p_frenkel_source_compatibility/phase49p_report.md",
+     "bytes": 2907
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49Q",
+   "phase_number": 49,
+   "directory": "research/v49q_curvature_derivative_ordering",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Antisymmetric derivative-pair sector algebraically fixed by curvature and spin (A under torsion-free convention); rank-30/nullity-30 formal symmetric result survives as B; complete curvature source C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49Q report",
+   "files": [
+    {
+     "path": "research/v49q_curvature_derivative_ordering/phase49q_report.md",
+     "bytes": 3097
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49R",
+   "phase_number": 49,
+   "directory": "research/v49r_complete_curvature_compatibility",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Complete curvature-source reconstruction C; formal residual dimension B (30 if no further rows).",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49R report",
+   "files": [
+    {
+     "path": "research/v49r_complete_curvature_compatibility/phase49r_report.md",
+     "bytes": 3296
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49S",
+   "phase_number": 49,
+   "directory": "research/v49s_explicit_curvature_source",
+   "directory_exists": true,
+   "prior_controlled_status": "SUPERSEDED",
+   "prior_uncertainty_classification": "D (superseded claim; original preserved)",
+   "prior_outcome": "PARTIAL \u2014 explicit curvature-source placement later corrected by 49T",
+   "prior_strongest_result": "Constructed explicit curvature-dependent effective source b_eff = b \u2212 1/2 R^\u03c4_\u03bd\u03bc\u03b1 u^\u03bd S_\u03c4\u03b2; treating it as source of symmetric 30-row system is a projection error corrected in 49T.",
+   "prior_known_defects": "Curvature source treated as symmetric-projection source; corrected by 49T.",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "Projection error re-verified by MATH-07; original report preserved.",
+   "objective_heading": "Phase 49S report",
+   "files": [
+    {
+     "path": "research/v49s_explicit_curvature_source/phase49s_report.md",
+     "bytes": 2932
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49T",
+   "phase_number": 49,
+   "directory": "research/v49t_ordered_symmetric_identity_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "Projection mismatch identified \u2014 49S placement corrected",
+   "prior_strongest_result": "Ordered identity E_{\u03bc\u03b1\u03b2}=b_{\u03bc\u03b1\u03b2}+u^\u03bdH_{\u03bc\u03b1\u03bd\u03b2}=0 splits into symmetric C_sym H_(\u03bc\u03b1)=\u2212b_(\u03bc\u03b1)\u03b2 and separate antisymmetric compatibility. 49S curvature source belongs to antisymmetric projection, not symmetric 30-row system; 49N rank 30 remains valid for symmetric coefficient matrix.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49T report",
+   "files": [
+    {
+     "path": "research/v49t_ordered_symmetric_identity_audit/phase49t_report.md",
+     "bytes": 3720
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49U",
+   "phase_number": 49,
+   "directory": "research/v49u_antisymmetric_identity_verification",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "Antisymmetric projection is an identity under stated torsion-free convention (hand derivation)",
+   "prior_strongest_result": "b_[\u03bc\u03b1]\u03b2 = 1/2 R^\u03bd_\u03c1\u03bc\u03b1 u^\u03c1 S_\u03bd\u03b2; curvature H contraction cancels it, E_[\u03bc\u03b1]\u03b2=0. Resolves 49T antisymmetric sector; symmetric 30\u00d760 remains only independent second-derivative sector.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49U report",
+   "files": [
+    {
+     "path": "research/v49u_antisymmetric_identity_verification/phase49u_report.md",
+     "bytes": 3261
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49V",
+   "phase_number": 49,
+   "directory": "research/v49v_exact_frenkel_decomposition",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 independent verification of decomposition not completed",
+   "prior_strongest_result": "Replayed 49N exact integer program; antisymmetric projection cancellation remains hand-derived, no independent exact symbolic implementation; formal residual dimension 30 conditional on no extra H rows.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49V report",
+   "files": [
+    {
+     "path": "research/v49v_exact_frenkel_decomposition/phase49v_report.md",
+     "bytes": 3177
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49W",
+   "phase_number": 49,
+   "directory": "research/v49w_local_realizability",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "A restricted \u2014 local realizability of all 30 residual directions in flat constant-u, source-free setting",
+   "prior_strongest_result": "Explicit smooth field S_0i=0, S_ij=A_ij+1/2 K_\u03bc\u03b1ij x^\u03bcx^\u03b1 with symmetric derivative and antisymmetric spin K realizes all 30 H_(\u03bc\u03b1)ij directions; map K\u2192H(0) is identity in 49N ordering and Frenkel hierarchy holds.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49W report",
+   "files": [
+    {
+     "path": "research/v49w_local_realizability/phase49w_report.md",
+     "bytes": 3249
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49X",
+   "phase_number": 49,
+   "directory": "research/v49x_exact_local_realizability_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "SUPERSEDED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "Local Frenkel realizability by hand; fixed-magnitude restriction derived; stationarity wording later corrected by 49Y",
+   "prior_strongest_result": "Confirmed 30-direction mapping and Frenkel hierarchy; derived I1=A.A+2A.B+B.B; I2=0 identically; fixed magnitude in an open neighbourhood forces K=0; claimed at a single point 'stationarity requires A.K=0' \u2014 corrected by 49Y to Hessian condition.",
+   "prior_known_defects": "Wording 'stationarity requires A.K=0' corrected by 49Y to Hessian-level condition.",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "Hessian factor explicitly verified as 4 A.K for (1/2) K_mu_alpha x^mu x^alpha convention in MATH-02; gradient vanishes identically.",
+   "objective_heading": "Phase 49X report",
+   "files": [
+    {
+     "path": "research/v49x_exact_local_realizability_audit/phase49x_report.md",
+     "bytes": 3899
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "49Y",
+   "phase_number": 49,
+   "directory": "research/v49y_spin_invariant_transport_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PARTIAL \u2014 Hessian correction; 18/30 survive restricted ideal transport",
+   "prior_strongest_result": "Corrected 49X: gradient of I1 vanishes automatically; Hessian is 2A\u00b7K; A.K=0 is Hessian condition; neighbourhood constancy forces K=0. Restricted ideal transport \u2202_t S_ij=0 leaves 18 of 30 directions (time-mixed K zero); no fixed magnitude required by established equations; source relation S^2\u221dn_f^2 conditional on BHL Eq. (29)+Frenkel+number conservation.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 49Y report",
+   "files": [
+    {
+     "path": "research/v49y_spin_invariant_transport_audit/phase49y_report.md",
+     "bytes": 4082
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "50",
+   "phase_number": 50,
+   "directory": "research/v50_covariant_frenkel_transport_compatibility",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Covariant Frenkel-transport compatibility in restricted flat constant-velocity setting; 30\u219218 result conditional; curved torsion-free/torsion-inclusive sectors, local realizability and conservation incomplete.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 50 report",
+   "files": [
+    {
+     "path": "research/v50_covariant_frenkel_transport_compatibility/phase50_report.md",
+     "bytes": 6003
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "51",
+   "phase_number": 51,
+   "directory": "research/v51_independent_transport_verification",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PARTIAL \u2014 independent exact 30\u00d760 and 42\u00d760 checks; 18-dimensional restricted sector",
+   "prior_strongest_result": "Fresh enumeration reproduces 30\u00d760 rank 30/nullity 30; combined Frenkel+12 restricted transport rows 42\u00d760 rank 42/nullity 18; all 18 basis vectors satisfy rows; explicit polynomial construction realizes the 18 restricted directions. Expanding fluid, acceleration/shear/vorticity, torsion and complete conservation C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 51 report",
+   "files": [
+    {
+     "path": "research/v51_independent_transport_verification/phase51_report.md",
+     "bytes": 4521
+    },
+    {
+     "path": "research/v51_independent_transport_verification/phase51_results.json",
+     "bytes": 396
+    }
+   ],
+   "json_valid": [
+    "research/v51_independent_transport_verification/phase51_results.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "52",
+   "phase_number": 52,
+   "directory": "research/v52_expanding_cosmological_spin_compatibility",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "D (superseded claim; original preserved)",
+   "prior_outcome": "PARTIAL \u2014 FLRW spin compatibility; later a^-3 scaling claim corrected by Phase 58",
+   "prior_strongest_result": "Flat FLRW background analysis of expanding spin-fluid compatibility; reported homogeneous spatial spin dilution as a^-3 and left perturbative 18-dimensional sector unestablished; scaling/index identification later corrected.",
+   "prior_known_defects": "Erroneous 3H lower-index transport coefficient and a^-3 scaling claim; corrected by Phases 58-59.",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "Negative control in MATH-04 confirms dot S_ij + 3H S_ij != corrected divergence.",
+   "objective_heading": "Phase 52 report",
+   "files": [
+    {
+     "path": "research/v52_expanding_cosmological_spin_compatibility/phase52_report.md",
+     "bytes": 3757
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "53",
+   "phase_number": 53,
+   "directory": "research/v53_expanding_perturbative_compatibility",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 scaling qualification raised",
+   "prior_strongest_result": "Full expanding-spacetime perturbative compatibility attempted; explicit triad gives S_ij=(a^2/2)sigma_ij and S^2=(a^4/2)sigma^2 if sigma constant, conflicting with a^-6 transport; unresolved density weight/spin variable. Not completed.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 53 scaling audit",
+   "files": [
+    {
+     "path": "research/v53_expanding_perturbative_compatibility/phase53_scaling_audit.md",
+     "bytes": 2136
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "54",
+   "phase_number": 54,
+   "directory": "research/v54_spin_variable_reconciliation",
+   "directory_exists": true,
+   "prior_controlled_status": "SUPERSEDED",
+   "prior_uncertainty_classification": "D (superseded claim; original preserved)",
+   "prior_outcome": "PARTIAL \u2014 conflict unresolved; later corrected by 55/58",
+   "prior_strongest_result": "Source-level spin-variable reconciliation attempted; conflict among triad, scaling and invariant evolution stated but not resolved in this phase; no historical result modified.",
+   "prior_known_defects": "Superseded S^2=(a^4/2)sigma^2 statement; corrected by Phases 55 and 62.",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "Negative control in MATH-05 confirms (a^4/2)sigma^2 != sigma^2/8.",
+   "objective_heading": "Phase 54 report",
+   "files": [
+    {
+     "path": "research/v54_spin_variable_reconciliation/phase54_report.md",
+     "bytes": 4001
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "55",
+   "phase_number": 55,
+   "directory": "research/v55_source_convention_lock",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PARTIAL \u2014 correction S^2=sigma^2/8 under stated definitions",
+   "prior_strongest_result": "Metric convention (+---) project vs (-+++) Phase 52 resolved as overall sign reversal; exact tetrad algebra in both signatures gives S_ij=(a^2/2)sigma_ij, S^ij=sigma^ij/(2a^2), S^2=sigma^2/8 (scale factor cancels); corrects Phase 54/53 a^4 claim. Transport/density weight still unresolved at this phase.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 55 report",
+   "files": [
+    {
+     "path": "research/v55_source_convention_lock/phase55_report.md",
+     "bytes": 2804
+    },
+    {
+     "path": "research/v55_source_convention_lock/phase55_symbolic_results.json",
+     "bytes": 438
+    }
+   ],
+   "json_valid": [
+    "research/v55_source_convention_lock/phase55_symbolic_results.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "56",
+   "phase_number": 56,
+   "directory": "research/v56_spin_transport_consistency",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 conditional algebraic contradiction among three stated assumptions",
+   "prior_strongest_result": "Showed S_ij=(a^2/2)sigma_ij, S_ij\u221da^-3 and S^2\u221da^-6 cannot all hold for one common variable; the a^-3 premise later identified as incorrect lower-index BHL transport; contradiction is conditional on that premise.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 56 report",
+   "files": [
+    {
+     "path": "research/v56_spin_transport_consistency/phase56_report.md",
+     "bytes": 3232
+    },
+    {
+     "path": "research/v56_spin_transport_consistency/phase56_symbolic_results.json",
+     "bytes": 218
+    }
+   ],
+   "json_valid": [
+    "research/v56_spin_transport_consistency/phase56_symbolic_results.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "57",
+   "phase_number": 57,
+   "directory": "research/v57_spin_transport_provenance",
+   "directory_exists": true,
+   "prior_controlled_status": "SUPERSEDED",
+   "prior_uncertainty_classification": "D (superseded claim; original preserved)",
+   "prior_outcome": "PARTIAL \u2014 source provenance of a^-3/a^-6 branches; lower-index claim later corrected",
+   "prior_strongest_result": "Recovered BHL Eq. (29) covariant transport and distinguished lower-index/upper-index/scaling branches; concluded a^-6 requires separate upper-index transport and a^-3 material spin requires sigma\u221da^-5; its own a^-3 lower-index scaling later corrected to a^-1 by Phase 58.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Superseded in part (original preserved)",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 57 report",
+   "files": [
+    {
+     "path": "research/v57_spin_transport_provenance/phase57_report.md",
+     "bytes": 3520
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "58",
+   "phase_number": 58,
+   "directory": "research/v58_covariant_divergence_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PASS for corrected analytic divergence; complete conservation not established",
+   "prior_strongest_result": "Exact identity \u2207_\u03bb(u^\u03bbS_\u03bc\u03bd)=D_uS_\u03bc\u03bd+\u0398S_\u03bc\u03bd; in flat FLRW \u2207_\u03bb(u^\u03bbS_ij)=\u2202_tS_ij+HS_ij; thus S_ij\u221da^-1, S^ij\u221da^-5, S^2\u221da^-6, material sigma\u221da^-3. Corrects Phase 52/57 lower-index 3H/a^-3 claim; resolves Phase 56 contradiction.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 58 report",
+   "files": [
+    {
+     "path": "research/v58_covariant_divergence_reconstruction/phase58_report.md",
+     "bytes": 4093
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "59",
+   "phase_number": 59,
+   "directory": "research/v59_homogeneous_conservation_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PARTIAL \u2014 corrected FLRW transport independently verified symbolically; complete conservation C",
+   "prior_strongest_result": "Independent SymPy calculation reproduces \u2202_t S_11 + H S_11=0 and solution s=C/a; S_ij\u221da^-1, S^ij\u221da^-5, S^2\u221da^-6, sigma\u221da^-3 consistent. Particle number, energy/momentum and full spin-current balance remain C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 59 report",
+   "files": [
+    {
+     "path": "research/v59_homogeneous_conservation_audit/phase59_report.md",
+     "bytes": 4120
+    },
+    {
+     "path": "research/v59_homogeneous_conservation_audit/phase59_symbolic_results.json",
+     "bytes": 364
+    },
+    {
+     "path": "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+     "bytes": 2063
+    }
+   ],
+   "json_valid": [
+    "research/v59_homogeneous_conservation_audit/phase59_symbolic_results.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.47,
+     "stdout_len": 351,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "Gamma^k_0i_minus_H_delta",
+      "Gamma_lambda_lambda_0",
+      "divergence_11",
+      "divergence_minus_expected",
+      "scaling",
+      "solution"
+     ],
+     "stdout_head": "{\n  \"Gamma^k_0i_minus_H_delta\": \"0\",\n  \"Gamma_lambda_lambda_0\": \"3*Derivative(a(t), t)/a(t)\",\n  \"divergence_11\": \"Derivative(s(t), t) + s(t)*Derivative(a(t), t)/a(t)\",\n  \"divergence_minus_expected\": \"0\",\n  \"solution\": \"Eq(s(t), C1/a(t))\",\n  \"scaling\": {\n    \"S_11\": \"C/a\",\n    \"S^11\": \"C/a^5\",\n    \"S2\": \"C^2/(2*a^6)\",\n    \"sigma_11\": \"2*C/a^3\"\n  }\n}\n",
+     "archived_compare": {
+      "archived": "research/v59_homogeneous_conservation_audit\\phase59_symbolic_results.json",
+      "match": true
+     }
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "60",
+   "phase_number": 60,
+   "directory": "research/v60_action_current_recovery",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Action and spin-current recovery; Phase 59 deliverable audit notes missing separate register files; exact spin-current/energy-momentum normalizations not reconciled; no complete Noether identity; black-hole cosmology verdict UNDERDETERMINED.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 60 report",
+   "files": [
+    {
+     "path": "research/v60_action_current_recovery/phase60_coverage_audit.md",
+     "bytes": 779
+    },
+    {
+     "path": "research/v60_action_current_recovery/phase60_report.md",
+     "bytes": 3762
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "61",
+   "phase_number": 61,
+   "directory": "research/v61_convention_bridge",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 convention matrix and unresolved source mappings",
+   "prior_strongest_result": "Source convention bridge among OK 1987, BHL 2007, PBO 2017; spin-variable mapping, canonical-vs-effective energy-momentum and Noether readiness remain unresolved/C. Phase 59 scalings hold under project definitions; source transfer C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 61 report",
+   "files": [
+    {
+     "path": "research/v61_convention_bridge/phase61_coverage_audit.md",
+     "bytes": 735
+    },
+    {
+     "path": "research/v61_convention_bridge/phase61_report.md",
+     "bytes": 3821
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "62",
+   "phase_number": 62,
+   "directory": "research/v62_spin_normalization_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B (conditional on stated definitions/assumptions)",
+   "prior_outcome": "PARTIAL \u2014 notation ambiguity resolved algebraically; source equivalence remains C",
+   "prior_strongest_result": "Exact check: under sigma^2:=sigma_ij sigma^ij, S^2=sigma^2/8; if tilde sigma^2:=(1/2)sigma_ij sigma^ij, S^2=tilde sigma^2/4. Phase 55 and 61 formulas are both correct under different shorthands; factor-of-four notation not physical discrepancy. Source-variable equivalence C.",
+   "prior_known_defects": "Original phase62_symbolic_results.json is 301 NUL bytes (preserved); original phase62_symbolic_verification.py uses hard-coded 'if False else \"-6\"' (preserved).",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "Additive successor files created in research/v62_spin_normalization_audit/: phase62_symbolic_verification_successor_2026-12-21.py, phase62_symbolic_results_successor_2026-12-21.json, phase62_recovery_report_2026-12-21.md. Derived S^2=sigma^2/8 (both signatures) and FLRW exponent -6 by logarithmic differentiation.",
+   "objective_heading": "Phase 62 recovery report (2026-12-21 remediation successor)",
+   "files": [
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_recovery_report_2026-12-21.md",
+     "bytes": 3524
+    },
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_report.md",
+     "bytes": 2738
+    },
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_symbolic_results.json",
+     "bytes": 301
+    },
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_symbolic_results_successor_2026-12-21.json",
+     "bytes": 4249
+    },
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+     "bytes": 885
+    },
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+     "bytes": 8651
+    }
+   ],
+   "json_valid": [
+    "research/v62_spin_normalization_audit/phase62_symbolic_results_successor_2026-12-21.json"
+   ],
+   "json_invalid": [
+    {
+     "path": "research/v62_spin_normalization_audit/phase62_symbolic_results.json",
+     "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+   ],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+    "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 0.97,
+     "stdout_len": 291,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "S2",
+      "S2_minus_half_over_4",
+      "S2_minus_raw_over_8",
+      "S_lower",
+      "S_upper",
+      "half_definition",
+      "raw_definition",
+      "scaling_exponent_a"
+     ],
+     "stdout_head": "{\n  \"S_lower\": \"a**2*sigma/2\",\n  \"S_upper\": \"sigma/(2*a**2)\",\n  \"S2\": \"sigma**2/8\",\n  \"S2_minus_raw_over_8\": \"0\",\n  \"S2_minus_half_over_4\": \"0\",\n  \"raw_definition\": \"sigma^2 = sigma_ij sigma^ij\",\n  \"half_definition\": \"tilde_sigma^2 = (1/2) sigma_ij sigma^ij\",\n  \"scaling_exponent_a\": \"-6\"\n}\n"
+    },
+    {
+     "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.5,
+     "stdout_len": 4160,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "artifact",
+      "definitions",
+      "normalization",
+      "scaling",
+      "scope",
+      "status"
+     ],
+     "stdout_head": "{\n  \"artifact\": \"phase62_symbolic_results_successor_2026-12-21\",\n  \"status\": \"CORRECTED SUCCESSOR; original files preserved\",\n  \"definitions\": {\n    \"project_tetrad\": \"S_mu_nu = (1/2) sigma_ij b^i_mu b^j_nu with b_i . b_j = -delta_ij, u . b_i = 0\",\n    \"definition_A\": \"sigma^2 = sigma_ij sigma^ij\",\n    \"definition_B\": \"tilde_sigma^2 = (1/2) sigma_ij sigma^ij\",\n    \"FLRW_transport_input\": \"d_t S_ij",
+     "archived_compare": {
+      "archived": "research/v62_spin_normalization_audit\\phase62_symbolic_results_successor_2026-12-21.json",
+      "match": true
+     }
+    }
+   ],
+   "reproduction_status": "REPRODUCTION_FAILURE_OR_PARTIAL",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "63",
+   "phase_number": 63,
+   "directory": "research/v63_density_weighted_spin_recovery",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Density-weighted spin variable recovery; OK Eq. (3.23) has explicit particle-density factor and is spin density, not per-particle spin; BHL/PBO density weights not established; cross-source conversion unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 63 report",
+   "files": [
+    {
+     "path": "research/v63_density_weighted_spin_recovery/phase63_coverage_audit.md",
+     "bytes": 835
+    },
+    {
+     "path": "research/v63_density_weighted_spin_recovery/phase63_report.md",
+     "bytes": 3678
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "64",
+   "phase_number": 64,
+   "directory": "research/v64_ok_spin_definition_recovery",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 OK exact spin-density definition recovered",
+   "prior_strongest_result": "Recovered OK Eq. (3.23) spin-density variable and Eq. (3.24) Frenkel; pointed to OK Eq. (3.31) transport; source-variable conversion still C; no evidence for black-hole-interior hypothesis.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 64 report",
+   "files": [
+    {
+     "path": "research/v64_ok_spin_definition_recovery/eq323_crop.png",
+     "bytes": 328996
+    },
+    {
+     "path": "research/v64_ok_spin_definition_recovery/phase64_report.md",
+     "bytes": 3786
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "65",
+   "phase_number": 65,
+   "directory": "research/v65_spin_density_transport_bridge",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "B for transport bridge under stated source assumptions; C for full source equivalence",
+   "prior_strongest_result": "Derived density-weighted spin transport bridge; for upper-index S, D_u S=\u2202_tS+2HS leading to \u2202_tS^{\u03b1\u03b2}=\u22125H S^{\u03b1\u03b2}; conditional on source assumptions; complete conservation C.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 65 report",
+   "files": [
+    {
+     "path": "research/v65_spin_density_transport_bridge/phase65_report.md",
+     "bytes": 3346
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "66",
+   "phase_number": 66,
+   "directory": "research/v66_material_frame_convention_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL/C \u2014 rotation terms cancel for arbitrary antisymmetric omega in restricted setting",
+   "prior_strongest_result": "Full material-frame convention/current-conservation audit; extends Phase 65 beyond omega=0; D_uS=\u2202_tS+2HS=\u22123HS in stated setup; complete Noether identity/conservation C; no D decision.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 66 report",
+   "files": [
+    {
+     "path": "research/v66_material_frame_convention_audit/phase66_report.md",
+     "bytes": 4649
+    },
+    {
+     "path": "research/v66_material_frame_convention_audit/phase66_symbolic_results.json",
+     "bytes": 123
+    },
+    {
+     "path": "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+     "bytes": 870
+    }
+   ],
+   "json_valid": [
+    "research/v66_material_frame_convention_audit/phase66_symbolic_results.json"
+   ],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [
+    "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py"
+   ],
+   "script_runs": [
+    {
+     "script": "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+     "compile_ok": true,
+     "compile_error": null,
+     "exit_code": 0,
+     "elapsed_s": 1.03,
+     "stdout_len": 118,
+     "stderr_tail": "",
+     "stdout_json_parsed": true,
+     "stdout_json_keys": [
+      "cancel",
+      "mu_squared_preserved",
+      "rotation_terms"
+     ],
+     "stdout_head": "{\n  \"rotation_terms\": \"Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\",\n  \"cancel\": true,\n  \"mu_squared_preserved\": true\n}\n",
+     "archived_compare": {
+      "archived": "research/v66_material_frame_convention_audit\\phase66_symbolic_results.json",
+      "match": true
+     }
+    }
+   ],
+   "reproduction_status": "REPRODUCED_OK",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "67",
+   "phase_number": 67,
+   "directory": "research/v67_material_tetrad_equivalence",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "B conversion under orthogonal internal transformations; C full source equivalence",
+   "prior_strongest_result": "Material tetrad equivalence: orthogonality, spin-component transformation, invariance of sigma=\u2212rho mu, constant-frame transport; time-dependent frame transport/source equivalence incomplete.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 67 report",
+   "files": [
+    {
+     "path": "research/v67_material_tetrad_equivalence/phase67_report.md",
+     "bytes": 3501
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "68",
+   "phase_number": 68,
+   "directory": "research/v68_time_dependent_tetrad_equivalence",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "Angular-velocity law derived; spin-transport covariance conditional/not proven under sign convention",
+   "prior_strongest_result": "Time-dependent material frame: residual for naive spatial contraction vanishes for constant Lambda (A=0) or different omega contraction; covariance not proven under convention used; precise unresolved convention dependency, not verified contradiction.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 68 report",
+   "files": [
+    {
+     "path": "research/v68_time_dependent_tetrad_equivalence/phase68_report.md",
+     "bytes": 3526
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "69",
+   "phase_number": 69,
+   "directory": "research/v69_angular_velocity_sign_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "REPORTED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "Angular-velocity transformation confirmed; specific-spin covariance not established under naive contraction",
+   "prior_strongest_result": "Audited Phase 68 sign; angular-velocity transformation confirmed; residual vanishes for constant Lambda or different contraction of omega in Eq. (3.31); dotted index unresolved could change result; not verified source failure.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 69 report",
+   "files": [
+    {
+     "path": "research/v69_angular_velocity_sign_audit/phase69_report.md",
+     "bytes": 2983
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "70",
+   "phase_number": 70,
+   "directory": "research/v70_exact_spin_transport_covariance",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "C \u2014 residual contraction-dependent, not a verified source-level failure",
+   "prior_strongest_result": "Index-contraction recovery and spin-transport covariance; source transcription B (visual), dot meaning unresolved; residual depends on contraction; no D decision.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 70 report",
+   "files": [
+    {
+     "path": "research/v70_exact_spin_transport_covariance/phase70_report.md",
+     "bytes": 2277
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "71",
+   "phase_number": 71,
+   "directory": "research/v71_dotted_index_source_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "C \u2014 dotted-index meaning remains unresolved",
+   "prior_strongest_result": "Searched complete OK 1987 text for dotted-index meaning; spatial-index placeholder vs matrix reading both remain possible; naive matrix reading leaves 2[A,mu']; no source confirmation.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 71 report",
+   "files": [
+    {
+     "path": "research/v71_dotted_index_source_audit/phase71_report.md",
+     "bytes": 2893
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "72",
+   "phase_number": 72,
+   "directory": "research/v72_original_tensor_notation_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "C \u2014 dot most parsimoniously typographical separator; covariance unresolved",
+   "prior_strongest_result": "Original tensor notation/index-level transport audit; dot most parsimoniously typographical separator but this does not prove physical inconsistency; several conventions remain unresolved.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 72 report",
+   "files": [
+    {
+     "path": "research/v72_original_tensor_notation_audit/phase72_report.md",
+     "bytes": 3813
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "73",
+   "phase_number": 73,
+   "directory": "research/v73_master_integrity_audit",
+   "directory_exists": true,
+   "prior_controlled_status": "VERIFIED",
+   "prior_uncertainty_classification": "B/C (partial or conditional)",
+   "prior_outcome": "PARTIAL \u2014 bounded torsion/curvature audit plus three continuation deliverables",
+   "prior_strongest_result": "Torsion/curvature commutator audit adds \u2212T^\u03bb_\u03bc\u03b1 Q_\u03bb\u03bd\u03b2 term in Riemann-Cartan geometry; torsion-free Hessian result remains valid at T=0; earlier antisymmetric cancellation is not an Einstein-Cartan cancellation. Continuation delivered repository inventory, phase 1\u201372 path reconciliation and correction/supersession register. Remaining deliverables not completed.",
+   "prior_known_defects": "Only 4 of 17 requested master-audit deliverables present.",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "Torsion commutator term -T^lambda_{mu alpha} Q_{lambda nu beta} re-verified in 3D generic symbolic check (MATH-06).",
+   "objective_heading": "Phase 73 correction and supersession register",
+   "files": [
+    {
+     "path": "research/v73_master_integrity_audit/phase73_correction_and_supersession_register.md",
+     "bytes": 1683
+    },
+    {
+     "path": "research/v73_master_integrity_audit/phase73_phase_1_72_reconciliation.md",
+     "bytes": 10839
+    },
+    {
+     "path": "research/v73_master_integrity_audit/phase73_repository_inventory.md",
+     "bytes": 10102
+    },
+    {
+     "path": "research/v73_master_integrity_audit/phase73_torsion_curvature_audit.md",
+     "bytes": 2238
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "74",
+   "phase_number": 74,
+   "directory": "research/v74_source_equation_correspondence",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Source-equation correspondence among OK 1987, BHL 2007, PBO 2017; one consolidated assessment only; OK Eq. (3.31) dotted index still unresolved; canonical-vs-effective bridge, action, spin-current, torsion field equation and boundary terms missing.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 74 source-equation correspondence",
+   "files": [
+    {
+     "path": "research/v74_source_equation_correspondence/phase74_equation_correspondence.md",
+     "bytes": 4887
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  },
+  {
+   "canonical_phase": "75",
+   "phase_number": 75,
+   "directory": "research/v75_energy_momentum_reconstruction",
+   "directory_exists": true,
+   "prior_controlled_status": "UNRESOLVED",
+   "prior_uncertainty_classification": "C (underdetermined / unresolved)",
+   "prior_outcome": "PARTIAL",
+   "prior_strongest_result": "Canonical-to-metric energy-momentum reconstruction; only partial assessment; no complete action in one convention, canonical-to-metric tensor bridge, complete spin-current definition, torsion field equation, boundary terms or conservation identity. No D decision; black-hole cosmology UNDERDETERMINED.",
+   "prior_known_defects": "",
+   "prior_supersession_status": "Current within stated scope",
+   "prior_remediation_update": "",
+   "objective_heading": "Phase 75 final assessment",
+   "files": [
+    {
+     "path": "research/v75_energy_momentum_reconstruction/phase75_final_assessment.md",
+     "bytes": 3286
+    }
+   ],
+   "json_valid": [],
+   "json_invalid": [],
+   "csv_valid": [],
+   "csv_invalid": [],
+   "py_files": [],
+   "script_runs": [],
+   "reproduction_status": "NO_EXECUTABLE_SCRIPT",
+   "evidence": [],
+   "isolated_regenerated_differences": []
+  }
+ ]
+}

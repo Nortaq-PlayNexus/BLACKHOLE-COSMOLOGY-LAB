@@ -1,0 +1,36 @@
+{
+ "generated_utc": "2026-12-24T17:27:32.882771+00:00",
+ "phase_status_counts": {
+  "PARTIAL": 28,
+  "C": 32,
+  "UNRESOLVED": 7,
+  "PASS": 12,
+  "FAIL": 6
+ },
+ "phase_count": 85,
+ "target_checks": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "ALL PASS",
+  "results": {
+   "T-HSECTOR": true,
+   "T-62": true,
+   "T-49S": true,
+   "T-52": true,
+   "T-SPIN": true,
+   "T-54": true
+  }
+ },
+ "gap_statuses": {
+  "GAP-01_constitutive_closure": "PARTIAL",
+  "GAP-02_transport_derivative_stress": "PARTIAL",
+  "GAP-03_strong_hyperbolicity": "PARTIAL",
+  "GAP-04_05_06_noether_belinfante": "PARTIAL",
+  "GAP-07_spin_normalization_chain": "PARTIAL",
+  "GAP-08_conservation_obstruction": "PARTIAL",
+  "GAP-09_10_torsion_ec_equations": "PARTIAL",
+  "GAP-11_12_flrw_bounce": "PARTIAL",
+  "GAP-13_black_hole_interior": "UNRESOLVED"
+ }
+}

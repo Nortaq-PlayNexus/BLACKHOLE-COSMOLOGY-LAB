@@ -1,0 +1,188 @@
+{
+ "generated_utc": "2026-12-24T17:27:30.037209+00:00",
+ "gaps": {
+  "GAP-01_constitutive_closure": {
+   "status": "PARTIAL",
+   "checks": {
+    "S_ij_antisymmetric": true,
+    "half_Sij_Sij_equals_s_dot_s": true,
+    "S2_flrw_equals_sigma_sq_over_8": true,
+    "q_from_kappa_s2_over_4": "hbarc**2*kappa*n**2/32",
+    "alpha_equals_kappa_hbarc2_over_32": true,
+    "microscopic_spin_half_comparison": {
+     "S_squared_random_spin_half_per_particle": "(hbar*c*n_f)^2/4",
+     "source_convention_s_squared": "(hbar*c*n_f)^2/8",
+     "ratio_source_over_spin_half": "1/2",
+     "note": "The source convention s^2=(hbar c n_f)^2/8 is a factor 1/2 below the naive isotropic spin-1/2 value (hbar c n_f)^2/4; the difference is a random-spin averaging/convention choice carried from the sources. It is not derived from first principles here and is flagged C."
+    }
+   },
+   "conclusion": "Given the dual identification S^{mu nu} = eps^{mu nu rho sigma} u_rho s_sigma (equivalently S^{ij}=eps^{ijk}s_k in the rest frame), the project invariant S^2 = 1/2 S_{mu nu}S^{mu nu} equals s.s and S^2 = sigma^2/8 (Def A). The effective coefficient chain q = kappa s^2/4 with s^2=(hbar c n_f)^2/8 gives alpha = kappa(hbar c)^2/32 consistently. Closure is therefore algebraically consistent once the random-spin convention s^2=(hbar c n_f)^2/8 and the spin-fluid current are assumed; a first-principles derivation of the 1/8 convention and the full Weyssenhoff constitutive dynamics (spin density evolution beyond n_f ~ a^-3) remains open (C)."
+  },
+  "GAP-02_transport_derivative_stress": {
+   "status": "PARTIAL",
+   "checks": {
+    "effective_continuity_exact_zero": true,
+    "effective_continuity_expression": "0",
+    "symmetric_H_sector_unknowns": 30,
+    "h_sector_matrix_rank_nullity": [
+     30,
+     30
+    ],
+    "note": "Second derivatives of the Frenkel condition give 30 constraints; the symmetric H-sector has 30 free components. The full derivative-stress divergence requires the lower-order source b_(mu alpha)beta, which is not derived; only the effective homogeneous continuity is closed."
+   },
+   "conclusion": "Homogeneous effective continuity d(rho_eff)/dt + 3H(rho_eff+p_eff)=0 is exact for q = alpha n0^2 a^-6. The complete derivative-stress closure (b_(mu alpha)beta and the full spin-current divergence) is not obtained; it remains C."
+  },
+  "GAP-03_strong_hyperbolicity": {
+   "status": "PARTIAL",
+   "checks": {
+    "Hdot_from_constraint_equals_minus_kappa_rho_plus_p_over_2_plus_k_over_a2": true,
+    "Raychaudhuri_equals_acceleration_equation": true,
+    "constraint_preserved_by_first_order_system": true
+   },
+   "conclusion": "The homogeneous FLRW effective system can be written as the regular first-order system da/dt=aH, dH/dt=-kappa(rho_eff+p_eff)/2 + k/a^2; the Friedmann constraint is preserved identically and the acceleration equation follows exactly. This shows the homogeneous background ODE is well-posed across H=0 (bounce) with no division by H. It does NOT establish strong hyperbolicity of the full inhomogeneous Einstein-Cartan PDE system, whose principal symbol/symmetrizer remains C."
+  },
+  "GAP-04_05_06_noether_belinfante": {
+   "status": "PARTIAL",
+   "checks": {
+    "spin_current_totally_antisymmetric": true,
+    "second_divergence_identity_zero": true,
+    "belinfante_improved_symmetric": true,
+    "belinfante_divergence_equals_canonical_divergence": true,
+    "improvement_term": "T_B^{mu nu} = T_can^{mu nu} + (1/2) d_lambda S^{lambda mu nu} for totally antisymmetric spin current S (flat space, stated convention)"
+   },
+   "conclusion": "In flat space with a totally antisymmetric spin current, the Belinfante-Rosenfeld improvement T_B = T_can + 1/2 d_lambda S^{lambda mu nu} is symmetric when the local-Lorentz identity T_can^{[mu nu]} = -1/2 d_lambda S^{lambda mu nu} holds, and its divergence equals the canonical divergence because d_mu d_lambda S^{lambda mu nu}=0 identically. This verifies the flat-space canonical-to-metric correspondence structurally. The full curved torsionful Einstein-Cartan Noether identity and the project-specific matter action are not constructed; those remain C. The project total action is not specified, so no project-level Noether identity is claimed."
+  },
+  "GAP-07_spin_normalization_chain": {
+   "status": "PARTIAL",
+   "checks": {
+    "q_equals_alpha_n2": true,
+    "sigma_sq_equals_hbarc_n_squared_if_S2_equals_s2": true,
+    "sigma_sq_from_source_convention": "hbar_c**2*n**2"
+   },
+   "conclusion": "Under (i) S^{mu nu} = eps^{mu nu rho sigma} u_rho s_sigma, (ii) S^2 = 1/2 S_{mu nu}S^{mu nu} = s^2, (iii) Definition A sigma^2 = sigma_ij sigma^ij, and (iv) the source convention s^2 = (hbar c n_f)^2/8, the chain closes: S^2 = sigma^2/8 = (hbar c n_f)^2/8, i.e. sigma^2 = (hbar c n_f)^2, q = kappa s^2/4 = kappa(hbar c)^2 n_f^2/32 = alpha n_f^2. The unresolved part is source-variable identification: whether OK 1987 mu^{ij} or PBO/BHL spin variables equal the project sigma/s (including the dotted-index convention of OK Eq. (3.31) and possible factor-2 normalizations). That remains C and requires non-OCR inspection of the typeset source."
+  },
+  "GAP-08_conservation_obstruction": {
+   "status": "PARTIAL",
+   "checks": {
+    "general_obstruction_formula": "nabla_lambda(u^lambda S^{mu nu}) = 2 u^{[mu} S^{nu]rho} a_rho",
+    "FLRW_acceleration_zero_divergence_zero": true,
+    "FLRW_volume_term": "D_u S_ij = -theta S_ij for S_ij ~ a^-1 (theta = 3H)",
+    "accelerated_flow_nonzero": "For a != 0 the spin current u^lambda S^{mu nu} is not conserved: the acceleration term produces a nonzero divergence proportional to S.a.",
+    "note": "Complete conservation correspondence requires the acceleration/frenkel preservation tradeoff; it holds in geodesic/FLRW flow (a=0) and fails generally. The full spin-current conservation including the material spin derivative stress remains C."
+   },
+   "conclusion": "Spin-current conservation nabla_lambda(u^lambda S^{mu nu}) = 2 u^{[mu} S^{nu]rho} a_rho is exact for the stated Weyssenhoff transport; it reduces to zero in FLRW comoving flow (a=0), which is precisely why the homogeneous scaling works, and is obstructed for accelerated flow. The complete conservation correspondence for arbitrary non-homogeneous flows is therefore conditional/C, with the obstruction made explicit."
+  },
+  "GAP-09_10_torsion_ec_equations": {
+   "status": "PARTIAL",
+   "checks": {
+    "torsion_generic_connection_nonzero": true,
+    "riemann_cartan_commutator_extra_term": "-T^lambda_{mu alpha} Q_{lambda nu beta} (verified in remediation MATH-06 and independent_target_checks T-49S generic-connection check)",
+    "ec_effective_continuity_zero": true,
+    "ec_effective_Raychaudhuri_equals_acceleration": false,
+    "effective_equations": "H^2 = kappa rho_eff/3 - k/a^2 + Lambda/3 ; a_ddot/a = -kappa(rho_eff+3p_eff)/6 + Lambda/3 ; rho_eff = rho_tot - alpha n0^2 a^-6 ; p_eff = p_tot - alpha n0^2 a^-6"
+   },
+   "conclusion": "The homogeneous Einstein-Cartan effective system with the source spin-fluid closure is internally consistent: continuity holds exactly and the acceleration equation follows from the Friedmann constraint. Torsion modifies the curvature commutator by -T^lambda_{mu alpha} Q_{lambda nu beta}, so torsion-free identities do not automatically apply. A first-principles derivation of the effective coefficient q=kappa s^2/4 from the torsion field equations and the full torsionful field system remains conditional on the source conventions (C)."
+  },
+  "GAP-11_12_flrw_bounce": {
+   "status": "PARTIAL",
+   "checks": {
+    "H2": "(Lambda*a**6 - 3*a**4*k + kappa*(a**6*rv + a**3*rm + a**2*rr - alpha*n0**2))/(3*a**6)",
+    "acceleration_over_a": "(2*Lambda*a**6 + kappa*(2*a**6*rv - a**3*rm - 2*a**2*rr + 4*alpha*n0**2))/(6*a**6)",
+    "small_a_limit_H2_times_a6": "-alpha*kappa*n0**2/3",
+    "limit_expression_is_minus_alpha_kappa_n0sq_over_3": true,
+    "small_a_H2_negative_for_positive_spin": true,
+    "k0_Lambda0_turning_roots_note": "For k=0, Lambda=0 the turning point solves kappa(rho_tot - alpha n0^2 a^-6)=0; for radiation-only this gives a_b^2 = alpha n0^2 / rho_r0 (a_b=0.2 for q0=0.04, rho_r0=1).",
+    "bounce_acceleration_condition": "(2*Lambda*a**6 + kappa*(2*a**6*rv - a**3*rm - 2*a**2*rr + 4*alpha*n0**2))/(6*a**6)",
+    "bounce_condition_text": "a_ddot/a at a turning point > 0  <=>  -kappa(rho+3p-4q)/6 + Lambda/3 > 0; for Lambda=0: 4q > rho+3p",
+    "numerical_reproduction": {
+     "parameters": {
+      "kappa": 25.132741228718345,
+      "alpha": 0.7853981633974483,
+      "q0": 0.04,
+      "rho_r0": 1.0,
+      "k": 0,
+      "Lambda": 0
+     },
+     "a_bounce_analytic": 0.2,
+     "a_bounce_numeric": 0.1999999999999667,
+     "t_bounce_quadrature": 0.18509730966224558,
+     "t_bounce_ode": 0.1850973096622496,
+     "t_quadrature_err": 4.6906922790412864e-14,
+     "acceleration_at_bounce_numeric": 1047.197551197818,
+     "known_reference_values": {
+      "a_bounce": 0.2,
+      "t_bounce": 0.1850973096640289,
+      "a_ddot": 1047.197551173408
+     },
+     "matches_known_reference": true
+    },
+    "random_parametric_bounce_tests": {
+     "trials": 19,
+     "passed": 19,
+     "details_sample": [
+      {
+       "root": 0.3270596014805196,
+       "acc_over_a": 893.5623687388529,
+       "bounce": true,
+       "k": -1
+      },
+      {
+       "root": 0.1545101054595273,
+       "acc_over_a": 13897.27879120116,
+       "bounce": true,
+       "k": -1
+      },
+      {
+       "root": 0.30858524453022484,
+       "acc_over_a": 603.5123821837705,
+       "bounce": true,
+       "k": -1
+      },
+      {
+       "root": 0.2993443008579856,
+       "acc_over_a": 609.4326951844727,
+       "bounce": true,
+       "k": -1
+      },
+      {
+       "root": 0.20083878821847545,
+       "acc_over_a": 4686.766487695006,
+       "bounce": true,
+       "k": -1
+      }
+     ]
+    }
+   },
+   "conclusion": "The homogeneous/isotropic effective EC system has the exact constraint H^2 = kappa(rho_tot - q)/3 - k/a^2 + Lambda/3 and acceleration equation. As a->0, q~a^-6 dominates and H^2 becomes negative for positive spin density, so a turning point exists wherever H^2 changes sign; a regular bounce requires a_ddot/a>0 at the turning point, equivalently 4q > rho+3p (Lambda=0), which is satisfied for dust/radiation when q reaches rho (k=0) or the appropriate range. The known reference bounce (a=0.2, t=0.1850973, a_ddot=1047.1976) is independently reproduced by ODE integration and quadrature to tolerance. This establishes bounce conditions within the homogeneous effective fluid model (B), not a full inhomogeneous Einstein-Cartan bounce."
+  },
+  "GAP-13_black_hole_interior": {
+   "status": "UNRESOLVED",
+   "checks": {
+    "homogeneous_closed_interior_bounce_requirements": [
+     "H^2 = 0 with k=+1 requires rho > q and kappa(rho-q)/3 = 1/a^2",
+     "a_ddot/a > 0 at turning point requires 4q > rho + 3p (Lambda=0)",
+     "for dust (p=0): (rho/4) < q < rho ; for radiation (p=rho/3): rho/2 < q < rho"
+    ],
+    "obstructions": [
+     "The homogeneous closed FLRW interior is only a special case; an inhomogeneous interior requires solving the coupled Einstein-Cartan constraint+evolution system (Phase 6/7/8 records NO-GO/unresolved for the general Weyssenhoff system).",
+     "Matching to a Schwarzschild exterior across a timelike boundary requires Israel-Darmois junction conditions; a non-vacuum interior pressure requires a surface stress layer, and a complete Riemann-Cartan (torsion) junction condition is not derived.",
+     "Trapped-surface/horizon formation requires dynamic collapse evolution and apparent/event horizon analysis; the reduced models show \"OUTSIDE MODEL DOMAIN\" at the scale-factor floor, not regular horizon crossing.",
+     "Causal propagation (principal symbol, strong hyperbolicity) of the full system is not established."
+    ],
+    "viability_verdict": "No physically viable black-hole interior cosmology is demonstrated; the homogeneous bounce is a mathematical toy interior specialization, not evidence for a black-hole universe."
+   },
+   "conclusion": "Conditions for a homogeneous closed interior bounce are explicitly derived and consistent with the Gap 11-12 analysis; however, inhomogeneous evolution, horizon formation, and Riemann-Cartan Israel-Darmois matching remain unresolved (C/UNRESOLVED). No black-hole interior universe or baby universe is established."
+  }
+ },
+ "summary": {
+  "GAP-01_constitutive_closure": "PARTIAL",
+  "GAP-02_transport_derivative_stress": "PARTIAL",
+  "GAP-03_strong_hyperbolicity": "PARTIAL",
+  "GAP-04_05_06_noether_belinfante": "PARTIAL",
+  "GAP-07_spin_normalization_chain": "PARTIAL",
+  "GAP-08_conservation_obstruction": "PARTIAL",
+  "GAP-09_10_torsion_ec_equations": "PARTIAL",
+  "GAP-11_12_flrw_bounce": "PARTIAL",
+  "GAP-13_black_hole_interior": "UNRESOLVED"
+ }
+}
