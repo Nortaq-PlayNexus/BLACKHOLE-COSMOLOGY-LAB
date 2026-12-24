@@ -1,6 +1,8 @@
 # Publication readiness report - v13.0.0 candidate
 
-**Verdict: PASSES engineering zero-issue criteria and independent clean-room validation; READY FOR HUMAN REVIEW, NOT AUTHORIZED FOR PUBLICATION.** Scientific completeness remains partial/conditional: U-05..U-08 are genuine open theoretical programmes, explicitly NOT_RESOLVED. No upload, DOI reservation, Zenodo change, publication or git push occurred.
+**Post-publication status:** PUBLISHED on Zenodo on 2026-12-25 as version `13.0.0`, DOI `10.5281/zenodo.25614183` (record `25614183`, concept DOI `10.5281/zenodo.25312341`), after explicit researcher publication instruction. See `PUBLISHED.md` and `publication_receipt.json`. The assessment below records the pre-publication readiness review.
+
+**Verdict: PASSES engineering zero-issue criteria and independent clean-room validation; READY FOR HUMAN REVIEW, NOT AUTHORIZED FOR PUBLICATION.** Scientific completeness remains partial/conditional: U-05..U-08 are genuine open theoretical programmes, explicitly NOT_RESOLVED. Before publication, no upload, DOI reservation, Zenodo change or git push occurred; the subsequent explicitly authorized publication is documented above and in `PUBLISHED.md`.
 
 | Item | Result |
 | --- | --- |

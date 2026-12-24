@@ -1,6 +1,6 @@
-# Release notes - v13.0.0 candidate (NOT published)
+# Release notes - v13.0.0 (published)
 
-- **Status:** local candidate; NOT uploaded, NOT published, no DOI reserved, no git push.
+- **Status:** **PUBLISHED on Zenodo 2026-12-25** - DOI `10.5281/zenodo.25614183` (record `25614183`), concept DOI `10.5281/zenodo.25312341`; version index 14, `is_last: true`; no git push.
 - **Basis:** published v11.0.0 (record 25608046, DOI 10.5281/zenodo.25608046, concept 10.5281/zenodo.25312341); retains complete v12.2.0 candidate payload; supersedes local candidates v12.2.0, v12.1.0 and v12.0.0 (all preserved unchanged).
 - **Archive:** `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip` (15,537,940 bytes, SHA-256 `a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8`, 871 files).
 - **New in v13:**
@@ -14,4 +14,4 @@
   - Added complete project sources: root application/tests, Phases 2-14F, Phases 15-28; v12.2 payload retained byte-identically except README.
 - **Documented limitations retained:** U-05..U-08 open theoretical programmes NOT_RESOLVED; 33 historical phase files contain documented local-path text (originals preserved byte-identically; v13 harness path-free; no clean-room dependency); PNG hashes in Phases 4/5 vary with matplotlib version while numeric results match; database and generated experiment data excluded (database restored exactly after root-test in-place mutation incident D-024 and preserved); historical validation runners with local-temp/git coupling retained as originals and replaced by reconstructed clean validators.
 - **Not claimed:** complete torsionful EC action/solution, derived 1/8 spin average, full torsionful/non-ideal transport/conservation, physical DOF count, strong hyperbolicity/constraint propagation, smooth regular Dirac/inhomogeneous bounce, black-hole interior/baby universe/horizon/junction results; not peer-reviewed.
-- **Next step:** human review + explicit publication authorization; then create a new version from concept record `10.5281/zenodo.25312341` (latest published v11 `25608046`) using archive, manifest and proposed metadata. No upload/publication performed.
+- **Publication:** Published as a new version of concept DOI `10.5281/zenodo.25312341` (previous published version `11.0.0`, record `25608046` / `10.5281/zenodo.25608046`, remains unchanged and is now `is_last: false`). Record state `done`; all four published files re-downloaded and SHA-256 matched local. See `PUBLISHED.md` and `publication_receipt.json`.

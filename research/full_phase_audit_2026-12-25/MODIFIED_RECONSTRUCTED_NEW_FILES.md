@@ -2,7 +2,7 @@
 
 All v13 additions are additive under research/full_phase_audit_2026-12-25/ and research/publication/release_2026-12-25_v13_candidate/. No historical research file, published release, candidate, or preservation archive was modified. data/database/lab.sqlite3 was accidentally mutated by an in-place root test run and restored byte-exactly from the emergency preservation archive (D-024).
 
-Workspace files: 54; candidate files: 16; historical files modified: 0.
+Workspace files: 54; candidate files: 18; historical files modified: 0.
 
 ## Reconstructed items
 
@@ -85,11 +85,13 @@ Workspace files: 54; candidate files: 16; historical files modified: 0.
 | research/publication/release_2026-12-25_v13_candidate/HUMAN_REVIEW_CHECKLIST.md | 2211 | `14991278ebcc7d382012007935ea222ad79246c32bda758b6abb47661044ed75` |
 | research/publication/release_2026-12-25_v13_candidate/manifest.csv | 106084 | `fb13bd791b91122b9e86eb3ddabe8d26be08cd8f48512c402fc7fc8128df478a` |
 | research/publication/release_2026-12-25_v13_candidate/manifest.json | 151718 | `a2ddfe71435d93d151c57ea870fcba8fc11bc6d237ddbe1667f3c8000d1b665a` |
-| research/publication/release_2026-12-25_v13_candidate/metadata.json | 3834 | `277dadaa968bc5e117565c3ef20b3bbfafaa46875dbe2cc99a8e9240c5a056fd` |
+| research/publication/release_2026-12-25_v13_candidate/metadata.json | 3953 | `11c06a83b10de1a329480863a0cc4d97cb149fec8ba210cd6b0aee3b0c8e6032` |
 | research/publication/release_2026-12-25_v13_candidate/preservation_verification.json | 1676 | `6e08b9f4b2054382b163c96184857674d35244d1c1bc3be790a5b8fa0a891abb` |
-| research/publication/release_2026-12-25_v13_candidate/publication_readiness_report.md | 5679 | `73b09d4424b8fa106834e7f5517bee296b8ee93a22e5eb2e97944fee27659ded` |
-| research/publication/release_2026-12-25_v13_candidate/README.md | 6180 | `18e5f9a7a5ce212db0171291b6e8878c7c40a1746d1d6538a537780845774cf9` |
-| research/publication/release_2026-12-25_v13_candidate/RELEASE_ASSETS_SHA256SUMS.txt | 1354 | `ddf158cf045f11bb49c8655a02abb888f764645040abfde1e95bc2537f8785b9` |
-| research/publication/release_2026-12-25_v13_candidate/release_notes.md | 3322 | `eef811d816ad0c6b883b835b95278cacb4aaa163a829097d86b08d6a22d90c15` |
+| research/publication/release_2026-12-25_v13_candidate/publication_readiness_report.md | 6122 | `29cca22074f79d3bfa55c8edb9d6348ffb438e294562b811df93a14f90258765` |
+| research/publication/release_2026-12-25_v13_candidate/publication_receipt.json | 3411 | `d7b728755cb8b191e38654a90df6740b1851a34d5be12677073b86cc903d8b76` |
+| research/publication/release_2026-12-25_v13_candidate/PUBLISHED.md | 3093 | `241a1813cbf965426a0e711177ea956fa388a841926f54ce6a255ee1caf14814` |
+| research/publication/release_2026-12-25_v13_candidate/README.md | 6550 | `63e431c8ddcb06a1ca945b12faa8f6b50a5e9eef4b0c1a53b90aa86774b608a3` |
+| research/publication/release_2026-12-25_v13_candidate/RELEASE_ASSETS_SHA256SUMS.txt | 1524 | `fad6a0fe1f77d816859aba1494eb2fbd878775c2f5298ca7d8799a7d5c8232e6` |
+| research/publication/release_2026-12-25_v13_candidate/release_notes.md | 3511 | `7f7835e1f644619c74313716b96c545384e4ee27cc873f480ac3349c4947b842` |
 | research/publication/release_2026-12-25_v13_candidate/sanitization_log.json | 1056 | `9011a243b3057c01c7d570386ddac232fafee68ea1b915760e4b5238d2955284` |
 | research/publication/release_2026-12-25_v13_candidate/SHA256SUMS.txt | 102511 | `829833c4a603451ef8afe28f5bcc1fa2bf486375191d3edbdcc46e309e5e5143` |

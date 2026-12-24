@@ -1,14 +1,15 @@
-# Release package: BLACKHOLE COSMOLOGY LAB research record - v13.0.0 CANDIDATE (NOT published)
+# Release package: BLACKHOLE COSMOLOGY LAB research record - v13.0.0 (PUBLISHED)
 
-**Status:** local release candidate only. **NOT uploaded, NOT published, no DOI reserved, no git push, no change to any Zenodo record.**
+**Status:** **PUBLISHED on Zenodo on 2026-12-25** - version DOI `10.5281/zenodo.25614183`, record `25614183`, concept DOI `10.5281/zenodo.25312341`. See `PUBLISHED.md` and `publication_receipt.json`. Previous published versions remain unchanged; no git push was performed.
 
 | Field | Value |
 | --- | --- |
-| Basis (published) | `11.0.0` - DOI `10.5281/zenodo.25608046` (record `25608046`), concept DOI `10.5281/zenodo.25312341` |
-| Previous published version | `10.0.0` - DOI `10.5281/zenodo.25448271` (record `25448271`) |
+| Published version | `13.0.0` - DOI `10.5281/zenodo.25614183` (record `25614183`) |
+| Publication date | 2026-12-25 |
+| Concept DOI | `10.5281/zenodo.25312341` |
+| Previous published version (unchanged) | `11.0.0` - DOI `10.5281/zenodo.25608046` (record `25608046`) |
+| Earlier published version | `10.0.0` - DOI `10.5281/zenodo.25448271` (record `25448271`) |
 | Superseded local candidates (preserved unchanged) | `12.2.0` (`d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0`), `12.1.0` (`9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc`), `12.0.0` BLOCKED (`2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb`) |
-| Proposed version | `13.0.0` |
-| Proposed date | 2026-12-25 |
 | Archive | `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip` |
 | Archive bytes | 15,537,940 |
 | Archive SHA-256 | `a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8` |
@@ -22,7 +23,7 @@
 
 | File | Purpose |
 | --- | --- |
-| `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip` | Release candidate payload |
+| `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip` | Published release payload |
 | `manifest.json` / `manifest.csv` | Per-file payload manifest (bytes + SHA-256), archive metadata, payload relationships |
 | `SHA256SUMS.txt` | Per-file payload checksums (871 entries) |
 | `extraction_verification.json` | Independent fresh-extraction verification result |
@@ -30,11 +31,13 @@
 | `clean_room_validator.py` | Clean-room validator script (candidate-level evidence) |
 | `preservation_verification.json` | Prior archives/candidates, emergency archive and database preservation evidence |
 | `sanitization_log.json` | Per-file local-path sanitization log for added v13 workspace payload files |
-| `metadata.json` | Proposed v13.0.0 Zenodo metadata |
+| `metadata.json` | Published v13.0.0 Zenodo metadata |
 | `release_notes.md` | Version notes |
-| `publication_readiness_report.md` | Readiness verdict, remaining limitations, publish conditions (not executed) |
+| `publication_readiness_report.md` | Pre-publication readiness assessment and remaining limitations |
 | `HUMAN_REVIEW_CHECKLIST.md` | Human review checklist |
-| `RELEASE_ASSETS_SHA256SUMS.txt` | Checksums of all files in this candidate directory (except itself) |
+| `PUBLISHED.md` | Publication record: DOI, record URL, published file hashes, post-publication verification |
+| `publication_receipt.json` | Machine-readable publication receipt |
+| `RELEASE_ASSETS_SHA256SUMS.txt` | Checksums of all files in this release directory (except itself) |
 | `README.md` | This file |
 
 ## What is new in v13
