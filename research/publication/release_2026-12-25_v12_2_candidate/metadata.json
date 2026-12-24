@@ -1,0 +1,45 @@
+{
+ "upload_type": "publication",
+ "publication_type": "workingpaper",
+ "title": "BLACKHOLE COSMOLOGY LAB research record: Phases 30-75, 2026-12-25 integrity audit and v12.1/v12.2 remediation with resolution of spin-average, Dirac-branch and missing-phase items (v12.2.0 candidate)",
+ "version": "12.2.0",
+ "publication_date": "2026-12-25",
+ "creators": [
+  {
+   "name": "Clark, Nathan",
+   "affiliation": "Independent Researcher",
+   "orcid": "0009-0005-4567-437X"
+  }
+ ],
+ "license": "MIT",
+ "language": "eng",
+ "keywords": [
+  "einstein-cartan theory",
+  "weyssenhoff fluid",
+  "spin normalization",
+  "spin transport",
+  "frenkel condition",
+  "cosmological bounce",
+  "Dirac fermions",
+  "energy conditions",
+  "conservation laws",
+  "source correspondence",
+  "reproducible research",
+  "research integrity",
+  "remediation"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.25312341",
+   "relation": "isVersionOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25608046",
+   "relation": "isNewVersionOf",
+   "scheme": "doi"
+  }
+ ],
+ "description": "Successor candidate (version 12.2.0) to the published BLACKHOLE COSMOLOGY LAB research record version 11.0.0 (DOI 10.5281/zenodo.25608046). It retains byte-identically the complete v12.1.0 candidate payload (188 files: v11.0.0 payload with its superseded v12.0.0 remediation workspace, v12.1 remediation workspace incl. factor-4 normalization conversion s_P=2S_OK, four convention-specific spin-fluid bounce models, corrected H-sector/transport/bounce descriptions, quarantine-based T-62 repair and 11 tests, historical v10 archive for phases 15-28) replacing only the root README_RELEASE.md, and adds the v12.2 unresolved-resolution workspace (46 files): (1) U-01/U-02 spin micro-average resolved as a source convention/assumption: explicit Dirac rest-frame spinors give fixed-magnitude s_P^2=(hbar n)^2/4 (alpha=kappa/16) and OK/PBO S^2=(hbar n)^2/16; unpolarized quantum Casimir gives 3/4 (alpha=3kappa/16); Poplawski's 1/8 is half the fixed-magnitude value and Hehl et al. (1976) p.409 explicitly call the random-spin scaling an assumption; PBO 2017 p.75 Eq.(4.43) printed S^2=hbar^2 rho^2/8 is twice the fixed spin-1/2 value in PBO normalization and four times the Poplawski-converted value, an unstated convention/source inconsistency; random orientation averaging preserves <|s|^2> and cannot explain 1/8; (2) U-03 Dirac-spinor branch closed within Poplawski 2012 Eqs.(11)-(26): temperature law a(T)=(a_r T_r/T)exp(3 alpha_D h_n^2 T^2/(4h_*)) makes continuity exact; T_cr, a_cr>0 and velocity jump v (Eq.24) verified; the bounce is a cusp with distributional curvature (not a smooth regular bounce), NEC/SEC/WEC hold and DEC is violated at bounce; (3) U-04 seven missing phase entries (29, 49A, 49B, 49H, 49K, 49L, 49M) resolved provenance/disposition from the 2026-12-21 recovery evidence (curated 18-file subset, hashes verified): Phase 29 status only (R3, no report), 49B/H/K/L/M attempted-not-completed responses (R3, no files created), 49A never a phase (R5); no original report exists and none was fabricated; (4) updated registers: UNRESOLVED_RESOLUTION_REGISTER U-01..U-11 (RESOLVED 5, NOT_RESOLVED 4, RESOLVED_POLICY 1, EXTERNAL_NOT_PERFORMED 1), PHASE_REGISTER_V12_2 (85 rows, audit counts unchanged PASS 12/PARTIAL 28/C 32/FAIL 6/UNRESOLVED 7, all seven missing entries dispositioned), DEP-15..DEP-17, corrections C-033..C-036; (5) 12 regression tests and a single validation entry point. The 234-file archive was verified by fresh extraction and independent clean-room validation with declared dependencies only (v12.2: 12/12 tests, resolution checks PASS; preserved v12.1: targets 6/6, tests 11/11; independent normalization, bounce, Phase 62, H-sector, micro-average, Dirac-branch and missing-phase evidence re-derivations PASS). Still NOT resolved (open research programmes, stated explicitly): first-principles torsion elimination/complete EC action; full torsionful/non-ideal spin transport and conservation; physical DOF count/strong hyperbolicity/constraint propagation; inhomogeneous collapse/bounce, black-hole interior, horizons/junctions; independent human peer review. No complete torsionful EC bounce, smooth Dirac-branch bounce, strong hyperbolicity, or black-hole interior claim is made. Most phases remain PARTIAL or C. Database excluded (preserved as found in the emergency preservation archive). Not peer-reviewed. Previous published versions remain the archival record.",
+ "notes": "CANDIDATE ONLY - NOT PUBLISHED. Archive: BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-2.zip; bytes: 2455252; SHA-256: d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0; payload files: 234. Builds on published v11.0.0 (10.5281/zenodo.25608046) and retains the preserved v12.1.0 candidate payload (archive SHA-256 9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc); supersedes v12.0.0 (BLOCKED, SHA-256 2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb). Includes historical v10 archive for phases 15-28 (10.5281/zenodo.25448271) and curated missing-phase recovery evidence. Clean-room validation PASS. Not peer-reviewed."
+}

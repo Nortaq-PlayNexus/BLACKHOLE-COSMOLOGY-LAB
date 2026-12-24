@@ -1,0 +1,264 @@
+{
+ "validator": "independent_clean_room_validator_v12_2",
+ "generated_utc": "2026-12-24T19:36:29Z",
+ "python_executable_kind": "fresh virtual environment (pinned dependencies only)",
+ "python": "3.12.10",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "checks": {
+  "archive_integrity_and_extraction": {
+   "pass": true,
+   "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-2.zip",
+   "archive_sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+   "archive_bytes": 2455252,
+   "manifest_file_count": 234,
+   "zip_member_count": 234,
+   "extracted_file_count": 234,
+   "total_payload_bytes": 4173169,
+   "testzip_bad_member": null,
+   "missing": [],
+   "mismatch": [],
+   "extra": [],
+   "sha256sums_entries": 234,
+   "sha256sums_match_manifest": true,
+   "forbidden_present": [],
+   "excluded_corrupt_originals_present": []
+  },
+  "declared_dependencies": {
+   "pass": true,
+   "runtime": {
+    "python": "3.12.10",
+    "sympy": "1.14.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pytest": "9.2.0",
+    "mpmath": "1.3.0"
+   },
+   "pip_freeze": [
+    "Pygments==2.21.1",
+    "colorama==0.4.6",
+    "iniconfig==2.3.1",
+    "mpmath==1.3.0",
+    "numpy==2.5.4",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pytest==9.2.0",
+    "scipy==1.18.1",
+    "sympy==1.14.0"
+   ],
+   "matches_declared_pip_freeze": true
+  },
+  "advertised_validations": {
+   "v12_2": {
+    "pass": true,
+    "command": "python -B -X utf8 research/remediation_v12_2_2026-12-25/scripts/run_validation_v12_2.py",
+    "returncode": 0,
+    "output_tail": "== micro_average_derivation.py exit 0\n== dirac_branch_closure.py exit 0\n== build_v12_2_registers.py exit 0\n== missing_phase_disposition.py exit 0\n== pytest exit 0\n............                                                             [100%]\n12 passed in 0.83s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_2_2026-12-25\\validation\\validation_summary_v12_2.json\nOVERALL PASS pytest 12 passed 0 failed",
+    "pytest": {
+     "passed": 12,
+     "failed": 0,
+     "errors": 0,
+     "skipped": 0,
+     "returncode": 0,
+     "log": "validation/pytest_v12_2.log"
+    },
+    "pytest_log": "............                                                             [100%]\n12 passed in 0.83s",
+    "resolution_checks": {
+     "micro_average_pass": true,
+     "micro_resolution": "RESOLVED_AS_SOURCE_CONVENTION_ASSUMPTION",
+     "dirac_branch_pass": true,
+     "dirac_T_cr": 0.7847606892775505,
+     "dirac_a_cr_over_A": 2.1009223489748683,
+     "dirac_v_over_A": 2.5558561876093435,
+     "dirac_p_eff_over_rho_eff_at_cr": 3.0,
+     "missing_phase_pass": true,
+     "missing_phase_dispositioned": 7
+    },
+    "script_returncodes": {
+     "micro_average_derivation.py": 0,
+     "dirac_branch_closure.py": 0,
+     "build_v12_2_registers.py": 0,
+     "missing_phase_disposition.py": 0
+    }
+   },
+   "v12_1": {
+    "pass": true,
+    "command": "python -B -X utf8 research/remediation_v12_1_2026-12-25/scripts/run_validation_v12_1.py",
+    "returncode": 0,
+    "output_tail": "== normalization_audit.py exit 0\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\normalization_results.json\ntorsion relation -2*S_ik*c\nfactor4 classification B - normalization conversion between Poplawski s-tensor and OK/BHL/PBO S-tensor (s=2S, s^2=4S^2, kappa s^2/4 = kappa S^2)\nmicro q ratios {'poplawski_2016_spin_fluid': '1', 'pbo_2017_printed_fermion_average': '4', 'fixed_magnitude_spin_half_classical': '2', 'unpolarized_quantum_spin_half_casimir': '6', 'dirac_spinor_branch_cubero_poplawski': '18'}\n== cosmology_models_v12_1.py exit 0\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\cosmology_models_results.json\nM1_Poplawski_Cubero_baseline_1_32 c= 0.03125 q0= 0.04 a_b= 0.2 t_b= 0.185097 addot_b= 1047.1976 NEC_b= -416.667\nM2_fixed_magnitude_spin_half_1_16 c= 0.0625 q0= 0.08 a_b= 0.282843 t_b= 0.19244 addot_b= 370.2402 NEC_b= -104.167\nM3_PBO_printed_average_1_8 c= 0.125 q0= 0.16 a_b= 0.4 t_b= 0.201631 addot_b= 130.8997 NEC_b= -26.042\nM4_quantum_Casimir_3_16 c= 0.1875 q0= 0.24 a_b= 0.489898 t_b= 0.206171 addot_b= 71.2528 NEC_b= -11.574\ncontinuity residual Dirac: 27*kappa*n0**2*Derivative(a(t), t)/(8*a(t)**7) equals6HqD True\n== independent_target_checks_v12_1.py exit 0\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\independent_target_checks_v12_1.json\nT-HSECTOR PASS \nT-62 PASS \nT-49S PASS \nT-52 PASS \nT-SPIN PASS \nT-54 PASS \nSUMMARY ALL PASS 6 / 6\n== build_v12_1_registers.py exit 0\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\PHASE_REGISTER_V12_1.json\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\DEPENDENCY_PROPAGATION_V12_1.json\n{'phase_register_rows': 85, 'phase_status_counts': {'PARTIAL': 28, 'C': 32, 'UNRESOLVED': 7, 'PASS': 12, 'FAIL': 6}, 'updated_phases': ['42', '43', '48', '55', '58', '59', '61', '62', '49N'], 'dependency_entries': 14, 'new_dependency_ids': ['DEP-08', 'DEP-09', 'DEP-10', 'DEP-11', 'DEP-12', 'DEP-13', 'DEP-14']}\n== pytest exit 0\n...........                                                              [100%]\n11 passed in 0.91s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\validation_summary_v12_1.json\nOVERALL PASS targets 6 / 6 pytest 11 passed 0 failed",
+    "target_checks": {
+     "total": 6,
+     "passed": 6,
+     "failed": 0,
+     "status": "ALL PASS",
+     "results": {
+      "T-HSECTOR": true,
+      "T-62": true,
+      "T-49S": true,
+      "T-52": true,
+      "T-SPIN": true,
+      "T-54": true
+     }
+    },
+    "pytest": {
+     "passed": 11,
+     "failed": 0,
+     "errors": 0,
+     "skipped": 0,
+     "returncode": 0,
+     "log": "validation/pytest_v12_1.log",
+     "command": "python -B -X utf8 -m pytest -q -p no:cacheprovider research/remediation_v12_1_2026-12-25/tests/test_v12_1_regressions.py"
+    },
+    "pytest_log": "...........                                                              [100%]\n11 passed in 0.91s",
+    "script_returncodes": {
+     "normalization_audit.py": 0,
+     "cosmology_models_v12_1.py": 0,
+     "independent_target_checks_v12_1.py": 0,
+     "build_v12_1_registers.py": 0
+    }
+   },
+   "caches_created": [],
+   "pass_all": true,
+   "pass": true
+  },
+  "regenerated_matches_archived": {
+   "pass": true,
+   "comparisons": {
+    "v12_2:validation_summary_v12_2.json": true,
+    "v12_2:micro_average_results.json": true,
+    "v12_2:dirac_branch_results.json": true,
+    "v12_2:missing_phase_disposition_results.json": true,
+    "v12_2:registers_v12_2_summary.json": true,
+    "v12_1:normalization_results.json": true,
+    "v12_1:cosmology_models_results.json": true,
+    "v12_1:independent_target_checks_v12_1.json": true,
+    "v12_1:registers_summary.json": true,
+    "v12_1:validation_summary_v12_1.json": true,
+    "v12_2:PHASE_REGISTER_V12_2.json": true,
+    "v12_2:DEPENDENCY_PROPAGATION_V12_2.json": true,
+    "v12_2:UNRESOLVED_RESOLUTION_REGISTER.json": true,
+    "v12_1:PHASE_REGISTER_V12_1.json": true,
+    "v12_1:DEPENDENCY_PROPAGATION_V12_1.json": true
+   },
+   "t62_originals_state_in_extracted_archive": {
+    "phase62_symbolic_results.json": {
+     "present": false,
+     "expected_sha256_from_quarantine_record": "1386bff17a8c6c42bc4a3e0d13b31ba158bfbcbf941a5e0b22c6bed8cc6a4a0b",
+     "absent_as_expected_in_public_archive": true
+    },
+    "phase62_symbolic_verification.py": {
+     "present": false,
+     "expected_sha256_from_quarantine_record": "2cceebe80e3ec417719d569355542dab7e38c7ae8a8ac46e6965e2d9ad088344",
+     "absent_as_expected_in_public_archive": true
+    }
+   }
+  }
+ },
+ "independent_rederivations": {
+  "normalization": {
+   "pass": true,
+   "torsion_conversion_s": "-2*S*c",
+   "q_equality": true
+  },
+  "bounce_models": {
+   "pass": true,
+   "models": {
+    "M1_Poplawski_Cubero_baseline_1_32": {
+     "pass": true,
+     "a_b": 0.2,
+     "t_b_quad": 0.18509730966224558,
+     "t_b_ode": 0.18509730966224508
+    },
+    "M2_fixed_magnitude_spin_half_1_16": {
+     "pass": true,
+     "a_b": 0.282842712474619,
+     "t_b_quad": 0.19243971829383122,
+     "t_b_ode": 0.19243971829382733
+    },
+    "M3_PBO_printed_average_1_8": {
+     "pass": true,
+     "a_b": 0.4,
+     "t_b_quad": 0.20163090679325524,
+     "t_b_ode": 0.20163090679329465
+    },
+    "M4_quantum_Casimir_3_16": {
+     "pass": true,
+     "a_b": 0.48989794855663565,
+     "t_b_quad": 0.20617143777777547,
+     "t_b_ode": 0.20617143777778815
+    }
+   }
+  },
+  "phase62": {
+   "pass": true,
+   "signatures": {
+    "plus_minus_minus_minus": {
+     "S_lower": "-1",
+     "S_upper": "-5",
+     "S_squared": "-6",
+     "sigma": "-3",
+     "norm": true
+    },
+    "minus_plus_plus_plus": {
+     "S_lower": "-1",
+     "S_upper": "-5",
+     "S_squared": "-6",
+     "sigma": "-3",
+     "norm": true
+    }
+   }
+  },
+  "h_sector": {
+   "pass": true,
+   "rows": 42,
+   "rank": 42,
+   "nullity": 38
+  },
+  "micro_average": {
+   "pass": true,
+   "independent_s_vec_sq_over_n_sq": "1/4",
+   "n": "2",
+   "spin_vector": [
+    "0",
+    "0",
+    "1"
+   ]
+  },
+  "dirac_branch": {
+   "pass": true,
+   "continuity_coefficient": "0",
+   "T_cr_independent": 0.7847606892775505,
+   "a_cr_over_A_independent": 2.1009223489748683,
+   "v_over_A_independent": 2.5558561876093435,
+   "v_eq24": 2.555856187609344
+  },
+  "missing_phase_evidence": {
+   "pass": true,
+   "files_verified": 18
+  },
+  "archive_history_v10": {
+   "pass": true,
+   "sha256": "ba99212f01d8cdc187e4a2e88f6fdd2767c807587612c7678aeb45de08ea366c",
+   "members": 39
+  }
+ },
+ "summary": {
+  "checks": {
+   "archive_integrity_and_extraction": true,
+   "declared_dependencies": true,
+   "advertised_validations": true,
+   "regenerated_matches_archived": true
+  },
+  "independent_rederivations": {
+   "normalization": true,
+   "bounce_models": true,
+   "phase62": true,
+   "h_sector": true,
+   "micro_average": true,
+   "dirac_branch": true,
+   "missing_phase_evidence": true,
+   "archive_history_v10": true
+  },
+  "all_passed": true,
+  "result": "PASS"
+ }
+}

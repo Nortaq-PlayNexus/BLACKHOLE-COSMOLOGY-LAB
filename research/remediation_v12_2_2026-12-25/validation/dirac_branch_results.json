@@ -1,0 +1,81 @@
+{
+ "generated_utc": "2026-12-24T19:33:36.911918+00:00",
+ "artifact": "v12_2_dirac_branch_closure",
+ "symbolic": {
+  "epsilon": "T**4*h_star",
+  "p": "T**4*h_star/3",
+  "n": "T**3*h_n",
+  "rho_eff": "T**4*(-T**2*alpha*h_n**2 + h_star)",
+  "p_eff": "T**4*(T**2*alpha*h_n**2 + h_star/3)",
+  "a_of_T": "A*exp(3*T**2*alpha*h_n**2/(4*h_star))/T",
+  "T_cr": "sqrt(6)*sqrt(h_star)/(3*sqrt(alpha)*h_n)",
+  "T_st": "sqrt(h_star)/(sqrt(alpha)*h_n)",
+  "T_cr_over_T_st": "sqrt(6)/3",
+  "a_cr": "sqrt(6)*A*sqrt(alpha)*h_n*exp(1/2)/(2*sqrt(h_star))",
+  "continuity_coefficient": "0",
+  "continuity_holds_identically": true,
+  "eq19_H2_matches_friedmann": true,
+  "velocity_sq_friedmann_dirac": "32*E*A**2*h_star**2/(243*h_n**2)",
+  "velocity_sq_eq24": "32*E*A**2*h_star**2/(243*h_n**2)",
+  "eq24_velocity_check": true,
+  "NEC": "4*T**4*h_star/3",
+  "SEC": "2*T**4*(T**2*alpha*h_n**2 + h_star)",
+  "NEC_at_cr": "16*h_star**3/(27*alpha**2*h_n**4)",
+  "SEC_at_cr": "40*h_star**3/(27*alpha**2*h_n**4)",
+  "rho_eff_at_cr": "4*h_star**3/(27*alpha**2*h_n**4)",
+  "p_eff_at_cr": "4*h_star**3/(9*alpha**2*h_n**4)",
+  "rho_eff_over_p_eff_at_cr": "1/3"
+ },
+ "cusp": {
+  "t_minus_tb_leading": "sqrt(3)*h**2*t0/3",
+  "a_minus_acr_leading": "A*sqrt(alpha)*h**2*h_n*(15*sqrt(6) + 26*sqrt(2))*exp(1/2)/(2*sqrt(h_star)*(45 + 26*sqrt(3)))",
+  "t_linear_coefficient_at_eta_cr": "0",
+  "a_linear_coefficient_at_eta_cr": "0",
+  "slope_ratio_leading": "sqrt(2)*A*sqrt(alpha)*h_n*exp(1/2)/(2*sqrt(h_star)*t0)"
+ },
+ "numeric_example": {
+  "parameters": {
+   "kappa": 1.0,
+   "units": "Planck units (G=h=c=k_B=1)",
+   "g_b": 28.0,
+   "g_f": 90.0,
+   "g_star": 106.75,
+   "g_n": 67.5,
+   "alpha_D": 0.5625,
+   "A=a_r*T_r": 1.0
+  },
+  "h_star": 35.11934232720963,
+  "h_n": 8.221083405766183,
+  "T_cr": 0.7847606892775505,
+  "T_st": 0.9611316294624084,
+  "T_cr_over_T_st": 0.816496580927726,
+  "a_cr_over_A": 2.1009223489748683,
+  "T_cr_times_a_cr_over_A": 1.6487212707001282,
+  "v_from_friedmann_over_A": 2.5558561876093435,
+  "v_from_eq24_over_A": 2.555856187609344,
+  "v_match_rel_error": 1.737535985017403e-16,
+  "rho_eff_at_cr": 4.4399091080474875,
+  "p_eff_at_cr": 13.319727324142463,
+  "p_eff_over_rho_eff_at_cr": 3.0,
+  "NEC_at_cr": 17.75963643218995,
+  "SEC_at_cr": 44.399091080474875,
+  "cusp_slope_from_series": 2.5558561876093444,
+  "cusp_slope_v": 2.5558561876093435,
+  "cusp_slope_rel_error": 3.475071970034807e-16
+ },
+ "resolution": {
+  "former_status": "C: Dirac branch raw radiation scaling violates continuity by 6 H q_D; no bounce numbers claimed",
+  "resolved_status": "RESOLVED_WITHIN_SOURCE_MODEL: Poplawski 2012 temperature-law closure (Eqs. 11-26) makes continuity exact and gives a closed-form cusp-like bounce",
+  "key_results": [
+   "epsilon=h_* T^4, p=epsilon/3, n=h_n T^3, rho_eff=epsilon-alpha n^2, p_eff=p+alpha n^2 with alpha=9 kappa/16",
+   "Continuity is satisfied identically by a(T)=(a_r T_r/T) exp(3 alpha h_n^2 T^2/(4 h_*))",
+   "T_cr=sqrt(2 h_*/(3 alpha h_n^2)), T_st=sqrt(h_*/alpha h_n^2), T_cr/T_st=sqrt(2/3)",
+   "a_cr=(a_r T_r) sqrt(3 e alpha h_n^2/(2 h_*)) > 0; minimum scale factor finite",
+   "Friedmann + temperature law give the velocity jump v at the cusp: v=sqrt(32e/243)(h_*/h_n) a_r T_r (Eq. 24) verified symbolically and numerically",
+   "Metric is continuous but a(t) ~ a_cr + v|t| has a cusp: da/dt jumps from -v to +v, d^2a/dt^2 contains 2v delta(t); classical FLRW curvature is distributional/undefined at the bounce. Not a smooth C^2 regular bounce.",
+   "Effective Dirac branch energy conditions: NEC=rho_eff+p_eff=epsilon+p>0 and SEC=rho_eff+3p_eff=epsilon+3p+2 alpha n^2>0 hold (strong energy condition enhanced, attractive), while at the bounce p_eff>rho_eff (DEC violated)."
+  ],
+  "non_claims": "Source-model algebraic/thermodynamic closure only; no complete PDE, stability, or viable black-hole interior claim. The cusp is not a smooth regular bounce."
+ },
+ "pass": true
+}

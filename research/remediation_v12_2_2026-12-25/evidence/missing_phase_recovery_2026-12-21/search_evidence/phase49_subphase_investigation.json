@@ -1,0 +1,67 @@
+{
+  "present_dirs": [
+    "v49c_second_derivative",
+    "v49d_frenkel_rank",
+    "v49e_second_frenkel",
+    "v49f_second_frenkel_reproducibility",
+    "v49g_divergence_nullspace",
+    "v49i_general_divergence_derivation",
+    "v49j_curvature_and_symbolic_verification",
+    "v49n_minimal_h_sector_verification",
+    "v49o_complete_frenkel_source_reconstruction",
+    "v49p_frenkel_source_compatibility",
+    "v49q_curvature_derivative_ordering",
+    "v49r_complete_curvature_compatibility",
+    "v49s_explicit_curvature_source",
+    "v49t_ordered_symmetric_identity_audit",
+    "v49u_antisymmetric_identity_verification",
+    "v49v_exact_frenkel_decomposition",
+    "v49w_local_realizability",
+    "v49x_exact_local_realizability_audit",
+    "v49y_spin_invariant_transport_audit"
+  ],
+  "present_letters": [
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "i",
+    "j",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y"
+  ],
+  "absent_letters": [
+    "a",
+    "b",
+    "h",
+    "k",
+    "l",
+    "m"
+  ],
+  "git_paths_under_v49_count": 3,
+  "git_historic_letters": [
+    "c",
+    "d",
+    "e"
+  ],
+  "references_in_surviving_files": {},
+  "git_pickaxe_phase_mentions": {
+    "a": [],
+    "b": [],
+    "h": [],
+    "k": [],
+    "l": [],
+    "m": []
+  }
+}

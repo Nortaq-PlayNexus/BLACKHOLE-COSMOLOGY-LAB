@@ -1,0 +1,90 @@
+{
+ "generated_utc": "2026-12-24T19:33:39.091713+00:00",
+ "artifact": "v12_2_missing_phase_disposition",
+ "manifest_file_count": 18,
+ "manifest_hashes_verified": true,
+ "local_path_hits": [],
+ "phases": {
+  "29": {
+   "disposition": "STATUS_RECOVERED_NO_REPORT_R3",
+   "evidence": [
+    "PHASE_29_RECOVERY_ASSESSMENT.md",
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase29_status__session_part_row108766.md"
+   ],
+   "checks": {
+    "mentions_R3": true,
+    "conflict_unresolved_in_original": true,
+    "no_report_exists": true
+   }
+  },
+  "49A": {
+   "disposition": "NOT_A_PHASE_R5",
+   "evidence": [
+    "PHASE_49_MISSING_SUBPHASES_ASSESSMENT.md"
+   ],
+   "checks": {
+    "mentions_R5": true,
+    "no_task_response_file": true
+   }
+  },
+  "49B": {
+   "disposition": "ATTEMPTED_NOT_COMPLETED_R3",
+   "evidence": [
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase49b_agent_response__session_part_row108953.md"
+   ],
+   "checks": {
+    "no_files_statement": true
+   }
+  },
+  "49H": {
+   "disposition": "ATTEMPTED_NOT_COMPLETED_R3",
+   "evidence": [
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase49h_agent_response__session_part_row109051.md"
+   ],
+   "checks": {
+    "cannot_complete": true,
+    "no_files_statement": true
+   }
+  },
+  "49K": {
+   "disposition": "ATTEMPTED_NOT_COMPLETED_R3",
+   "evidence": [
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase49k_agent_response__session_part_row109073.md"
+   ],
+   "checks": {
+    "cannot_complete": true,
+    "no_fabrication": true
+   }
+  },
+  "49L": {
+   "disposition": "ATTEMPTED_NOT_COMPLETED_R3",
+   "evidence": [
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase49l_agent_response__session_part_row109075.md"
+   ],
+   "checks": {
+    "not_completed": true,
+    "no_files": true
+   }
+  },
+  "49M": {
+   "disposition": "ATTEMPTED_NOT_COMPLETED_R3",
+   "evidence": [
+    "RECOVERED_ARTIFACTS/opencode_session_store/phase49m_agent_response__session_part_row109077.md"
+   ],
+   "checks": {
+    "not_completed": true,
+    "no_files": true
+   }
+  }
+ },
+ "summary": {
+  "missing_entries": 7,
+  "dispositioned": 7,
+  "attempted_not_completed_r3": 5,
+  "status_recovered_no_report_r3": 1,
+  "not_a_phase_r5": 1,
+  "original_reports_exist": 0,
+  "all_evidence_checks_passed": true
+ },
+ "pass": true
+}

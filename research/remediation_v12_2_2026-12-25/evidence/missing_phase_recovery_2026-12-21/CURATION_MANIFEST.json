@@ -1,0 +1,98 @@
+{
+ "curation_id": "V12_2_MISSING_PHASE_RECOVERY_EVIDENCE",
+ "source_recovery_workspace": "research/recovery/missing_phase_recovery_2026-12-21/ (read-only investigation 2026-12-21)",
+ "policy": "Curated subset containing only files free of local absolute paths: the two recovery assessments, backup export verification, the 49 sub-phase investigation JSON, and the recovered session artifacts for phases 29, 49B, 49H, 49I prompt, 49K, 49L, 49M, and the 49N prompt. Search logs, local-path-bearing records and unrelated session material are not redistributed. Original files were not modified.",
+ "file_count": 18,
+ "files": [
+  {
+   "path": "BACKUP_EXPORT_VERIFICATION.md",
+   "bytes": 3776,
+   "sha256": "0c82a5dfce1ee18a8141605095def31d4e27a3c3e57ff248c6ac386ebe0c0d55"
+  },
+  {
+   "path": "PHASE_29_RECOVERY_ASSESSMENT.md",
+   "bytes": 4864,
+   "sha256": "8436802452daaedab0444f6b289a2c0dff77103548536087cdcaf0e14a9fecb4"
+  },
+  {
+   "path": "PHASE_49_MISSING_SUBPHASES_ASSESSMENT.md",
+   "bytes": 6230,
+   "sha256": "5e26996bdfa1fe67efba527f1a39a0aa74e4bf90b11dc2dd52ff4929329a5ace"
+  },
+  {
+   "path": "search_evidence/phase49_subphase_investigation.json",
+   "bytes": 1377,
+   "sha256": "065acd3b873596c4cc862a341989f266f364c8b8de5bb38b50eb02e3f4619fa5"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase29_dependency_phase30_output_2__session_part_row108772.md",
+   "bytes": 2435,
+   "sha256": "edc2bb989321606eb7c14a0c10dc0c1a8a96434fb0cca9654438218bbd997d5c"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase29_status__session_part_row108766.md",
+   "bytes": 2655,
+   "sha256": "09f49a41fdfd30d5eb8ae471a638a12cdeb5b22e5ba47513f0f55d174794e4d7"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49b_agent_response__session_part_row108953.md",
+   "bytes": 1686,
+   "sha256": "10ae4ccdd2e6899ba673202bde4d73b22e7013c5274d33886c0b068969615da7"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49b_task_prompt_context__session_message_row68225.md",
+   "bytes": 8512,
+   "sha256": "bf791edd54d4b2558bf1c37d296dab37a6bc01e33d35f2437c2e54b8905bdf35"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49h_agent_response__session_part_row109051.md",
+   "bytes": 2297,
+   "sha256": "51a5e77bd99bc90528a0f64b2e5db2edc7645b03c7721cb0d583160526a63882"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49h_task_prompt__session_message_row68295.md",
+   "bytes": 13418,
+   "sha256": "3cbf8a6b5665e09b252f463df99bb42b88cd010d09f71d2eadb35b2b1797038f"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49i_prompt_notes_49h_incomplete__session_message_row68300.md",
+   "bytes": 5397,
+   "sha256": "8a6ff07bb2f737c9b13b52e3d1646a3764ddcd3147dda5785264dca5a7d1e69b"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49k_agent_response__session_part_row109073.md",
+   "bytes": 2314,
+   "sha256": "056fe0b1c2aee3c5711756382ce42a2383cb09af38093ca0182d455f2cc8d437"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49k_task_prompt__session_message_row68313.md",
+   "bytes": 6078,
+   "sha256": "4469d09fba2822f708e4473da86274fa844cdf7e919c345d235cccf2da6140fb"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49l_agent_response__session_part_row109075.md",
+   "bytes": 2205,
+   "sha256": "6db922974f084a07fb99b6afbf0280be2138681a25d6a2dd44498efe89cacc90"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49l_task_prompt__session_message_row68316.md",
+   "bytes": 5207,
+   "sha256": "4055bf33725753a55057fbbe70baa0e2ba27ff50480da3b6c3f73e9a8d081594"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49m_agent_response__session_part_row109077.md",
+   "bytes": 2391,
+   "sha256": "52a58b0349818e05de7e51da28aceac7cc8fc2d31b16c4d31eb38574c41fa8b1"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49m_task_prompt__session_message_row68319.md",
+   "bytes": 6305,
+   "sha256": "ecb94544bf208c51c8d1b39a61c5659b4475d57818e7681ad8da7d6197a9ad2c"
+  },
+  {
+   "path": "RECOVERED_ARTIFACTS/opencode_session_store/phase49n_task_prompt_after_49m__session_message_row68322.md",
+   "bytes": 4500,
+   "sha256": "d2c980a2377896b982268cf314619075f6921db24dcfad8e4218f62d3cb22375"
+  }
+ ]
+}

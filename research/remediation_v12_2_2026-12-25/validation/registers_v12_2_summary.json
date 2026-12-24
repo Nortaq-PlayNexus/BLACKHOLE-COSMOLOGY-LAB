@@ -1,0 +1,32 @@
+{
+ "phase_rows": 85,
+ "status_counts_unchanged": {
+  "PARTIAL": 28,
+  "C": 32,
+  "UNRESOLVED": 7,
+  "PASS": 12,
+  "FAIL": 6
+ },
+ "phase_disposition_counts": {
+  "STATUS_RECOVERED_NO_REPORT_R3": 1,
+  "MICRO_AVERAGE_CONVENTION_RESOLVED": 2,
+  "DIRAC_SOURCE_MODEL_CLOSED": 1,
+  "CONVENTION_RESOLVED_MICRO_ASSUMPTION": 4,
+  "NOT_A_PHASE_R5": 1,
+  "ATTEMPTED_NOT_COMPLETED_R3": 5,
+  "SCOPED_UNCHANGED": 2
+ },
+ "unresolved_entries": 11,
+ "unresolved_disposition_counts": {
+  "RESOLVED": 5,
+  "NOT_RESOLVED": 4,
+  "RESOLVED_POLICY": 1,
+  "EXTERNAL_NOT_PERFORMED": 1
+ },
+ "dependency_entries": 17,
+ "new_dependency_ids": [
+  "DEP-15",
+  "DEP-16",
+  "DEP-17"
+ ]
+}
