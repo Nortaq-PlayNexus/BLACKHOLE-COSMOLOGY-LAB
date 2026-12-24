@@ -1,0 +1,14 @@
+{
+ "verification_id": "RELEASE_V12_CANDIDATE_INDEPENDENT_EXTRACTION",
+ "generated_utc": "2026-12-24T17:32:14Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation2.zip",
+ "archive_sha256": "2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb",
+ "archive_bytes": 1599365,
+ "testzip_bad_member": null,
+ "manifest_file_count": 159,
+ "extracted_file_count": 159,
+ "missing": [],
+ "mismatch": [],
+ "extra": [],
+ "result": "PASS"
+}
