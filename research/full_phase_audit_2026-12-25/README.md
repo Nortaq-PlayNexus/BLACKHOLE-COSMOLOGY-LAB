@@ -24,7 +24,7 @@ This is the additive v13 audit workspace for BLACKHOLE-COSMOLOGY-LAB. It was cre
 | `CROSS_PHASE_DEPENDENCY_AUDIT.json` / `.md` | Dependency graph, convention consistency, superseded contradictions |
 | `SCIENTIFIC_CLAIMS_AND_LIMITATIONS.json` / `.md` | Established vs conditional vs modelling assumptions vs speculative |
 | `SOURCE_VERIFICATION_REGISTER.json` / `.md` | Primary sources, hashes, conflict resolutions |
-| `DEFECT_AND_REPAIR_REGISTER.json` / `.md` | All 23 defects with root cause, correction, verification, limitation |
+| `DEFECT_AND_REPAIR_REGISTER.json` / `.md` | All 24 defects with root cause, correction, verification, limitation |
 | `TEST_COVERAGE_REGISTER.json` / `.md` | Executed suites, per-phase tests/scripts, coverage gaps |
 | `CLEAN_ROOM_VALIDATION_REPORT.md` | Independent clean-room result (also candidate-level) |
 | `REPRODUCIBILITY_REPORT.md` / `.json` | Baseline hashes, reproducibility findings, path dependencies |
@@ -50,4 +50,4 @@ From the extracted archive root (application profile from `requirements.txt`, fo
 venv_app/Scripts/python -B -X utf8 -m pytest -q -p no:cacheprovider tests
 ```
 
-No network access, database, or original workspace is required. Historical local-path-bearing originals are preserved in the repository and emergency archive; added public payload files are sanitized copies; the audit harness has no hardcoded local-path dependencies.
+No network access, database, or original workspace is required. Historical local-path-bearing originals are preserved byte-identically in the repository, emergency archive and payload as documented archival content; added v13 workspace payload files are sanitized and the audit harness has no hardcoded local-path dependencies.

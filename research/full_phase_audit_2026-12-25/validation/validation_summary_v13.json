@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T20:30:09.688469+00:00",
+ "generated_utc": "2026-12-24T20:42:36.868448+00:00",
  "artifact": "v13_full_audit_validation_summary",
  "command": "python -B -X utf8 research/full_phase_audit_2026-12-25/scripts/run_full_audit.py",
  "environment": {
@@ -9,12 +9,12 @@
  "script_results": {
   "audit_phase_artifacts.py": {
    "returncode": 0,
-   "seconds": 2.26,
+   "seconds": 2.12,
    "timeout": false
   },
   "independent_math_audit.py": {
    "returncode": 0,
-   "seconds": 1.91,
+   "seconds": 1.9,
    "timeout": false
   },
   "reconstructed_legacy_validation.py": {
@@ -29,7 +29,7 @@
   },
   "build_complete_phase_register.py": {
    "returncode": 0,
-   "seconds": 0.22,
+   "seconds": 0.21,
    "timeout": false
   },
   "build_audit_reports.py": {

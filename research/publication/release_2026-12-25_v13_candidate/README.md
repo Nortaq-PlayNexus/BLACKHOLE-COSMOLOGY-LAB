@@ -10,9 +10,9 @@
 | Proposed version | `13.0.0` |
 | Proposed date | 2026-12-25 |
 | Archive | `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip` |
-| Archive bytes | 15,537,122 |
-| Archive SHA-256 | `09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199` |
-| Payload files | 871 (uncompressed 33,440,693 bytes) |
+| Archive bytes | 15,537,940 |
+| Archive SHA-256 | `a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8` |
+| Payload files | 871 (uncompressed 33,443,446 bytes) |
 | Payload composition | 233 v12.2.0 payload files byte-identical + root `README_RELEASE.md` replaced + 637 added files (root application/Phase 1: 80; Phase 2-28 sources: 505; v13 audit workspace: 52) = 871 |
 | Independent extraction | **PASS** - 871/871 files verified against manifest and SHA256SUMS; 0 missing/mismatch/extra; no excluded originals/caches/database |
 | Clean-room validation | **PASS** - research profile v13 audit 12/12 tests + math 11/11 + legacy 6/6; v12.2 12/12; v12.1 targets 6/6 + tests 11/11; application profile root tests 24/24 incl. PySide6 GUI; regenerated outputs match archived; independent re-derivations PASS |
@@ -29,7 +29,7 @@
 | `clean_room_validation.json` / `clean_room_validation_report.md` | Independent clean-room validation evidence and report |
 | `clean_room_validator.py` | Clean-room validator script (candidate-level evidence) |
 | `preservation_verification.json` | Prior archives/candidates, emergency archive and database preservation evidence |
-| `sanitization_log.json` | Per-file local-path sanitization log for added public payload files |
+| `sanitization_log.json` | Per-file local-path sanitization log for added v13 workspace payload files |
 | `metadata.json` | Proposed v13.0.0 Zenodo metadata |
 | `release_notes.md` | Version notes |
 | `publication_readiness_report.md` | Readiness verdict, remaining limitations, publish conditions (not executed) |

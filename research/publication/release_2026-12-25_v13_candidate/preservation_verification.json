@@ -1,6 +1,6 @@
 {
  "verification_id": "V13_PRESERVATION_AND_RELATIONSHIP_CHECK",
- "generated_utc": "2026-12-24T20:30:29Z",
+ "generated_utc": "2026-12-24T20:42:53Z",
  "v11_archive_sha256": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
  "v11_archive_unchanged": true,
  "v10_archive_sha256": "ba99212f01d8cdc187e4a2e88f6fdd2767c807587612c7678aeb45de08ea366c",
@@ -18,8 +18,8 @@
  "emergency_preservation_archive_unchanged": true,
  "database_sha256": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
  "database_unchanged": true,
- "v13_archive_sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199",
- "v13_archive_bytes": 15537122,
+ "v13_archive_sha256": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8",
+ "v13_archive_bytes": 15537940,
  "v13_payload_files": 871,
  "payload_relationships": {
   "v12_2_payload_files_byte_identical": 233,

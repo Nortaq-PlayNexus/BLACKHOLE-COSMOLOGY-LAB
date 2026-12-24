@@ -1,6 +1,6 @@
 {
  "validator": "independent_clean_room_validator_v13",
- "generated_utc": "2026-12-24T20:34:51Z",
+ "generated_utc": "2026-12-24T20:43:03Z",
  "python_executable_kind": "fresh research virtual environment (declared research profile)",
  "python": "3.12.10",
  "platform": "Windows-11-10.0.26300-SP0",
@@ -8,13 +8,13 @@
   "archive_integrity_and_extraction": {
    "pass": true,
    "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip",
-   "archive_sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199",
-   "archive_bytes": 15537122,
+   "archive_sha256": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8",
+   "archive_bytes": 15537940,
    "testzip_bad_member": null,
    "manifest_file_count": 871,
    "zip_member_count": 871,
    "extracted_file_count": 871,
-   "total_payload_bytes": 33440693,
+   "total_payload_bytes": 33443446,
    "missing": [],
    "mismatch": [],
    "extra": [],
@@ -50,7 +50,7 @@
   "v13_advertised_validation": {
    "pass": true,
    "returncode": 0,
-   "output_tail": "== audit_phase_artifacts.py exit 0 sec 0.59\n== independent_math_audit.py exit 0 sec 1.92\n== reconstructed_legacy_validation.py exit 0 sec 0.19\n== build_defect_register.py exit 0 sec 0.07\n== build_complete_phase_register.py exit 0 sec 0.19\n== build_audit_reports.py exit 0 sec 0.12\n== pytest exit 0\n............                                                             [100%]\n12 passed in 0.11s\nOVERALL PASS pytest 12 passed 0 failed",
+   "output_tail": "== audit_phase_artifacts.py exit 0 sec 0.58\n== independent_math_audit.py exit 0 sec 1.88\n== reconstructed_legacy_validation.py exit 0 sec 0.19\n== build_defect_register.py exit 0 sec 0.07\n== build_complete_phase_register.py exit 0 sec 0.19\n== build_audit_reports.py exit 0 sec 0.12\n== pytest exit 0\n............                                                             [100%]\n12 passed in 0.11s\nOVERALL PASS pytest 12 passed 0 failed",
    "pytest": {
     "passed": 12,
     "failed": 0,
@@ -114,7 +114,7 @@
     "returncode": 0,
     "log": "validation/pytest_v12_2.log"
    },
-   "output_tail": "== micro_average_derivation.py exit 0\n== dirac_branch_closure.py exit 0\n== build_v12_2_registers.py exit 0\n== missing_phase_disposition.py exit 0\n== pytest exit 0\n............                                                             [100%]\n12 passed in 0.81s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_2_2026-12-25\\validation\\validation_summary_v12_2.json\nOVERALL PASS pytest 12 passed 0 failed"
+   "output_tail": "== micro_average_derivation.py exit 0\n== dirac_branch_closure.py exit 0\n== build_v12_2_registers.py exit 0\n== missing_phase_disposition.py exit 0\n== pytest exit 0\n............                                                             [100%]\n12 passed in 0.83s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_2_2026-12-25\\validation\\validation_summary_v12_2.json\nOVERALL PASS pytest 12 passed 0 failed"
   },
   "v12_1_carried_validation": {
    "pass": true,
@@ -142,13 +142,13 @@
     "log": "validation/pytest_v12_1.log",
     "command": "python -B -X utf8 -m pytest -q -p no:cacheprovider research/remediation_v12_1_2026-12-25/tests/test_v12_1_regressions.py"
    },
-   "output_tail": "ent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\independent_target_checks_v12_1.json\nT-HSECTOR PASS \nT-62 PASS \nT-49S PASS \nT-52 PASS \nT-SPIN PASS \nT-54 PASS \nSUMMARY ALL PASS 6 / 6\n== build_v12_1_registers.py exit 0\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\PHASE_REGISTER_V12_1.json\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\DEPENDENCY_PROPAGATION_V12_1.json\n{'phase_register_rows': 85, 'phase_status_counts': {'PARTIAL': 28, 'C': 32, 'UNRESOLVED': 7, 'PASS': 12, 'FAIL': 6}, 'updated_phases': ['42', '43', '48', '55', '58', '59', '61', '62', '49N'], 'dependency_entries': 14, 'new_dependency_ids': ['DEP-08', 'DEP-09', 'DEP-10', 'DEP-11', 'DEP-12', 'DEP-13', 'DEP-14']}\n== pytest exit 0\n...........                                                              [100%]\n11 passed in 0.98s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\validation_summary_v12_1.json\nOVERALL PASS targets 6 / 6 pytest 11 passed 0 failed"
+   "output_tail": "ent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\independent_target_checks_v12_1.json\nT-HSECTOR PASS \nT-62 PASS \nT-49S PASS \nT-52 PASS \nT-SPIN PASS \nT-54 PASS \nSUMMARY ALL PASS 6 / 6\n== build_v12_1_registers.py exit 0\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\PHASE_REGISTER_V12_1.json\nwrote <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\DEPENDENCY_PROPAGATION_V12_1.json\n{'phase_register_rows': 85, 'phase_status_counts': {'PARTIAL': 28, 'C': 32, 'UNRESOLVED': 7, 'PASS': 12, 'FAIL': 6}, 'updated_phases': ['42', '43', '48', '55', '58', '59', '61', '62', '49N'], 'dependency_entries': 14, 'new_dependency_ids': ['DEP-08', 'DEP-09', 'DEP-10', 'DEP-11', 'DEP-12', 'DEP-13', 'DEP-14']}\n== pytest exit 0\n...........                                                              [100%]\n11 passed in 0.99s\nwritten <CLEANROOM_WORKDIR>\\independent_extract\\research\\remediation_v12_1_2026-12-25\\validation\\validation_summary_v12_1.json\nOVERALL PASS targets 6 / 6 pytest 11 passed 0 failed"
   },
   "root_tests_app_env": {
    "pass": true,
    "returncode": 0,
    "app_profile_versions": "3.12.10|2.2.3|1.15.2|1.13.3|8.3.5|3.10.1|6.8.2.1|0.13.7",
-   "output_tail": "........................                                                 [100%]\n============================== warnings summary ===============================\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'\n    prop = Group((name + Suppress(\"=\") + comma_separated(value)) | oneOf(_CONSTANTS))\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n24 passed, 14 warnings in 5.03s",
+   "output_tail": "........................                                                 [100%]\n============================== warnings summary ===============================\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'\n    prop = Group((name + Suppress(\"=\") + comma_separated(value)) | oneOf(_CONSTANTS))\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\ntests/integration/test_database_and_exports.py::test_database_export_manifest_and_checksums\n  <CLEANROOM_ENV>/... PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n24 passed, 14 warnings in 9.16s",
    "database_present_before_root_tests": false,
    "database_created_by_root_tests_in_extracted_copy": true,
    "note": "Application tests use tmp_path for explicit DB tests; constructing MainWindow seeds default library at data/database/lab.sqlite3 inside the temporary extracted copy. This is expected app runtime behavior in the isolated copy only; original repository DB was not touched by clean-room runs."

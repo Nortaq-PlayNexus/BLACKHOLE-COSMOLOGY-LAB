@@ -12,12 +12,12 @@
   "v12_1_archive_sha256": "9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc",
   "v12_2_archive_sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0"
  },
- "generated_utc": "2026-12-24T20:30:14Z",
+ "generated_utc": "2026-12-24T20:42:41Z",
  "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip",
- "archive_bytes": 15537122,
- "archive_sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199",
+ "archive_bytes": 15537940,
+ "archive_sha256": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8",
  "file_count": 871,
- "total_payload_bytes": 33440693,
+ "total_payload_bytes": 33443446,
  "payload_relationships": {
   "v12_2_payload_files_byte_identical": 233,
   "v12_2_readme_release_replaced": 1,
@@ -59,8 +59,8 @@
   },
   {
    "path": "README_RELEASE.md",
-   "bytes": 5044,
-   "sha256": "846ea9da05662fe37e34255d2d515ab1799f09461ff03e77f9ac923168094a51"
+   "bytes": 5234,
+   "sha256": "2e1e41b079ee11c5c976aac7cdfb6ef06ec521dced759a26b990a346f9050ff4"
   },
   {
    "path": "app/__init__.py",
@@ -384,8 +384,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/FINAL_ZERO_ISSUE_CHECKLIST.md",
-   "bytes": 2183,
-   "sha256": "311ece92b5f9cdba3406f35aa7673fdf9e2a107ad05bf5f6a80da4c9dc1fb88a"
+   "bytes": 2319,
+   "sha256": "12ffdac1b35997d5ba0e447784441bc11a902a36eaa875a07f53eab92f8d7324"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/MATHEMATICAL_VERIFICATION_REGISTER.json",
@@ -419,13 +419,13 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/README.md",
-   "bytes": 4601,
-   "sha256": "8bdd6125defcd2d557208b90b27ed29ca36249135f1b194dc9617b368c0c6327"
+   "bytes": 4661,
+   "sha256": "11e78ba4f3d881484caf25507afb3dafe117eef9958a58d3884dacb9e16d4ccf"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/REPRODUCIBILITY_REPORT.md",
-   "bytes": 2152,
-   "sha256": "205d465e662191d4e39e34e7ef266524c0a569e9f103de2b2173ef19f383d317"
+   "bytes": 2283,
+   "sha256": "863b4abb66a74ca837b5bb3adb169b56e5df077b6c3f3c8ad6875b665604366a"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/SCIENTIFIC_CLAIMS_AND_LIMITATIONS.json",
@@ -509,8 +509,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_audit_reports.py",
-   "bytes": 35862,
-   "sha256": "c7cf4d578215359d93266fdf940e5bd3e04ad7ae1af4be6a236d02206867a09c"
+   "bytes": 36129,
+   "sha256": "3b0503484a02ba64be508360668c4506dcf1215e0e8046a6688632e53972fb68"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_complete_phase_register.py",
@@ -519,8 +519,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_defect_register.py",
-   "bytes": 30263,
-   "sha256": "365a2b0028df360309c3c940941fab796e94f570337b32bdc431e30ef0a2ca4d"
+   "bytes": 30830,
+   "sha256": "0b8fff2cec390cf7e1d55f68c245ef2effd141e34ed6d0dc01a11483e1769672"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/discover_phase_artifacts.py",
@@ -564,18 +564,18 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/DEFECT_AND_REPAIR_REGISTER.json",
-   "bytes": 29868,
-   "sha256": "cbab07b2e8f6ce4a757626816737c78bd402b4e07755bef0b3c253be33f34b55"
+   "bytes": 30439,
+   "sha256": "0fbeb9009801755f26d2b658a2ce4c3715e02ffcb04b3dbaa2576d906b70f207"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/DEFECT_AND_REPAIR_REGISTER.md",
-   "bytes": 27865,
-   "sha256": "bd3ebbe41e91a6c8a3d810a5b075e27d4961b62229e273ed579d2f8d28219861"
+   "bytes": 28430,
+   "sha256": "10578e42b128a2142a13ebbdd753e1a508170931b47fad6f70a304a49311e7b9"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/FINAL_ZERO_ISSUE_CHECKLIST.json",
-   "bytes": 2778,
-   "sha256": "da24800432d1f782deef0836dcea2398a0c0f4ed73914f82d739d73ecfef1724"
+   "bytes": 2914,
+   "sha256": "4d17af70d42b9107ba4e147467708a77e758a018e64729b7fc3e72d6605e6d43"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/INDEPENDENT_MATH_AUDIT.json",
@@ -594,8 +594,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/REPRODUCIBILITY_REPORT.json",
-   "bytes": 5333,
-   "sha256": "391266fed689ce3f741d7ac0ae589cab9c2ffc8c1cc8656f4b0ee25bf0f6184b"
+   "bytes": 5464,
+   "sha256": "304ea136bab2da8c837027998ba29b558aa886f6d431d05f3db7b7d6bfcb941e"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/TEST_COVERAGE_REGISTER.json",
@@ -609,8 +609,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/validation_summary_v13.json",
-   "bytes": 1652,
-   "sha256": "d49ae2f32ef0ee6dac3811e9800021dcebffc6a58009590f8313645dafe8f422"
+   "bytes": 1651,
+   "sha256": "b31372a738b4ade84ba6e7ebdc81523117065a6c4d6a412886b3a0b868aea89a"
   },
   {
    "path": "research/publication/CORRECTIONS_AND_SUPERSESSION_REGISTER.md",

@@ -29,7 +29,7 @@
   },
   "zero_undocumented_local_path_dependencies": {
    "status": "PASS",
-   "detail": "15 historical scripts and 34 phase files documented (D-010); v13 harness/candidate path-free; historical originals preserved."
+   "detail": "15 historical Python files repository-wide (8 in public historical phase payload) and 33 public historical phase files with local-path text documented (D-010); v13 workspace/harness path-free; historical originals preserved byte-identically as archival content."
   },
   "zero_contradictory_release_metadata": {
    "status": "PASS",
@@ -41,7 +41,7 @@
   },
   "zero_known_defects_falsely_represented_as_resolved": {
    "status": "PASS",
-   "detail": "Defect register 23: 19 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED."
+   "detail": "Defect register 24: 20 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED."
   }
  },
  "defect_counts": {
@@ -61,5 +61,5 @@
   "NOT_COMPLETED": 6,
   "RECONSTRUCTED_AND_VERIFIED": 3
  },
- "clean_room_status": "PASS: candidate clean_room_validation.json 8/8 checks and 5/5 independent rederivations; extraction 871/871 PASS"
+ "clean_room_status": "filled by candidate clean-room validation report"
 }

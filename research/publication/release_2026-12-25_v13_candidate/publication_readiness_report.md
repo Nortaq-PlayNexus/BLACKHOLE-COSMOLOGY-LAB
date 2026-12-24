@@ -6,7 +6,7 @@
 | --- | --- |
 | v12.0.0 candidate | BLOCKED / superseded; preserved unchanged (`2285d997…`) |
 | v12.1.0, v12.2.0 candidates | Superseded; preserved unchanged (`9b2bcaa4…`, `d051bc13…`) |
-| v13.0.0 candidate archive | `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip`, 15,537,122 bytes, SHA-256 `09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199`, 871 files |
+| v13.0.0 candidate archive | `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip`, 15,537,940 bytes, SHA-256 `a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8`, 871 files |
 | Fresh extraction | PASS 871/871; 0 missing/mismatch/extra; SHA256SUMS 871 entries match; no database/caches/corrupt originals |
 | Clean-room validation | PASS: research profile v13 12/12 tests, math 11/11, legacy 6/6; v12.2 12/12; v12.1 6/6 targets & 11/11 tests; app profile root 24/24 incl PySide6 GUI; 35 regenerated JSONs match archived (volatile fields excluded); independent re-derivations PASS |
 | Preservation | PASS: v11, v10, v12.0, v12.1, v12.2 archives/candidates, emergency archive, database (`6e979cc0…`) unchanged |
@@ -40,7 +40,7 @@
 - U-08 inhomogeneous collapse/bounce, black-hole interior, horizons/junctions (open; GAP-13 UNRESOLVED).
 - Independent human mathematical peer review not performed (external requirement).
 - Spin-fluid bounce models are effective homogeneous fluid truncations violating NEC/SEC/WEC/DEC at bounce; Dirac branch bounce is a cusp with distributional curvature, not smooth regular; micro-average 1/8 is a source convention/assumption (baseline alpha=kappa/32 retained by convention; alternatives M2/M3/M4 derived/conditional).
-- 38 historical phase files retain documented local-path text (archival preservation); 51A-51J sub-deliverables not found; Phase 29 report does not exist; PNG byte hashes vary with matplotlib version.
+- 33 historical phase files retain documented local-path text (archival preservation); 51A-51J sub-deliverables not found; Phase 29 report does not exist; PNG byte hashes vary with matplotlib version.
 - Database and generated experiment data excluded by policy; database restored to exact preserved hash after D-024 incident.
 
 ## Conditions before publication

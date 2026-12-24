@@ -7,67 +7,11 @@
   "<backup archive>/BLACKHOLE-COSMOLOGY-LAB (backslash or slash)": "<BACKUP_ARCHIVE>",
   "<backup archive> prefix": "<BACKUP_ARCHIVE>"
  },
- "files_changed_count": 15,
- "total_replacements": 12,
+ "files_changed_count": 1,
+ "total_replacements": 0,
  "files": [
   {
-   "path": "research/full_phase_audit_2026-12-25/baseline/INVENTORY_BEFORE.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/baseline/PHASE_SCRIPT_RUNS_SANDBOX.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/baseline/SOURCE_PHASE_METADATA_2026-12-21.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/baseline/SOURCE_PHASE_REGISTER_2026-12-21.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/baseline/TEST_RUNS_SANDBOX.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/COMPLETE_PHASE_REGISTER.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/PHASE_BY_PHASE_AUDIT.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/PHASE_BY_PHASE_AUDIT.md",
-   "replacements": 7
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/reconstructed/phase49a_primary_evidence.md",
-   "replacements": 1
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/requirements_manifest.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/scripts/baseline_verify.py",
-   "replacements": 1
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/scripts/build_49a_evidence.py",
-   "replacements": 2
-  },
-  {
    "path": "research/full_phase_audit_2026-12-25/validation/INDEPENDENT_MATH_AUDIT.json",
-   "replacements": "json-cleaned"
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/validation/pytest_full_audit.log",
-   "replacements": 1
-  },
-  {
-   "path": "research/full_phase_audit_2026-12-25/validation/REPRODUCIBILITY_REPORT.json",
    "replacements": "json-cleaned"
   }
  ]

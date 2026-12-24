@@ -12,9 +12,9 @@ Defects: {'total_discovered': 24, 'repaired': 20, 'confirmed_limitation': 3, 're
 | zero_missing_declared_dependencies | PASS | Two declared profiles (app requirements.txt; research v12.2 manifest) installed in fresh venvs; app GUI dependency declared. |
 | zero_checksum_manifest_mismatches | PASS | All preserved archives match expected SHA-256; v12.2 candidate 234/234; v13 candidate verified in clean room. |
 | zero_reproducibility_discrepancies | PASS | Numeric artifacts match; only PNG bytes vary with matplotlib version and environment metadata; documented volatile fields. |
-| zero_undocumented_local_path_dependencies | PASS | 15 historical scripts and 34 phase files documented (D-010); v13 harness/candidate path-free; historical originals preserved. |
+| zero_undocumented_local_path_dependencies | PASS | 15 historical Python files repository-wide (8 in public historical phase payload) and 33 public historical phase files with local-path text documented (D-010); v13 workspace/harness path-free; historical originals preserved byte-identically as archival content. |
 | zero_contradictory_release_metadata | PASS | v13 metadata consistent with 104-row register and 49A NOT_COMPLETED; v12.2 error documented D-008. |
 | zero_unrecorded_phase_dependencies | PASS | Dependency edges extracted and verified; defect/supersession register maps corrections to affected phases. |
-| zero_known_defects_falsely_represented_as_resolved | PASS | Defect register 23: 19 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED. |
+| zero_known_defects_falsely_represented_as_resolved | PASS | Defect register 24: 20 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED. |
 
 Scientific completeness: NOT_COMPLETE — open theoretical programmes U-05..U-08 are explicitly NOT_RESOLVED and not counted as engineering defects.

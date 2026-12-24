@@ -17,8 +17,8 @@ The two pin sets are mutually incompatible and are intentionally kept as separat
 
 ## 2. Archive extraction and checksum verification
 
-- Archive: `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip`, **15,537,122 bytes**, SHA-256 `09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199`.
-- `ZipFile.testzip()` = `None`; 871 zip members = 871 manifest files = 871 extracted files; total payload 33,440,693 bytes.
+- Archive: `BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip`, **15,537,940 bytes**, SHA-256 `a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8`.
+- `ZipFile.testzip()` = `None`; 871 zip members = 871 manifest files = 871 extracted files; total payload 33,443,446 bytes.
 - Missing: 0; mismatch: 0; extra: 0; `SHA256SUMS.txt` 871 entries match manifest; archive hash/bytes match manifest.
 - No `__pycache__`, `.pyc`, database, or excluded corrupt Phase 62 originals present in the archive.
 - Payload relationship: 233/234 v12.2 payload files byte-identical (only root `README_RELEASE.md` replaced) + 637 added files (585 root/Phase 1 + v2-v28 sources and 52 v13 workspace files) = 871.
@@ -44,7 +44,7 @@ The two pin sets are mutually incompatible and are intentionally kept as separat
 ## 5. Path hygiene
 
 - v13 workspace files contain **no** local-path strings; scripts have no hardcoded local filesystem path literals.
-- Historical phase originals (v2–v14f, v15–v28, v30–v75) are preserved byte-identically in the payload so archived sha256 manifests and validation receipts remain valid; 38 historical phase files contain documented local-path text (defect D-010), explicitly recorded as archival content and never used as clean-room dependencies.
+- Historical phase originals (v2–v14f, v15–v28, v30–v75) are preserved byte-identically in the payload so archived sha256 manifests and validation receipts remain valid; 33 historical phase files contain documented local-path text (defect D-010), explicitly recorded as archival content and never used as clean-room dependencies.
 - Added v13 workspace files were sanitized (local paths replaced by `<HOME>`, `<REPOSITORY>`, `<TEMPORARY>`, `<BACKUP_ARCHIVE>`); sanitization log in candidate directory. Original repository files are unchanged.
 
 ## 6. Limits and non-claims

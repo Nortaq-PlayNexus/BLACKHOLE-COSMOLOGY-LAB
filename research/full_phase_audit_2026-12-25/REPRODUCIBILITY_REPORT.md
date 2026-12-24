@@ -22,4 +22,4 @@ Baseline: branch `research/v13-full-phase-audit-2026-12-25` head `ed84a5caa1a43b
 - v12.1 tests are archive-layout tests (fail in repo tree because archive history absent/db present); extracted archive clean-room passes 11/11.
 - Root app requirements and research dependency pins differ; two declared clean-room profiles used (app requirements.txt; research v12.2 manifest).
 
-Local path dependencies: {'historical_python_files': 15, 'historical_phase_files': 34, 'clean_v13_harness_local_paths': 0, 'policy': 'originals preserved; v13 harness and candidate added files sanitized; documented in D-010'}
+Local path dependencies: {'historical_python_files': 15, 'historical_phase_files_in_public_payload': 33, 'clean_v13_harness_local_paths': 0, 'policy': 'historical originals preserved byte-identically (including documented local-path text as archival content); v13 workspace/harness path-free and v13 workspace payload files sanitized; documented in D-010'}

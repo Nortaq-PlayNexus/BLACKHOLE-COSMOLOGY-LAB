@@ -113,14 +113,14 @@ Counts: discovered 24, repaired 20, confirmed limitations 3, resolved policy 1, 
 ## D-010 - Local absolute paths embedded in historical scripts/artifacts/docs
 
 - **Phases:** 7, 8, 9, 10, 11, 12, 13, 14, 14D, 14E, 14F, 16, 25, 26, 28, 30, 61, 73, 74
-- **Original defect:** 15 research Python files and 34 historical phase text/artifact files contain absolute local paths (<HOME>/...).
-- **Evidence:** CODE_AND_TEST_SCAN.json python_files_with_local_abs_path; PHASE_ARTIFACT_VALIDATION.json local_path_phase_files.
+- **Original defect:** 15 research Python files repository-wide (8 in the public historical phase payload) and 33 historical phase text/artifact files in the public payload contain absolute local paths (<HOME>/...).
+- **Evidence:** CODE_AND_TEST_SCAN.json python_files_with_local_abs_path; PHASE_ARTIFACT_VALIDATION.json local_path_phase_files (33 clean-room public-payload files).
 - **Root cause:** Local development environment paths captured in early reports and runners.
-- **Correction:** Original repository files preserved; v13 audit/docs/harness contain no local paths; public candidate payload will use sanitized copies for added historical phase files and records sanitization; clean-room validation uses only reconstructed/v12.1/v12.2 path-free scripts.
-- **Files affected:** research/full_phase_audit_2026-12-25/validation/PHASE_ARTIFACT_VALIDATION.json; research/publication/release_2026-12-25_v13_candidate/ (sanitized public payload)
-- **Verification:** Path scan of v13 workspace + clean-room extraction; candidate manifest verification.
+- **Correction:** Original repository files and historical phase originals preserved unchanged and copied byte-identically into the public payload (including documented local-path text as archival content) so archived sha256 manifests remain valid; v13 audit/workspace/docs/harness are path-free and v13 workspace payload files are sanitized; clean-room validation uses only reconstructed/v12.1/v12.2 path-free scripts and never depends on historical local paths.
+- **Files affected:** research/full_phase_audit_2026-12-25/validation/PHASE_ARTIFACT_VALIDATION.json; research/full_phase_audit_2026-12-25/validation/DEFECT_AND_REPAIR_REGISTER.json; research/publication/release_2026-12-25_v13_candidate/sanitization_log.json
+- **Verification:** Path scan of v13 workspace + clean-room extraction (v13 workspace 0 hits; 33 historical payload files with documented local-path text accepted as archival content); candidate manifest verification.
 - **Status:** REPAIRED
-- **Remaining limitation:** Historical originals retain local paths by archival-preservation policy; documented in register.
+- **Remaining limitation:** Historical originals and byte-identical historical payload copies retain local paths by archival-preservation policy; documented in D-010 and never used as clean-room dependencies.
 
 ## D-011 - Rerun changes media/environment artifact hashes (PNG/software environment) and Phase 7 runner overwrites artifacts
 

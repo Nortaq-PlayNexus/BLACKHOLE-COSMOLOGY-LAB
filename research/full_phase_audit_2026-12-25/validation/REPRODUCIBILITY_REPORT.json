@@ -96,8 +96,8 @@
  ],
  "local_path_dependencies": {
   "historical_python_files": 15,
-  "historical_phase_files": 34,
+  "historical_phase_files_in_public_payload": 33,
   "clean_v13_harness_local_paths": 0,
-  "policy": "originals preserved; v13 harness and candidate added files sanitized; documented in D-010"
+  "policy": "historical originals preserved byte-identically (including documented local-path text as archival content); v13 workspace/harness path-free and v13 workspace payload files sanitized; documented in D-010"
  }
 }

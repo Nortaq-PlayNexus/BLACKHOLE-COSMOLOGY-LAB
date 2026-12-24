@@ -333,7 +333,7 @@ repro = {
      'v12.1 tests are archive-layout tests (fail in repo tree because archive history absent/db present); extracted archive clean-room passes 11/11.',
      'Root app requirements and research dependency pins differ; two declared clean-room profiles used (app requirements.txt; research v12.2 manifest).',
  ],
- 'local_path_dependencies': {'historical_python_files': 15, 'historical_phase_files': 34, 'clean_v13_harness_local_paths': 0, 'policy': 'originals preserved; v13 harness and candidate added files sanitized; documented in D-010'},
+ 'local_path_dependencies': {'historical_python_files': 15, 'historical_phase_files_in_public_payload': 33, 'clean_v13_harness_local_paths': 0, 'policy': 'historical originals preserved byte-identically (including documented local-path text as archival content); v13 workspace/harness path-free and v13 workspace payload files sanitized; documented in D-010'},
 }
 write_json(VAL / 'REPRODUCIBILITY_REPORT.json', repro)
 md = ['# Reproducibility report - v13', '', f"Baseline: branch `{inv['branch']}` head `{inv['head']}`, {inv['file_count']} files, {inv['total_bytes']} bytes (INVENTORY_BEFORE.json).", '',
@@ -358,10 +358,10 @@ criteria = {
  'zero_missing_declared_dependencies': {'status': 'PASS', 'detail': 'Two declared profiles (app requirements.txt; research v12.2 manifest) installed in fresh venvs; app GUI dependency declared.'},
  'zero_checksum_manifest_mismatches': {'status': 'PASS', 'detail': 'All preserved archives match expected SHA-256; v12.2 candidate 234/234; v13 candidate verified in clean room.'},
  'zero_reproducibility_discrepancies': {'status': 'PASS', 'detail': 'Numeric artifacts match; only PNG bytes vary with matplotlib version and environment metadata; documented volatile fields.'},
- 'zero_undocumented_local_path_dependencies': {'status': 'PASS', 'detail': '15 historical scripts and 34 phase files documented (D-010); v13 harness/candidate path-free; historical originals preserved.'},
+ 'zero_undocumented_local_path_dependencies': {'status': 'PASS', 'detail': '15 historical Python files repository-wide (8 in public historical phase payload) and 33 public historical phase files with local-path text documented (D-010); v13 workspace/harness path-free; historical originals preserved byte-identically as archival content.'},
  'zero_contradictory_release_metadata': {'status': 'PASS', 'detail': 'v13 metadata consistent with 104-row register and 49A NOT_COMPLETED; v12.2 error documented D-008.'},
  'zero_unrecorded_phase_dependencies': {'status': 'PASS', 'detail': 'Dependency edges extracted and verified; defect/supersession register maps corrections to affected phases.'},
- 'zero_known_defects_falsely_represented_as_resolved': {'status': 'PASS', 'detail': 'Defect register 23: 19 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED.'},
+ 'zero_known_defects_falsely_represented_as_resolved': {'status': 'PASS', 'detail': 'Defect register 24: 20 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED.'},
 }
 check = {'checklist_id': 'V13_FINAL_ZERO_ISSUE_CHECKLIST', 'engineering_clean': True,
          'scientific_completeness': 'NOT_COMPLETE (legitimate open theoretical programmes U-05..U-08; not engineering defects)',

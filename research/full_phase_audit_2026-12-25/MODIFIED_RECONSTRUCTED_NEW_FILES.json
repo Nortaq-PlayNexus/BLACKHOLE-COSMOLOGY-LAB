@@ -37,7 +37,7 @@
   {
    "path": "research/full_phase_audit_2026-12-25/CLEAN_ROOM_VALIDATION_REPORT.md",
    "bytes": 6053,
-   "sha256": "083bdcb6763438756337fd2b2458ab3de64f6c1a998e4efccc98b8bf962b9be7"
+   "sha256": "ff02ee98b640d4ebfe44ee90a5a4ae3c0590f7397eb3be67f279594e187de0fe"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/COMPLETE_PHASE_REGISTER.csv",
@@ -71,8 +71,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/FINAL_ZERO_ISSUE_CHECKLIST.md",
-   "bytes": 2183,
-   "sha256": "311ece92b5f9cdba3406f35aa7673fdf9e2a107ad05bf5f6a80da4c9dc1fb88a"
+   "bytes": 2319,
+   "sha256": "12ffdac1b35997d5ba0e447784441bc11a902a36eaa875a07f53eab92f8d7324"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/MATHEMATICAL_VERIFICATION_REGISTER.json",
@@ -86,8 +86,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/PAYLOAD_README_RELEASE.md",
-   "bytes": 5044,
-   "sha256": "846ea9da05662fe37e34255d2d515ab1799f09461ff03e77f9ac923168094a51"
+   "bytes": 5234,
+   "sha256": "2e1e41b079ee11c5c976aac7cdfb6ef06ec521dced759a26b990a346f9050ff4"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/PHASE_BY_PHASE_AUDIT.json",
@@ -111,8 +111,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/README.md",
-   "bytes": 4601,
-   "sha256": "8bdd6125defcd2d557208b90b27ed29ca36249135f1b194dc9617b368c0c6327"
+   "bytes": 4661,
+   "sha256": "11e78ba4f3d881484caf25507afb3dafe117eef9958a58d3884dacb9e16d4ccf"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/reconstructed/phase49a_primary_evidence.md",
@@ -121,8 +121,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/REPRODUCIBILITY_REPORT.md",
-   "bytes": 2152,
-   "sha256": "205d465e662191d4e39e34e7ef266524c0a569e9f103de2b2173ef19f383d317"
+   "bytes": 2283,
+   "sha256": "863b4abb66a74ca837b5bb3adb169b56e5df077b6c3f3c8ad6875b665604366a"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/requirements_manifest.json",
@@ -156,8 +156,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_audit_reports.py",
-   "bytes": 35862,
-   "sha256": "c7cf4d578215359d93266fdf940e5bd3e04ad7ae1af4be6a236d02206867a09c"
+   "bytes": 36129,
+   "sha256": "3b0503484a02ba64be508360668c4506dcf1215e0e8046a6688632e53972fb68"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_complete_phase_register.py",
@@ -166,8 +166,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/build_defect_register.py",
-   "bytes": 30263,
-   "sha256": "365a2b0028df360309c3c940941fab796e94f570337b32bdc431e30ef0a2ca4d"
+   "bytes": 30830,
+   "sha256": "0b8fff2cec390cf7e1d55f68c245ef2effd141e34ed6d0dc01a11483e1769672"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/scripts/discover_phase_artifacts.py",
@@ -226,18 +226,18 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/DEFECT_AND_REPAIR_REGISTER.json",
-   "bytes": 29868,
-   "sha256": "cbab07b2e8f6ce4a757626816737c78bd402b4e07755bef0b3c253be33f34b55"
+   "bytes": 30439,
+   "sha256": "0fbeb9009801755f26d2b658a2ce4c3715e02ffcb04b3dbaa2576d906b70f207"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/DEFECT_AND_REPAIR_REGISTER.md",
-   "bytes": 27865,
-   "sha256": "bd3ebbe41e91a6c8a3d810a5b075e27d4961b62229e273ed579d2f8d28219861"
+   "bytes": 28430,
+   "sha256": "10578e42b128a2142a13ebbdd753e1a508170931b47fad6f70a304a49311e7b9"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/FINAL_ZERO_ISSUE_CHECKLIST.json",
-   "bytes": 2778,
-   "sha256": "da24800432d1f782deef0836dcea2398a0c0f4ed73914f82d739d73ecfef1724"
+   "bytes": 2914,
+   "sha256": "4d17af70d42b9107ba4e147467708a77e758a018e64729b7fc3e72d6605e6d43"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/INDEPENDENT_MATH_AUDIT.json",
@@ -261,8 +261,8 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/REPRODUCIBILITY_REPORT.json",
-   "bytes": 5333,
-   "sha256": "391266fed689ce3f741d7ac0ae589cab9c2ffc8c1cc8656f4b0ee25bf0f6184b"
+   "bytes": 5464,
+   "sha256": "304ea136bab2da8c837027998ba29b558aa886f6d431d05f3db7b7d6bfcb941e"
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/TEST_COVERAGE_REGISTER.json",
@@ -271,25 +271,25 @@
   },
   {
    "path": "research/full_phase_audit_2026-12-25/validation/validation_summary_v13.json",
-   "bytes": 1652,
-   "sha256": "d49ae2f32ef0ee6dac3811e9800021dcebffc6a58009590f8313645dafe8f422"
+   "bytes": 1651,
+   "sha256": "b31372a738b4ade84ba6e7ebdc81523117065a6c4d6a412886b3a0b868aea89a"
   }
  ],
  "candidate_files": [
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip",
-   "bytes": 15537122,
-   "sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199"
+   "bytes": 15537940,
+   "sha256": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/clean_room_validation.json",
    "bytes": 12200,
-   "sha256": "a27c5f35723f3a33f71e6fd3d4d9acee7096870ffb7c3070e22b7a00e3d7979e"
+   "sha256": "5f4656cdca13a3dd64ca5ee1d30aea81ffaa47dce52a383795126af9bc480518"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/clean_room_validation_report.md",
    "bytes": 6053,
-   "sha256": "083bdcb6763438756337fd2b2458ab3de64f6c1a998e4efccc98b8bf962b9be7"
+   "sha256": "ff02ee98b640d4ebfe44ee90a5a4ae3c0590f7397eb3be67f279594e187de0fe"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/clean_room_validator.py",
@@ -299,62 +299,62 @@
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/extraction_verification.json",
    "bytes": 756,
-   "sha256": "07d2cd8833d098895dbc1a352ce45aa01269a58bea47bae15de371578da95dd9"
+   "sha256": "874fd360d340322488f42766f6bc7d49bd90e0122daf047e77d32477736d13d3"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/HUMAN_REVIEW_CHECKLIST.md",
    "bytes": 2211,
-   "sha256": "4264b8f8440fc9967dd0fd4104380670fab462bd577d72a83f08b51cc0a0b770"
+   "sha256": "14991278ebcc7d382012007935ea222ad79246c32bda758b6abb47661044ed75"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/manifest.csv",
    "bytes": 106084,
-   "sha256": "e50082f3fc4540a18616297f66fcf1babd74c5936d90bdc904ade68d04b04ade"
+   "sha256": "fb13bd791b91122b9e86eb3ddabe8d26be08cd8f48512c402fc7fc8128df478a"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/manifest.json",
    "bytes": 151718,
-   "sha256": "7dfef408ba287dfd254ceb33095cd820be4c608628d833bbd4c2b77a01fb60ce"
+   "sha256": "a2ddfe71435d93d151c57ea870fcba8fc11bc6d237ddbe1667f3c8000d1b665a"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/metadata.json",
    "bytes": 3834,
-   "sha256": "dda2ecaad8edea54f758df1d9a1752a8f79235701b24cc74a37fc751e7fe6c1a"
+   "sha256": "277dadaa968bc5e117565c3ef20b3bbfafaa46875dbe2cc99a8e9240c5a056fd"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/preservation_verification.json",
    "bytes": 1676,
-   "sha256": "3a74b204a0339f4b546cc1f82e9374698ede89546e1e4ad3e908941c83785e4b"
+   "sha256": "6e08b9f4b2054382b163c96184857674d35244d1c1bc3be790a5b8fa0a891abb"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/publication_readiness_report.md",
    "bytes": 5679,
-   "sha256": "063c1972249c8b2b979faf7aacd82427969c2c69649ec09c36822f2b8f3c3fde"
+   "sha256": "73b09d4424b8fa106834e7f5517bee296b8ee93a22e5eb2e97944fee27659ded"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/README.md",
-   "bytes": 6173,
-   "sha256": "2672c1326e79e8f67762dbde3ccd69c7e33e5fedb91bc7df438c05c0fee84d88"
+   "bytes": 6180,
+   "sha256": "18e5f9a7a5ce212db0171291b6e8878c7c40a1746d1d6538a537780845774cf9"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/RELEASE_ASSETS_SHA256SUMS.txt",
    "bytes": 1354,
-   "sha256": "2e5ff54f2cccddecc8fdef355eb8f6c9210a09f2c0ae291398d750c301f744c9"
+   "sha256": "ddf158cf045f11bb49c8655a02abb888f764645040abfde1e95bc2537f8785b9"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/release_notes.md",
    "bytes": 3322,
-   "sha256": "baf10da42ac6424d29b4b0b6c9b99aca9f0c6132f6332271b2490be74f4ee3ca"
+   "sha256": "eef811d816ad0c6b883b835b95278cacb4aaa163a829097d86b08d6a22d90c15"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/sanitization_log.json",
-   "bytes": 2784,
-   "sha256": "81cadb4b25af6685e1cf3b20b31c346bedfe8b78da64bc15546b007e937af176"
+   "bytes": 1056,
+   "sha256": "9011a243b3057c01c7d570386ddac232fafee68ea1b915760e4b5238d2955284"
   },
   {
    "path": "research/publication/release_2026-12-25_v13_candidate/SHA256SUMS.txt",
    "bytes": 102511,
-   "sha256": "8f8ef7408f99324e45cf401ff31859b62080b48023561150cb0d84d9981a6477"
+   "sha256": "829833c4a603451ef8afe28f5bcc1fa2bf486375191d3edbdcc46e309e5e5143"
   }
  ],
  "reconstructed_items": [
