@@ -1,0 +1,311 @@
+{
+ "experiment": "U05A_HOLST_TORSION_ELIMINATION",
+ "generated_utc": "2026-12-24T21:13:42Z",
+ "conventions": {
+  "metric": "+---",
+  "epsilon_upper_0123": 1,
+  "epsilon_lower_0123": -1,
+  "torsion_definition": "T^rho_{mu nu}=Gamma^rho_{mu nu}-Gamma^rho_{nu mu}",
+  "contortion_definition": "K_{lambda mu nu}=1/2(T_{lambda mu nu}-T_{mu nu lambda}+T_{nu lambda mu})",
+  "curvature_definition": "R^rho_{sigma mu nu}=d_mu Gamma^rho_{nu sigma}-d_nu Gamma^rho_{mu sigma}+Gamma^rho_{mu lambda}Gamma^lambda_{nu sigma}-Gamma^rho_{nu lambda}Gamma^lambda_{mu sigma}",
+  "gravitational_density": "(1/kappa16)[-R(Gamma)+1/(2 beta) eps^{mu nu rho sigma}R_{mu nu rho sigma}(Gamma)]",
+  "kappa16": "16*pi*G = 2*kappa_project",
+  "weyssenhoff_channel": "alpha_Sigma*Sigma^{ij}*K_{i 0 j}, U^0=1, Sigma^{mu 0}=0",
+  "dirac_channel": "eta*S_mu*J^mu, S^sigma=eps^{sigma mu alpha beta}T_{mu alpha beta}, eta=1/8"
+ },
+ "source_sample": {
+  "sigma_sq": 20.109497273485083,
+  "J_sq": -2.37668760486451,
+  "eps_J_sigma_U_upper_orientation": 2.764250365253408,
+  "sigma_nonzero_components": [
+   [
+    1,
+    2,
+    -2.666464187696548
+   ],
+   [
+    1,
+    3,
+    -0.8482617211256693
+   ],
+   [
+    2,
+    3,
+    1.4917001793079088
+   ]
+  ],
+  "J_components": [
+   -0.3405854578866032,
+   1.0432717761716521,
+   0.20492626601320907,
+   1.167165491920433
+  ]
+ },
+ "operator_checks": {
+  "torsion_components": 24,
+  "MR_symmetric": true,
+  "ME_symmetric": true,
+  "MR_quadratic_reproduction_error": 5.551115123125783e-16,
+  "ME_quadratic_reproduction_error": 0.0,
+  "MR_rank": 24,
+  "ME_rank": 24,
+  "sigma_source_norm": 5.4921986408202335,
+  "current_source_norm": 5.595016904116195,
+  "swapped_K_ij0_channel_norm": 3.1709223637204587
+ },
+ "trials": [
+  {
+   "beta": 0.25,
+   "theta": 0.058823529411764705,
+   "operator_condition_number": 1.435949734137652,
+   "spin_coefficient": 0.29572790108066305,
+   "spin_expected": 0.295727901080663,
+   "dirac_coefficient": -0.8388309193639445,
+   "dirac_expected": -0.8388309193639446,
+   "cross_coefficient": -0.16260296266196517,
+   "cross_expected": -0.16260296266196517,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0000000000000002,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999999,
+    "cross_over_minus_theta_eps_J_sigma_U": 1.0
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": 7.871894778439298e-20,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": 0.5,
+   "theta": 0.2,
+   "operator_condition_number": 1.9325485849042454,
+   "spin_coefficient": 1.005474863674254,
+   "spin_expected": 1.005474863674254,
+   "dirac_coefficient": -2.852025125837412,
+   "dirac_expected": -2.8520251258374123,
+   "cross_coefficient": -0.5528500730506816,
+   "cross_expected": -0.5528500730506817,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999999,
+    "cross_over_minus_theta_eps_J_sigma_U": 0.9999999999999998
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": 9.644732091245926e-19,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": 1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.7630857945186604,
+   "spin_coefficient": 2.5136871591856353,
+   "spin_expected": 2.5136871591856353,
+   "dirac_coefficient": -7.130062814593529,
+   "dirac_expected": -7.13006281459353,
+   "cross_coefficient": -1.3821251826267043,
+   "cross_expected": -1.382125182626704,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999999,
+    "cross_over_minus_theta_eps_J_sigma_U": 1.0000000000000002
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": -4.7846755382589536e-20,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": 2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403524,
+   "spin_coefficient": 4.021899454697016,
+   "spin_expected": 4.021899454697016,
+   "dirac_coefficient": -11.408100503349646,
+   "dirac_expected": -11.40810050334965,
+   "cross_coefficient": -2.2114002922027263,
+   "cross_expected": -2.2114002922027267,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999997,
+    "cross_over_minus_theta_eps_J_sigma_U": 0.9999999999999998
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": 2.9603699355191227e-16,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": 10.0,
+   "theta": 0.9900990099009901,
+   "operator_condition_number": 3.9762281491066025,
+   "spin_coefficient": 4.97759833502106,
+   "spin_expected": 4.97759833502106,
+   "dirac_coefficient": -14.118936266521843,
+   "dirac_expected": -14.11893626652184,
+   "cross_coefficient": -2.7368815497558496,
+   "cross_expected": -2.7368815497558496,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 1.0000000000000002,
+    "cross_over_minus_theta_eps_J_sigma_U": 1.0
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": -2.1323099930665653e-16,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": -1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.76308579451866,
+   "spin_coefficient": 2.5136871591856353,
+   "spin_expected": 2.5136871591856353,
+   "dirac_coefficient": -7.130062814593529,
+   "dirac_expected": -7.13006281459353,
+   "cross_coefficient": -1.3821251826267043,
+   "cross_expected": -1.382125182626704,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999999,
+    "cross_over_minus_theta_eps_J_sigma_U": 1.0000000000000002
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": -4.7846755382589536e-20,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": -2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403533,
+   "spin_coefficient": 4.021899454697016,
+   "spin_expected": 4.021899454697016,
+   "dirac_coefficient": -11.408100503349646,
+   "dirac_expected": -11.40810050334965,
+   "cross_coefficient": -2.2114002922027263,
+   "cross_expected": -2.2114002922027267,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999997,
+    "cross_over_minus_theta_eps_J_sigma_U": 0.9999999999999998
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": 2.9603699355191227e-16,
+   "swapped_K_ij0_channel_is_null": true
+  },
+  {
+   "beta": 1000000.0,
+   "theta": 0.999999999999,
+   "operator_condition_number": 3.999999999997601,
+   "spin_coefficient": 5.027374318366244,
+   "spin_expected": 5.027374318366244,
+   "dirac_coefficient": -14.260125629172794,
+   "dirac_expected": -14.260125629172801,
+   "cross_coefficient": -2.764250365250644,
+   "cross_expected": -2.764250365250644,
+   "ratios": {
+    "spin_over_theta_quarter_sigma_sq": 1.0,
+    "dirac_over_theta_6_eta_sq_J_sq_unit": 0.9999999999999996,
+    "cross_over_minus_theta_eps_J_sigma_U": 1.0
+   },
+   "all_ratios_within_1e-9": true,
+   "swapped_K_ij0_channel_effective_coefficient": 7.812299679368831e-16,
+   "swapped_K_ij0_channel_is_null": true
+  }
+ ],
+ "limits": {
+  "minimal_EC": {
+   "beta": 1000000000000.0,
+   "theta": 1.0,
+   "spin_coefficient": 5.027374318371271,
+   "dirac_coefficient": -14.260125629187058,
+   "cross_coefficient": -2.7642503652534085
+  },
+  "strong_Holst_limit": {
+   "beta": 1e-08,
+   "theta": 1.0000000000000001e-16,
+   "spin_coefficient": 5.02737431837127e-16,
+   "dirac_coefficient": -1.426012562918706e-15,
+   "cross_coefficient": -2.7642503652534075e-16
+  }
+ },
+ "bounce_scaling": {
+  "formula": "a_b(beta) = a_b(minimal EC) * sqrt(theta), theta = beta^2/(1+beta^2)",
+  "reference_a_b_minimal": 0.2,
+  "rows": [
+   {
+    "beta": 0.25,
+    "theta": 0.058823529411764705,
+    "a_b": 0.048507125007266595,
+    "a_b_over_minimal": 0.24253562503633297
+   },
+   {
+    "beta": 0.5,
+    "theta": 0.2,
+    "a_b": 0.08944271909999159,
+    "a_b_over_minimal": 0.4472135954999579
+   },
+   {
+    "beta": 1.0,
+    "theta": 0.5,
+    "a_b": 0.14142135623730953,
+    "a_b_over_minimal": 0.7071067811865476
+   },
+   {
+    "beta": 2.0,
+    "theta": 0.8,
+    "a_b": 0.17888543819998318,
+    "a_b_over_minimal": 0.8944271909999159
+   },
+   {
+    "beta": 10.0,
+    "theta": 0.9900990099009901,
+    "a_b": 0.19900743804199783,
+    "a_b_over_minimal": 0.9950371902099892
+   },
+   {
+    "beta": -1.0,
+    "theta": 0.5,
+    "a_b": 0.14142135623730953,
+    "a_b_over_minimal": 0.7071067811865476
+   },
+   {
+    "beta": -2.0,
+    "theta": 0.8,
+    "a_b": 0.17888543819998318,
+    "a_b_over_minimal": 0.8944271909999159
+   },
+   {
+    "beta": 1000000.0,
+    "theta": 0.999999999999,
+    "a_b": 0.1999999999999,
+    "a_b_over_minimal": 0.9999999999995
+   }
+  ]
+ },
+ "project_mapping": {
+  "kappa_project_equals_8piG": true,
+  "kappa16_equals_2_kappa_project": true,
+  "weyssenhoff_coupling_alpha_sigma_for_minimal_EC_match": 0.5,
+  "spin_invariant_s_sq_equals_half_sigma_sq": true,
+  "minimal_EC_q_equals_kappa_project_over_4_s_sq": true,
+  "holst_q_of_beta_equals_theta_times_minimal_q": true,
+  "baseline_alpha0_equals_kappa_project_hbar_c_sq_over_32": true,
+  "holst_baseline_alpha_of_beta_equals_theta_alpha0": true,
+  "dirac_eta": 0.125,
+  "dirac_action_term_coefficient": "kappa16 * theta * 6 * eta^2 * J_mu J^mu = kappa_project * theta * (3/16) * J_mu J^mu",
+  "dirac_qD_of_beta_equals_theta_qD_infinity_under_project_source_normalization": true,
+  "note": "The overall theta suppression of the Dirac operator is exact at action level. Mapping it to the project's q_D = 9*kappa/16*(hbar*c*n_f)^2 also uses the project's source-model current averaging convention; that step is conditional."
+ },
+ "limitations": [
+  "Constant torsion on a Minkowski background is used; this is equivalent to algebraic torsion elimination on a fixed metric, not a complete curved-spacetime proof with boundaries.",
+  "The Weyssenhoff fluid is represented by the standard phenomenological spin-contortion coupling; a first-principles fluid action is not derived.",
+  "The spin-fluid coupling alpha_Sigma=1/2 is fixed by matching the project's minimal Einstein-Cartan q=kappa*s^2/4 term, not by a new microscopic derivation.",
+  "The Barbero-Immirzi parameter beta is left free; no quantum-gravity or observational determination of beta is made.",
+  "The project's baseline micro-average 1/8 remains a convention/assumption; Holst suppression multiplies it by theta independently of that convention.",
+  "No complete Noether identity, derivative-stress b_(mu alpha beta), canonical-to-metric bridge, boundary term or inhomogeneous solution is claimed.",
+  "U-05 remains PARTIAL/NOT_RESOLVED overall; only the Holst-action torsion-elimination map (U-05a) is addressed here."
+ ],
+ "summary": {
+  "status": "PASS",
+  "trial_count": 8,
+  "tolerance": 1e-09,
+  "closed_form": "L_eff = kappa16*theta*[(alpha_Sigma^2/4)*Sigma_{mu nu}Sigma^{mu nu} - alpha_Sigma*eta*eps^{mu nu rho sigma}J_mu*Sigma_{nu rho}*U_sigma + 6*eta^2*J_mu J^mu] in the orientation of this script",
+  "closed_form_note": "The spin and Dirac terms are positive multiples of Sigma^2 and J^2 respectively; J^2 is negative for a purely spatial axial current in (+---), so the Dirac contribution is negative. The cross-term orientation sign is fixed by eps^{0123}=+1; its magnitude and theta scaling are independent of that choice. All coefficients share the same factor theta=beta^2/(1+beta^2).",
+  "all_swapped_channels_null": true
+ }
+}
