@@ -1,0 +1,21 @@
+{
+ "verification_id": "RELEASE_V13_CANDIDATE_INDEPENDENT_EXTRACTION",
+ "generated_utc": "2026-12-24T20:30:29Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip",
+ "archive_sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199",
+ "archive_bytes": 15537122,
+ "testzip_bad_member": null,
+ "manifest_file_count": 871,
+ "zip_member_count": 871,
+ "extracted_file_count": 871,
+ "total_payload_bytes": 33440693,
+ "missing": [],
+ "mismatch": [],
+ "extra": [],
+ "sha256sums_entries": 871,
+ "sha256sums_match_manifest": true,
+ "forbidden_files_present": [],
+ "excluded_corrupt_originals_present": [],
+ "extraction_directory": "fresh temporary directory (independent of repository and payload staging)",
+ "result": "PASS"
+}

@@ -1,0 +1,103 @@
+{
+ "report_id": "V13_REPRODUCIBILITY_REPORT",
+ "baseline_branch": "research/v13-full-phase-audit-2026-12-25",
+ "baseline_head": "ed84a5caa1a43b48f40294c1839ffb0801cba261",
+ "baseline_file_count": 1631,
+ "baseline_total_bytes": 113913479,
+ "preserved_archives": {
+  "v10_v15_v28": {
+   "path": "research/zenodo_v10_release_candidate/BLACKHOLE-COSMOLOGY-LAB-research-v15-v28.zip",
+   "exists": true,
+   "bytes": 773910,
+   "sha256": "ba99212f01d8cdc187e4a2e88f6fdd2767c807587612c7678aeb45de08ea366c",
+   "expected_sha256": "ba99212f01d8cdc187e4a2e88f6fdd2767c807587612c7678aeb45de08ea366c",
+   "matches_expected": true
+  },
+  "v11_v30_v75": {
+   "path": "research/publication/release_2026-12-25_v11/BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediated.zip",
+   "exists": true,
+   "bytes": 1516464,
+   "sha256": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
+   "expected_sha256": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
+   "matches_expected": true
+  },
+  "v12_0_candidate": {
+   "path": "research/publication/release_2026-12-25_v12_candidate/BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation2.zip",
+   "exists": true,
+   "bytes": 1599365,
+   "sha256": "2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb",
+   "expected_sha256": "2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb",
+   "matches_expected": true
+  },
+  "v12_1_candidate": {
+   "path": "research/publication/release_2026-12-25_v12_1_candidate/BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-1.zip",
+   "exists": true,
+   "bytes": 2333776,
+   "sha256": "9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc",
+   "expected_sha256": "9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc",
+   "matches_expected": true
+  },
+  "v12_2_candidate": {
+   "path": "research/publication/release_2026-12-25_v12_2_candidate/BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-2.zip",
+   "exists": true,
+   "bytes": 2455252,
+   "sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+   "expected_sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+   "matches_expected": true
+  },
+  "v9_candidate_zip": {
+   "path": "research/zenodo_release_v9_candidate/payload/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10.zip",
+   "exists": false
+  },
+  "zenodo_full_v2_v10": {
+   "path": "research/zenodo/BLACKHOLE-COSMOLOGY-LAB-research-v2-v10.zip",
+   "exists": true,
+   "bytes": 7425127,
+   "sha256": "69665d616c064c3c517034b0aeb667bee6b52591bbd0787bf4036e7f417ac003",
+   "expected_sha256": null,
+   "matches_expected": null
+  }
+ },
+ "preservation": {
+  "emergency_archive": {
+   "path": "<HOME>\\PRESERVATION_BLACKHOLE-COSMOLOGY-LAB_2026-12-24T155047Z\\BLACKHOLE-COSMOLOGY-LAB_working_tree_2026-12-24T155047Z.zip",
+   "exists": true,
+   "bytes": 427391338,
+   "sha256": "e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471",
+   "expected": "e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471",
+   "matches_expected": true
+  },
+  "database": {
+   "path": "data/database/lab.sqlite3",
+   "exists": true,
+   "bytes": 155648,
+   "sha256": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
+   "expected": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
+   "matches_expected": true
+  }
+ },
+ "test_execution": {
+  "root_sandbox": "24 passed",
+  "phase_tests_sandbox": "all pass (v3 4, v4 14, v5 20, v6 5, v7 5, v8 5, v9 9, v10 10, v11 5, v12 5, v13 5, v14c 5, v14d 11, v15 5); v12_2 12 pass; v12_1 archive-only 11 pass in extracted clean room (repo-tree 2 expected failures explained)"
+ },
+ "script_execution": {
+  "research_python_files_scanned": 196,
+  "phase_scripts_executed_sandbox": 56,
+  "exit0": 40,
+  "nonzero_explained": "library modules relative import / CLI args (v4 integrator, v5 initial_data, v6 scripts with required args); legacy validation runners with local temp/git dependence replaced by reconstructed clean validator 6/6 PASS; Phase 13 external Zenodo/git checks N/A"
+ },
+ "reproducibility_findings": [
+  "v4 run_experiments numeric outputs identical; only v4_background_comparison.png hash and manifest entry differ because matplotlib version (3.10.1 vs 3.11.2) changes PNG bytes.",
+  "v5 experiment_results numeric arrays identical; only PNG SHA entries in experiment_results/sha manifest differ for same reason.",
+  "v6 software_environment.json package pins differ under current global env; normalized env field considered volatile; equation_inventory/experiment results unchanged.",
+  "v7 historical runner overwrote artifacts with FAIL in sandbox because local temp baseline missing; reconstructed validator uses repo-local archived baseline and writes nothing; 10/10 manifest + 14/14 zenodo hashes PASS.",
+  "v12.1 tests are archive-layout tests (fail in repo tree because archive history absent/db present); extracted archive clean-room passes 11/11.",
+  "Root app requirements and research dependency pins differ; two declared clean-room profiles used (app requirements.txt; research v12.2 manifest)."
+ ],
+ "local_path_dependencies": {
+  "historical_python_files": 15,
+  "historical_phase_files": 34,
+  "clean_v13_harness_local_paths": 0,
+  "policy": "originals preserved; v13 harness and candidate added files sanitized; documented in D-010"
+ }
+}

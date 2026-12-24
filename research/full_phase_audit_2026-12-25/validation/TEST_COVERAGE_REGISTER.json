@@ -1,0 +1,1872 @@
+{
+ "register_id": "V13_TEST_COVERAGE_REGISTER",
+ "root_test_suite": {
+  "test_files": 11,
+  "tests_passed_app_env": 24,
+  "tests_passed_research_env_without_gui": 23,
+  "gui_test": "test_pyside6_window_constructs_offscreen requires declared PySide6/matplotlib/pyqtgraph in app environment profile"
+ },
+ "phase_test_runs": {
+  "root_tests": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 24,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v3": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v4": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 14,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v5": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 20,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v6": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v7": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v8": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v9": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 9,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v10": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 10,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v11": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v12": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v13": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v14c": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v14d": {
+   "returncode": 5,
+   "timeout": false,
+   "passed": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v15": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v12_1": {
+   "returncode": 1,
+   "timeout": false,
+   "passed": 9,
+   "failed": 2,
+   "skipped": 0,
+   "errors": 0,
+   "repository_tree_applicability": "NOT_APPLICABLE_IN_REPO_TREE: 2 failures are archive-layout checks (v10 archive history absent in repo; repo database present). Extracted v12.2 archive clean-room run passes 11/11."
+  },
+  "pytest_v12_2": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 12,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v14d_averaging_tests": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v14d_bounce_causal_boundary_tests": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  },
+  "pytest_v14d_nonzero_spin_tests": {
+   "returncode": 0,
+   "timeout": false,
+   "passed": 2,
+   "failed": 0,
+   "skipped": 0,
+   "errors": 0
+  }
+ },
+ "totals_sandbox": {
+  "phase_test_passed": 120,
+  "phase_test_failed": 0
+ },
+ "coverage_notes": [
+  "Phases 2, 14, 14B, 14E, 14F and most narrative phases 16-75 have no automated test files; their reports/JSON/artifacts were parsed and scripts re-executed where present, and key global mathematical claims independently verified in MATH-01..MATH-11.",
+  "v12.1 archive tests are release-archive tests; run in extracted clean room (11/11 PASS), not applicable to repository tree.",
+  "Root suite 24/24 PASS in app env (clean venv with requirements.txt) and 23/24 in research env (GUI skipped/failed due missing PySide6; not declared there)."
+ ],
+ "rows": [
+  {
+   "phase": "1",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "2",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v2/independent_ec_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "3",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v3/tests/test_phase3_audit.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v3/independent_bounce_sensitivity.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v3/independent_symbolic_ec_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "4",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v4/tests/test_phase4_model.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v4/engine/geometry.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v4/engine/integrator.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v4/engine/model.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v4/independent_closed_ec_derivation.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v4/run_experiments.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "5",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v5/tests/test_phase5_model.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v5/engine/geometry.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v5/engine/initial_data.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v5/engine/profiles.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v5/independent_spherical_derivation.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v5/run_experiments.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "6",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v6/tests/test_phase6_gate.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v6/validation/equation_inventory.py",
+     "returncode": 2,
+     "timeout": false
+    },
+    {
+     "script": "research/v6/validation/independent_covariant_audit.py",
+     "returncode": 2,
+     "timeout": false
+    },
+    {
+     "script": "research/v6/validation/reproduce_phase5_initial_data.py",
+     "returncode": 2,
+     "timeout": false
+    },
+    {
+     "script": "research/v6/validation/run_phase6_validation.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "7",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v7/tests/test_phase7_audit.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v7/validation/run_phase7_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v7/verification/independent_phase7_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "8",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v8/tests/test_phase8_gate.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v8",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v8/validation/run_phase8_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v8/verification/independent_phase8_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "9",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v9/tests/test_phase9.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v9",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v9/engine/parameter_space.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v9/validation/run_phase9_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v9/verification/independent_phase9_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "10",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v10/tests/test_phase10.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v10",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v10/engine/retrospective_calculations.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v10/validation/run_phase10_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v10/verification/independent_phase10_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "11",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v11/tests/test_phase11.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v11",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v11/validation/run_phase11_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v11/verification/independent_phase11_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "12",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v12/tests/test_phase12.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v12",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v12/validation/run_phase12_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v12/verification/independent_phase12_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "13",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v13/tests/test_phase13.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v13",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v13/validation/build_zenodo_complete_manifest.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v13/validation/preservation_hardened.py",
+     "returncode": 2,
+     "timeout": false
+    },
+    {
+     "script": "research/v13/validation/run_phase13_preservation_checks.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v13/validation/run_phase13_validation.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v13/validation/verify_zenodo_complete_manifest.py",
+     "returncode": 1,
+     "timeout": false
+    },
+    {
+     "script": "research/v13/verification/independent_phase13_audit.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "14",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "14B",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v14b/verification/matter_checks.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "14C",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v14c/tests/test_phase14c.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v14c",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v14c/verification/spin_normalization_checks.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "14D",
+   "test_files": 3,
+   "test_files_list": [
+    "research/v14d/tests/averaging_tests.py",
+    "research/v14d/tests/bounce_causal_boundary_tests.py",
+    "research/v14d/tests/nonzero_spin_tests.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v14d",
+    "returncode": 5,
+    "timeout": false,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v14d/verification/averaging_numerical_checks.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v14d/verification/bounce_causal_boundary_checks.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v14d/verification/nonzero_spin_characteristics.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "14E",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "14F",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "15",
+   "test_files": 1,
+   "test_files_list": [
+    "research/v15/tests/test_spin_averaging_closure.py"
+   ],
+   "sandbox_test_run": {
+    "key": "pytest_v15",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v15/verification/spin_averaging_closure.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "16",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "17",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "18",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v18/frenkel_preservation.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "19",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "20",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "21",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v21/spin_rotation_check.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "22",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v22/spin_density_factor_check.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "23",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "24",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "25",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "26",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": [
+    {
+     "script": "research/v26/spin_equation_candidate_test.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "27",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "28",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "29",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "30",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "31",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "32",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "33",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "34",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "35",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "36",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "37",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "38",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "39",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v3",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "40",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "41",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "42",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "43",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "44",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "45",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v45_transport_independent_divergence/symbolic_tests.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "46",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v46_frenkel_counterexample/symbolic_tests.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "47",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "48",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49A",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49B",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49C",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49D",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49E",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49F",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "49G",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49H",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49I",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49J",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49K",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49L",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49M",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": null,
+   "scripts_run": []
+  },
+  {
+   "phase": "49N",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "49O",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49P",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49Q",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49R",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49S",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49T",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49U",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49V",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49W",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49X",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "49Y",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v4",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "50",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "51",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "52",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "53",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "54",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "55",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "56",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "57",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "58",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "59",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v5",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "60",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "61",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "62",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+     "returncode": 0,
+     "timeout": false
+    },
+    {
+     "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "63",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "64",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "65",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "66",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": [
+    {
+     "script": "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+     "returncode": 0,
+     "timeout": false
+    }
+   ]
+  },
+  {
+   "phase": "67",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "68",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "69",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v6",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "70",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "71",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "72",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "73",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "74",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  },
+  {
+   "phase": "75",
+   "test_files": 0,
+   "test_files_list": [],
+   "sandbox_test_run": {
+    "key": "pytest_v7",
+    "returncode": 0,
+    "timeout": false,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+   },
+   "scripts_run": []
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "artifact": "v13_reconstructed_legacy_validation",
+ "phases": {
+  "7": {
+   "manifest_files": 10,
+   "manifest_ok": true,
+   "entries": [
+    {
+     "file": "independent_phase7_audit.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "investigation_register.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "phase7_initialization.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "phase7_results.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "reproduction_command.txt",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "software_environment.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "source_bibliography.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "validation_summary.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "zenodo_hash_comparison.json",
+     "exists": true,
+     "hash_match": true
+    },
+    {
+     "file": "zenodo_pre_hashes.json",
+     "exists": true,
+     "hash_match": true
+    }
+   ],
+   "zenodo_baseline_file": "research/v7/artifacts/zenodo_pre_hashes.json",
+   "zenodo_compare_count": 14,
+   "zenodo_all_unchanged": null,
+   "zenodo_compare_failures": [],
+   "zenodo_clean_payload_fallback": {
+    "zenodo_present_in_payload": false,
+    "archived_receipt_verified": true,
+    "archived_receipt": "research/v7/artifacts/zenodo_hash_comparison.json",
+    "archived_status": "PASS",
+    "archived_unchanged": true,
+    "archived_file_count": 14
+   },
+   "reconstructed_from": "historical run_phase7_validation.py _baseline_path local-temp lookup replaced by archived research/v7/artifacts/zenodo_pre_hashes.json",
+   "pass": true
+  },
+  "9": {
+   "manifest_path": "research/v9/artifacts/sha256_manifest.json",
+   "manifest_files": 35,
+   "manifest_ok": true,
+   "mismatches": [],
+   "audit_json_present": true,
+   "results_json_present": true,
+   "reconstructed_scope": "manifest/artifact integrity + archived independent audit/results parse; historical git-diff and local-temp Zenodo receipt checks are not applicable to a clean release extraction",
+   "pass": true
+  },
+  "10": {
+   "manifest_path": "research/v10/artifacts/sha256_manifest.json",
+   "manifest_files": 44,
+   "manifest_ok": true,
+   "mismatches": [],
+   "audit_json_present": true,
+   "results_json_present": true,
+   "reconstructed_scope": "manifest/artifact integrity + archived independent audit/results parse; historical git-diff and local-temp Zenodo receipt checks are not applicable to a clean release extraction",
+   "pass": true
+  },
+  "11": {
+   "manifest_path": "research/v11/artifacts/sha256_manifest.json",
+   "manifest_files": 24,
+   "manifest_ok": true,
+   "mismatches": [],
+   "audit_json_present": true,
+   "results_json_present": true,
+   "reconstructed_scope": "manifest/artifact integrity + archived independent audit/results parse; historical git-diff and local-temp Zenodo receipt checks are not applicable to a clean release extraction",
+   "pass": true
+  },
+  "12": {
+   "manifest_path": "research/v12/artifacts/sha256_manifest.json",
+   "manifest_files": 24,
+   "manifest_ok": true,
+   "mismatches": [],
+   "audit_json_present": true,
+   "results_json_present": true,
+   "reconstructed_scope": "manifest/artifact integrity + archived independent audit/results parse; historical git-diff and local-temp Zenodo receipt checks are not applicable to a clean release extraction",
+   "pass": true
+  },
+  "13": {
+   "manifest_path": "research/v13/artifacts/sha256_manifest.json",
+   "manifest_files": 19,
+   "manifest_ok": true,
+   "mismatches": [],
+   "audit_json_present": true,
+   "results_json_present": true,
+   "reconstructed_scope": "manifest/artifact integrity + archived independent audit/results parse; historical git-diff and local-temp Zenodo receipt checks are not applicable to a clean release extraction",
+   "pass": true
+  }
+ },
+ "summary": {
+  "phases_checked": 6,
+  "passed": 6,
+  "failed": 0
+ }
+}

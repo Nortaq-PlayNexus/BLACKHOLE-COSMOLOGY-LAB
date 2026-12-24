@@ -1,0 +1,550 @@
+{
+ "patched_sandbox_files": [
+  "research/build_zenodo_release_v9_candidate.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_final_manifest_and_check.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_phase29_supplementary_package.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_registers.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_repository_inventory.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/verify_math.py"
+ ],
+ "phase_scripts_run": 56,
+ "results": {
+  "2": [
+   {
+    "script": "research/v2/independent_ec_audit.py",
+    "returncode": 0,
+    "seconds": 1.71,
+    "timeout": false,
+    "stdout_tail": "ce_event_scale_factor\": 0.20000000000063267,\n      \"bounce_event_time\": 0.18509730966402893,\n      \"max_constraint_residual\": 3.709059228640399e-07,\n      \"nfev\": 1313,\n      \"status\": 0,\n      \"success\": true\n    },\n    \"RK45\": {\n      \"bounce_event_count\": 1,\n      \"bounce_event_scale_factor\": 0.19999999999620016,\n      \"bounce_event_time\": 0.18509730966158622,\n      \"max_constraint_residual\": 8.090976280072937e-07,\n      \"nfev\": 1916,\n      \"status\": 0,\n      \"success\": true\n    },\n    \"Radau\": {\n      \"bounce_event_count\": 1,\n      \"bounce_event_scale_factor\": 0.19999999999986046,\n      \"bounce_event_time\": 0.18509730966225285,\n      \"max_constraint_residual\": 4.81275037600426e-08,\n      \"nfev\": 13888,\n      \"status\": 0,\n      \"success\": true\n    }\n  },\n  \"source_convention\": {\n    \"alpha\": \"kappa/32 in hbar=c=1\",\n    \"density\": \"rho_eff = rho - alpha*n_f^2\",\n    \"pressure\": \"p_eff = p - alpha*n_f^2\",\n    \"spin_density\": \"s^2 = n_f^2/8 in hbar=c=1\"\n  },\n  \"units\": {\n    \"G\": 1.0,\n    \"a_dimension\": \"dimensionless normalized scale factor\",\n    \"c\": 1.0,\n    \"density_dimension\": \"inverse-length-squared in geometrized units\",\n    \"hbar\": 1.0,\n    \"kappa\": 25.132741228718345\n  }\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "3": [
+   {
+    "script": "research/v3/independent_bounce_sensitivity.py",
+    "returncode": 0,
+    "seconds": 2.26,
+    "timeout": false,
+    "stdout_tail": "\n      \"sample_count\": 1601,\n      \"status\": 0,\n      \"success\": true,\n      \"velocity_factor\": 1.0\n    },\n    \"rtol=1e-11,atol=1e-13\": {\n      \"analytic_bounce_scale_factor\": 0.2,\n      \"atol\": 1e-13,\n      \"bounce_acceleration\": 1047.1975512029808,\n      \"bounce_event_count\": 1,\n      \"bounce_scale_factor\": 0.19999999999982584,\n      \"bounce_time\": 0.1850973096623991,\n      \"bounce_velocity\": -1.1046719095020308e-14,\n      \"final_hubble\": 0.10428768677272533,\n      \"final_scale_factor\": 5.266310099793973,\n      \"finite_solution\": true,\n      \"floor_event_count\": 0,\n      \"initial_constraint_residual\": 1.7763568394002505e-15,\n      \"initial_velocity\": -2.8359261614488256,\n      \"max_constraint_residual\": 2.9103262022545096e-08,\n      \"max_exact_continuity_residual\": 5.4569682106375694e-12,\n      \"message\": \"The solver successfully reached the end of the integration interval.\",\n      \"method\": \"DOP853\",\n      \"nfev\": 1655,\n      \"positive_bounce_acceleration\": true,\n      \"pressure_convention\": \"p_eff=p-q\",\n      \"pressure_sign\": -1,\n      \"q0\": 0.04,\n      \"rtol\": 1e-11,\n      \"sample_count\": 1601,\n      \"status\": 0,\n      \"success\": true,\n      \"velocity_factor\": 1.0\n    }\n  }\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v3/independent_symbolic_ec_audit.py",
+    "returncode": 0,
+    "seconds": 0.89,
+    "timeout": false,
+    "stdout_tail": "ssion\": \"0\",\n        \"zero\": true\n      },\n      \"p_eff\": \"p - q\",\n      \"rho_eff\": \"rho - q\"\n    }\n  },\n  \"dimension_checks\": {\n    \"H^2\": {\n      \"declared\": [\n        0,\n        0,\n        -2\n      ],\n      \"derived\": [\n        0,\n        0,\n        -2\n      ],\n      \"passed\": true\n    },\n    \"alpha\": {\n      \"declared\": [\n        1,\n        5,\n        -2\n      ],\n      \"derived\": [\n        1,\n        5,\n        -2\n      ],\n      \"passed\": true\n    },\n    \"c^2*kappa*rho\": {\n      \"declared\": [\n        0,\n        0,\n        -2\n      ],\n      \"derived\": [\n        0,\n        0,\n        -2\n      ],\n      \"passed\": true\n    },\n    \"kappa*rho curvature\": {\n      \"declared\": [\n        0,\n        -2,\n        0\n      ],\n      \"derived\": [\n        0,\n        -2,\n        0\n      ],\n      \"passed\": true\n    },\n    \"q=alpha*n_f^2\": {\n      \"declared\": [\n        1,\n        -1,\n        -2\n      ],\n      \"derived\": [\n        1,\n        -1,\n        -2\n      ],\n      \"passed\": true\n    },\n    \"s^2\": {\n      \"declared\": [\n        2,\n        0,\n        -4\n      ],\n      \"derived\": [\n        2,\n        0,\n        -4\n      ],\n      \"passed\": true\n    }\n  },\n  \"status\": \"independent symbolic audit\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "4": [
+   {
+    "script": "research/v4/engine/geometry.py",
+    "returncode": 0,
+    "seconds": 0.2,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v4/engine/integrator.py",
+    "returncode": 1,
+    "seconds": 0.91,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "Traceback (most recent call last):\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v4\\engine\\integrator.py\", line 13, in <module>\n    from .model import HomogeneousECModel\nImportError: attempted relative import with no known parent package\n"
+   },
+   {
+    "script": "research/v4/engine/model.py",
+    "returncode": 0,
+    "seconds": 0.2,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v4/independent_closed_ec_derivation.py",
+    "returncode": 0,
+    "seconds": 1.88,
+    "timeout": false,
+    "stdout_tail": "**2 - 6*Derivative(a(x), (x, 2))/a(x)\"\n    },\n    \"residuals\": {\n      \"G00\": \"0\",\n      \"GRR\": \"0\",\n      \"Gtheta_theta\": \"0\",\n      \"Gphi_phi\": \"0\",\n      \"G0R\": \"0\",\n      \"ricci_scalar\": \"0\"\n    },\n    \"pass\": true,\n    \"checks\": {\n      \"G00\": true,\n      \"GRR\": true,\n      \"Gtheta_theta\": true,\n      \"Gphi_phi\": true,\n      \"G0R\": true,\n      \"ricci_scalar\": true\n    }\n  },\n  \"matter\": {\n    \"conservation_residual\": \"0\",\n    \"constraint_preservation_residual\": \"0\",\n    \"checks\": {\n      \"conservation\": true,\n      \"constraint_preservation\": true\n    },\n    \"pass\": true,\n    \"constraint_definition\": \"-a_state**2*kappa*(-q_state + rho_state)/3 + velocity**2 + 1\"\n  },\n  \"closed_reduction\": {\n    \"turning_polynomial\": \"y^2 - A*y + B = 0 for y=a^2\",\n    \"A\": \"a_ref**4*kappa*rho_ref/3\",\n    \"B\": \"a_ref**6*kappa*q_ref/3\",\n    \"velocity_squared_residual\": \"0\",\n    \"tolman_radial_integral_residual\": \"0\",\n    \"center_areal_radius_ratio\": \"1\",\n    \"misner_sharp_compactness_residual\": \"0\",\n    \"checks\": {\n      \"closed_constraint\": true,\n      \"tolman_radial_integral\": true,\n      \"center_regular_limit\": true,\n      \"misner_sharp_compactness\": true\n    }\n  },\n  \"all_checks_pass\": true\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v4/run_experiments.py",
+    "returncode": 0,
+    "seconds": 4.26,
+    "timeout": false,
+    "stdout_tail": "{\n  \"experiment_count\": 12,\n  \"classifications\": {\n    \"MODEL_BOUNDARY_REACHED\": 1,\n    \"BOUNCE_LOCAL_CANDIDATE\": 4,\n    \"PASS\": 3,\n    \"PASS_WITH_LIMITATIONS\": 3,\n    \"BOUNCE_CONFIRMED_WITHIN_MODEL\": 1\n  }\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "5": [
+   {
+    "script": "research/v5/engine/geometry.py",
+    "returncode": 0,
+    "seconds": 0.23,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v5/engine/initial_data.py",
+    "returncode": 1,
+    "seconds": 0.21,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "Traceback (most recent call last):\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v5\\engine\\initial_data.py\", line 15, in <module>\n    from .geometry import (\nImportError: attempted relative import with no known parent package\n"
+   },
+   {
+    "script": "research/v5/engine/profiles.py",
+    "returncode": 0,
+    "seconds": 0.23,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v5/independent_spherical_derivation.py",
+    "returncode": 0,
+    "seconds": 5.32,
+    "timeout": false,
+    "stdout_tail": ")*N(t, r)) + (2*p_t(t, r) + 2*rho(t, r))*Derivative(R(t, r), t)/(N(t, r)*R(t, r)) + Derivative(rho(t, r), t)/N(t, r)\",\n    \"momentum_equation\": \"(p_r(t, r) + rho(t, r))*Derivative(N(t, r), r)/(A(t, r)*N(t, r)) + (2*p_r(t, r) - 2*p_t(t, r))*Derivative(R(t, r), r)/(A(t, r)*R(t, r)) + Derivative(p_r(t, r), r)/A(t, r)\"\n  },\n  \"identities\": {\n    \"three_curvature\": \"-4*U(r)*Derivative(U(r), r)/r + (2 - 2*U(r)**2)/r**2\",\n    \"misner_sharp_compactness_residual\": \"0\",\n    \"null_expansion_product\": \"0\",\n    \"center_spherical_limit\": \"1\",\n    \"checks\": {\n      \"misner_sharp\": true,\n      \"null_product\": true,\n      \"center_limit\": true\n    }\n  },\n  \"homogeneous_limit\": {\n    \"residuals\": {\n      \"Gtt\": \"0\",\n      \"Grr\": \"0\",\n      \"Gtheta\": \"0\",\n      \"Gtr\": \"0\"\n    },\n    \"checks\": {\n      \"Gtt\": true,\n      \"Grr\": true,\n      \"Gtheta\": true,\n      \"Gtr\": true\n    },\n    \"pass\": true\n  },\n  \"all_checks_pass\": true,\n  \"checks\": {\n    \"geometry\": true,\n    \"conservation\": true,\n    \"homogeneous_limit\": true,\n    \"misner_sharp\": true,\n    \"null_product\": true,\n    \"center_limit\": true\n  },\n  \"time_evolution_status\": \"UNRESOLVED\",\n  \"four_dimensional_curvature_diagnostics\": \"NOT_IMPLEMENTED\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v5/run_experiments.py",
+    "returncode": 0,
+    "seconds": 2.07,
+    "timeout": false,
+    "stdout_tail": "{\n  \"artifact_count\": 54,\n  \"classifications\": {\n    \"V5-EXP-001\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-002\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-003\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-004\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-005\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-006\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-007\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-008\": \"FAIL\",\n    \"V5-EXP-009\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-010\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-011\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-012\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-013\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-014\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-015\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-016\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-017\": \"PASS_WITH_LIMITATIONS\",\n    \"V5-EXP-018\": \"FAIL\"\n  },\n  \"experiment_count\": 18,\n  \"hash_manifest\": \"sha256_manifest.json\",\n  \"model_id\": \"V5-INHOMOGENEOUS-EC-INITIAL-DATA-1\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "6": [
+   {
+    "script": "research/v6/validation/equation_inventory.py",
+    "returncode": 2,
+    "seconds": 0.09,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "usage: equation_inventory.py [-h] --output OUTPUT\nequation_inventory.py: error: the following arguments are required: --output\n"
+   },
+   {
+    "script": "research/v6/validation/independent_covariant_audit.py",
+    "returncode": 2,
+    "seconds": 0.64,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "usage: independent_covariant_audit.py [-h] --output OUTPUT\nindependent_covariant_audit.py: error: the following arguments are required: --output\n"
+   },
+   {
+    "script": "research/v6/validation/reproduce_phase5_initial_data.py",
+    "returncode": 2,
+    "seconds": 0.22,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "usage: reproduce_phase5_initial_data.py [-h] --repository-root REPOSITORY_ROOT\n                                        --output OUTPUT\nreproduce_phase5_initial_data.py: error: the following arguments are required: --repository-root, --output\n"
+   },
+   {
+    "script": "research/v6/validation/run_phase6_validation.py",
+    "returncode": 0,
+    "seconds": 4.76,
+    "timeout": false,
+    "stdout_tail": "{\n  \"artifact_count\": 10,\n  \"covariant_checks\": true,\n  \"decision\": \"NO-GO\",\n  \"hashed_file_count\": 9,\n  \"initial_data_checks\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "7": [
+   {
+    "script": "research/v7/validation/run_phase7_validation.py",
+    "returncode": 1,
+    "seconds": 1.62,
+    "timeout": false,
+    "stdout_tail": "{\"artifact_directory\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v7\\\\artifacts\", \"decision\": \"CONDITIONAL-GO\", \"manifest_files\": 10, \"phase\": 7, \"solver_authorized\": false, \"status\": \"FAIL\", \"symbolic_audit\": \"PASS\", \"zenodo_hash_comparison\": \"MISSING_BASELINE\"}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v7/verification/independent_phase7_audit.py",
+    "returncode": 0,
+    "seconds": 1.44,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"research\\\\v7\\\\artifacts\\\\independent_phase7_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "8": [
+   {
+    "script": "research/v8/validation/run_phase8_validation.py",
+    "returncode": 1,
+    "seconds": 1.43,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "Traceback (most recent call last):\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v8\\validation\\run_phase8_validation.py\", line 267, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v8\\validation\\run_phase8_validation.py\", line 246, in main\n    result = run(args.output_dir)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v8\\validation\\run_phase8_validation.py\", line 192, in run\n    \"current_branch\": _git(\"branch\", \"--show-current\"),\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v8\\validation\\run_phase8_validation.py\", line 30, in _git\n    completed = subprocess.run(\n                ^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'branch', '--show-current']' returned non-zero exit status 128.\n"
+   },
+   {
+    "script": "research/v8/verification/independent_phase8_audit.py",
+    "returncode": 0,
+    "seconds": 1.34,
+    "timeout": false,
+    "stdout_tail": "\": \"PASS\"\n    },\n    \"raw_effective_euler_difference\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"reduced_matter_principal_determinant\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"regular_center_orders\": {\n      \"residual\": [\n        \"0\",\n        \"0\",\n        \"0\"\n      ],\n      \"status\": \"PASS\"\n    },\n    \"selected_spin_coefficient\": {\n      \"note\": \"q=kappa*s^2/4 with s^2=(hbar*c*n_f)^2/8\",\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"source_divergence_component_0\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"source_divergence_component_1\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"spin_correction_scaling\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    },\n    \"zero_spin_sound_speed_limit\": {\n      \"residual\": \"0\",\n      \"status\": \"PASS\"\n    }\n  },\n  \"failed_checks\": [],\n  \"imports_historical_validation\": false,\n  \"independent\": true,\n  \"interpretation\": \"Analytical identities pass; this does not establish a dynamical collapse solver, bounce, horizon, or exterior.\",\n  \"phase\": 8,\n  \"platform\": \"Windows-11-10.0.26300-SP0\",\n  \"python\": \"3.12.10\",\n  \"solver_implemented\": false,\n  \"status\": \"PASS\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "9": [
+   {
+    "script": "research/v9/engine/parameter_space.py",
+    "returncode": 0,
+    "seconds": 0.15,
+    "timeout": false,
+    "stdout_tail": "{\n  \"anisotropic_effective_matter\": \"CONDITIONAL: can evade only by introducing underived new fields\",\n  \"causal_condition_is_energy_condition\": false,\n  \"causal_condition_origin\": \"reduced matter principal symbol: real and subluminal characteristic speeds\",\n  \"dirac_regular_bounce_for_nonnegative_w\": false,\n  \"kinetic_spin_hydrodynamics\": \"BLOCKED: no selected closed causal constitutive model\",\n  \"radiation_bounce_threshold\": 0.5,\n  \"radiation_causal_bound\": 0.2222222222222222,\n  \"radiation_gap\": 0.2777777777777778,\n  \"radiation_sound_speed_squared_at_threshold\": -1.6666666666666665,\n  \"strict_overlap_for_0<=w<1\": false,\n  \"w_equals_1_status\": \"bounds meet only at the degenerate W=0 boundary\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v9/validation/run_phase9_validation.py",
+    "returncode": 1,
+    "seconds": 9.41,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "n())\n                     ^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v9\\validation\\run_phase9_validation.py\", line 315, in main\n    summary = run(args.output_dir.resolve())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v9\\validation\\run_phase9_validation.py\", line 237, in run\n    preservation = _preservation_checks()\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v9\\validation\\run_phase9_validation.py\", line 121, in _preservation_checks\n    tracked_diff = _run(\n                   ^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v9\\validation\\run_phase9_validation.py\", line 32, in _run\n    return subprocess.run(\n           ^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff', '--name-only', '5c7a13a', '--', '.']' returned non-zero exit status 1.\n"
+   },
+   {
+    "script": "research/v9/verification/independent_phase9_audit.py",
+    "returncode": 0,
+    "seconds": 1.9,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v9\\\\artifacts\\\\independent_phase9_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "10": [
+   {
+    "script": "research/v10/engine/retrospective_calculations.py",
+    "returncode": 0,
+    "seconds": 0.91,
+    "timeout": false,
+    "stdout_tail": "{\n  \"W_zero_crossing_scale_factor\": 0.2449489742783211,\n  \"acceleration_crossing_scale_factor\": 0.28284271247461906,\n  \"causal_crossing_scale_factor\": 0.4242640687119286,\n  \"closed_lower_turn_x\": 0.995202334109244,\n  \"closed_lower_turn_x_minus_half\": 0.49520233410924397,\n  \"dirac_rows\": 6,\n  \"energy_rows\": 7,\n  \"flat_bounce_reproduced\": true,\n  \"flat_bounce_scale_factor\": 0.20000000000002513,\n  \"flat_bounce_time\": 0.18509730966226573,\n  \"phase\": 10,\n  \"phase5_min_chi\": [\n    -0.046199950192132994,\n    -0.046199950192132994\n  ],\n  \"phase5_status\": \"CONFIRMED\",\n  \"phase5_trapped_counts\": [\n    22,\n    22\n  ],\n  \"solver_implemented\": false,\n  \"spin_branches_interchangeable\": false,\n  \"threshold_rows\": 5,\n  \"trajectory_scope\": \"audit of the historical homogeneous ODE only; no collapse solver\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v10/validation/run_phase10_validation.py",
+    "returncode": 1,
+    "seconds": 4.29,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "dation\\run_phase10_validation.py\", line 363, in main\n    summary = run(args.output_dir.resolve())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v10\\validation\\run_phase10_validation.py\", line 272, in run\n    preservation = _preservation_checks()\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v10\\validation\\run_phase10_validation.py\", line 123, in _preservation_checks\n    tracked_diff = _run(\n                   ^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v10\\validation\\run_phase10_validation.py\", line 32, in _run\n    return subprocess.run(command, cwd=cwd, capture_output=True, text=True, check=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff', '--name-only', 'b4ee633', '--', '.']' returned non-zero exit status 1.\n"
+   },
+   {
+    "script": "research/v10/verification/independent_phase10_audit.py",
+    "returncode": 0,
+    "seconds": 1.85,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v10\\\\artifacts\\\\independent_phase10_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "11": [
+   {
+    "script": "research/v11/validation/run_phase11_validation.py",
+    "returncode": 1,
+    "seconds": 2.73,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v11\\validation\\run_phase11_validation.py\", line 130, in run\n    preservation = _preservation()\n                   ^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v11\\validation\\run_phase11_validation.py\", line 78, in _preservation\n    tracked_diff = _run([\"git\", \"diff\", \"--name-only\", STARTING_HEAD, \"--\", \".\"]).stdout.splitlines()\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v11\\validation\\run_phase11_validation.py\", line 23, in _run\n    return subprocess.run(command, cwd=REPO_ROOT, capture_output=True, text=True, check=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff', '--name-only', 'c1bfbac', '--', '.']' returned non-zero exit status 1.\n"
+   },
+   {
+    "script": "research/v11/verification/independent_phase11_audit.py",
+    "returncode": 0,
+    "seconds": 1.1,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v11\\\\artifacts\\\\independent_phase11_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "12": [
+   {
+    "script": "research/v12/validation/run_phase12_validation.py",
+    "returncode": 1,
+    "seconds": 2.77,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "encode\\v13\\sandbox_scripts\\repo\\research\\v12\\validation\\run_phase12_validation.py\", line 105, in run\n    preservation = _preservation()\n                   ^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v12\\validation\\run_phase12_validation.py\", line 67, in _preservation\n    outside = [item for item in _run([\"git\", \"diff\", \"--name-only\", STARTING_HEAD, \"--\", \".\"]).stdout.splitlines() if not item.startswith(\"research/v12/\")]\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v12\\validation\\run_phase12_validation.py\", line 23, in _run\n    return subprocess.run(command, cwd=REPO_ROOT, capture_output=True, text=True, check=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff', '--name-only', '7ce9739', '--', '.']' returned non-zero exit status 1.\n"
+   },
+   {
+    "script": "research/v12/verification/independent_phase12_audit.py",
+    "returncode": 0,
+    "seconds": 1.05,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v12\\\\artifacts\\\\independent_phase12_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "13": [
+   {
+    "script": "research/v13/validation/build_zenodo_complete_manifest.py",
+    "returncode": 1,
+    "seconds": 0.1,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "refusing to overwrite existing manifest: <TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v13\\artifacts\\zenodo_complete_preservation_manifest.json\n"
+   },
+   {
+    "script": "research/v13/validation/preservation_hardened.py",
+    "returncode": 2,
+    "seconds": 0.11,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "usage: preservation_hardened.py [-h] (--check | --self-test)\npreservation_hardened.py: error: one of the arguments --check --self-test is required\n"
+   },
+   {
+    "script": "research/v13/validation/run_phase13_preservation_checks.py",
+    "returncode": 1,
+    "seconds": 0.38,
+    "timeout": false,
+    "stdout_tail": "vation_hardened.py\\\", line 458, in main\\n    result = check(REPO_ROOT, zenodo_receipt=ZENODO_RECEIPT)\\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v13\\\\validation\\\\preservation_hardened.py\\\", line 92, in check\\n    base_gitignore = _git(repo, \\\"show\\\", f\\\"{starting_head}:.gitignore\\\")\\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v13\\\\validation\\\\preservation_hardened.py\\\", line 41, in _git\\n    raise RuntimeError(\\nRuntimeError: git show b3700a3:.gitignore failed in <TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo: fatal: not a git repository (or any of the parent directories): .git\"}\n{\"command\": [\"<HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\", \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v13\\\\validation\\\\verify_zenodo_complete_manifest.py\"], \"exit_code\": 1, \"name\": \"complete_zenodo_manifest\", \"status\": \"FAIL\", \"stderr\": null}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v13/validation/run_phase13_validation.py",
+    "returncode": 1,
+    "seconds": 3.96,
+    "timeout": false,
+    "stdout_tail": "",
+    "stderr_tail": "v13\\validation\\run_phase13_validation.py\", line 105, in run\n    preservation = _preservation()\n                   ^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v13\\validation\\run_phase13_validation.py\", line 67, in _preservation\n    outside = [item for item in _run([\"git\", \"diff\", \"--name-only\", STARTING_HEAD, \"--\", \".\"]).stdout.splitlines() if not (item.startswith(\"research/v13/\") or item.startswith(\"research/zenodo/\"))]\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TEMPORARY>\\v13\\sandbox_scripts\\repo\\research\\v13\\validation\\run_phase13_validation.py\", line 23, in _run\n    return subprocess.run(command, cwd=REPO_ROOT, capture_output=True, text=True, check=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff', '--name-only', '83e723c', '--', '.']' returned non-zero exit status 1.\n"
+   },
+   {
+    "script": "research/v13/validation/verify_zenodo_complete_manifest.py",
+    "returncode": 1,
+    "seconds": 0.14,
+    "timeout": false,
+    "stdout_tail": "  },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"stages/stage_summary.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"update_draft.ps1\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"update_draft_legacy.ps1\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"update_zenodo_v2.py\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"upload_to_zenodo.ps1\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"upload_zenodo_parts.py\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"v8_draft_receipt.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"v8_draft_record.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"v8_publication_receipt.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"zenodo_metadata.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"zenodo_metadata_v2.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"zenodo_metadata_v2_split.json\"\n    },\n    {\n      \"kind\": \"missing_file\",\n      \"path\": \"zenodo_update_receipt.json\"\n    }\n  ],\n  \"zenodo_root\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\zenodo\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v13/verification/independent_phase13_audit.py",
+    "returncode": 0,
+    "seconds": 2.22,
+    "timeout": false,
+    "stdout_tail": "{\"status\": \"PASS\", \"output\": \"<TEMPORARY>\\\\v13\\\\sandbox_scripts\\\\repo\\\\research\\\\v13\\\\artifacts\\\\independent_phase13_audit.json\"}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "14B": [
+   {
+    "script": "research/v14b/verification/matter_checks.py",
+    "returncode": 0,
+    "seconds": 0.68,
+    "timeout": false,
+    "stdout_tail": "{\n  \"antisymmetrization_identity\": true,\n  \"selected_coefficient_identity\": true,\n  \"BHL_minus_project_if_S2_equals_s2\": \"3*kappa*s2/4\",\n  \"normalization_ratio_if_S2_equals_s2\": \"4\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "14C": [
+   {
+    "script": "research/v14c/verification/spin_normalization_checks.py",
+    "returncode": 0,
+    "seconds": 0.88,
+    "timeout": false,
+    "stdout_tail": "{\n  \"spatial_bivector_invariant\": \"True\",\n  \"normalization_ratio_formula\": \"True\",\n  \"coefficient_agreement_lambda\": \"True\",\n  \"scaled_gap_identity\": \"True\",\n  \"scaled_gap_positive_for_0_le_w_lt_1\": \"True\",\n  \"bounce_scale_scaling\": \"True\",\n  \"noncommuting_difference\": \"True\",\n  \"commuting_case_vanishes\": \"True\",\n  \"displayed_coefficient_difference_if_identified\": \"True\",\n  \"all_checks_pass\": \"True\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "14D": [
+   {
+    "script": "research/v14d/verification/averaging_numerical_checks.py",
+    "returncode": 0,
+    "seconds": 0.97,
+    "timeout": false,
+    "stdout_tail": "{\n  \"all_checks_pass\": true,\n  \"fixed_domain_nonuniform_weight\": {\n    \"commutator\": \"-1/(3*(x + 2)**2)\",\n    \"direct\": \"-1/(3*(x + 2)**2)\",\n    \"formula\": \"-1/(3*(x + 2)**2)\",\n    \"matches\": true\n  },\n  \"fixed_domain_uniform\": {\n    \"commutator\": \"0\",\n    \"direct\": \"0\",\n    \"formula\": \"0\",\n    \"matches\": true\n  },\n  \"moving_domain_uniform\": {\n    \"commutator\": \"-7*x/6\",\n    \"direct\": \"-7*x/6\",\n    \"formula\": \"-7*x/6\",\n    \"matches\": true\n  },\n  \"nonlinear_comparison\": {\n    \"anticorrelated\": {\n      \"difference\": \"0\",\n      \"first_order_difference\": \"-2\",\n      \"mean_perturbation\": \"0\",\n      \"mean_square_shifted\": \"0\",\n      \"square_of_means\": \"0\"\n    },\n    \"constant_shift\": {\n      \"difference\": \"1\",\n      \"first_order_difference\": \"0\",\n      \"mean_perturbation\": \"1\",\n      \"mean_square_shifted\": \"2\",\n      \"square_of_means\": \"1\"\n    },\n    \"correlated\": {\n      \"difference\": \"4\",\n      \"first_order_difference\": \"2\",\n      \"mean_perturbation\": \"0\",\n      \"mean_square_shifted\": \"4\",\n      \"square_of_means\": \"0\"\n    }\n  },\n  \"time_dependent_domain_uniform\": {\n    \"commutator\": \"-7*t/6\",\n    \"direct\": \"-7*t/6\",\n    \"formula\": \"-7*t/6\",\n    \"matches\": true\n  }\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v14d/verification/bounce_causal_boundary_checks.py",
+    "returncode": 0,
+    "seconds": 1.06,
+    "timeout": false,
+    "stdout_tail": "{\n  \"gap_identity\": \"True\",\n  \"no_strict_overlap_0_le_w_lt_1\": \"True\",\n  \"sound_speed_at_causal_bound\": \"True\",\n  \"W_at_causal_bound\": \"True\",\n  \"sound_speed_at_threshold\": \"True\",\n  \"W_at_threshold\": \"True\",\n  \"flat_turn_sound_speed\": \"True\",\n  \"flat_turn_W\": \"True\",\n  \"scaled_gap\": \"True\",\n  \"scaled_gap_sign_invariant\": \"True\",\n  \"closed_turn_y_positive\": \"True\",\n  \"flat_turn_x_equals_one\": \"True\",\n  \"open_turn_x_greater_than_one\": \"True\",\n  \"closed_turn_intervals_disjoint\": \"True\",\n  \"closed_turn_gap_positive\": \"True\",\n  \"all_checks_pass\": \"True\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v14d/verification/nonzero_spin_characteristics.py",
+    "returncode": 0,
+    "seconds": 0.64,
+    "timeout": false,
+    "stdout_tail": "{\n  \"matrix\": \"Matrix([[0, S0], [0, 0]])\",\n  \"cases\": {\n    \"0\": {\n      \"eigenvalues\": {\n        \"0\": 2\n      },\n      \"diagonalizable\": true,\n      \"jordan\": \"Matrix([[0, 0], [0, 0]])\"\n    },\n    \"1\": {\n      \"eigenvalues\": {\n        \"0\": 2\n      },\n      \"diagonalizable\": false,\n      \"jordan\": \"Matrix([[0, 1], [0, 0]])\"\n    },\n    \"-1\": {\n      \"eigenvalues\": {\n        \"0\": 2\n      },\n      \"diagonalizable\": false,\n      \"jordan\": \"Matrix([[0, 1], [0, 0]])\"\n    }\n  },\n  \"interpretation\": \"At S0=0 the zero-speed sector is diagonal. At S0!=0 it is a 2x2 Jordan block, so real eigenvalues alone do not imply strong hyperbolicity.\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "15": [
+   {
+    "script": "research/v15/verification/spin_averaging_closure.py",
+    "returncode": 0,
+    "seconds": 0.97,
+    "timeout": false,
+    "stdout_tail": "{\n  \"all_checks_pass\": true,\n  \"closure_unique_s_equals_2\": true,\n  \"effective_continuity_formula\": \"Theta*alpha*n**s*(s - 2)\",\n  \"effective_continuity_residual\": true,\n  \"flat_turn_W\": true,\n  \"flat_turn_sound_speed\": true,\n  \"gap_general_s\": \"(3*s*w + s - 4*w**2 - 4*w)/(4*s)\",\n  \"gap_s2_identity\": true,\n  \"general_s_overlap_boundary\": \"4*w*(w + 1)/(3*w + 1)\",\n  \"rescaled_gap\": true,\n  \"s2_no_overlap_0_to_1\": true,\n  \"sound_speed_general_s\": \"(q*s - rho*w**2 - rho*w)/(2*q - rho*w - rho)\",\n  \"sound_speed_s2\": true,\n  \"turn_y_ranges_separated\": true,\n  \"w1_W_at_x1\": true,\n  \"w1_thresholds_meet\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "18": [
+   {
+    "script": "research/v18/frenkel_preservation.py",
+    "returncode": 0,
+    "seconds": 0.79,
+    "timeout": false,
+    "stdout_tail": "{\n  \"spin_tensor_definition\": \"True\",\n  \"acceleration_parallel_condition\": \"True\",\n  \"all_checks_pass\": \"True\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "21": [
+   {
+    "script": "research/v21/spin_rotation_check.py",
+    "returncode": 0,
+    "seconds": 0.67,
+    "timeout": false,
+    "stdout_tail": "{\n  \"contraction\": \"0\",\n  \"magnitude_preserved\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "22": [
+   {
+    "script": "research/v22/spin_density_factor_check.py",
+    "returncode": 0,
+    "seconds": 0.7,
+    "timeout": false,
+    "stdout_tail": "{\n  \"spin_density_squared\": \"(s11**2 + 2*s12**2 + 2*s13**2 + s22**2 + 2*s23**2 + s33**2)/8\",\n  \"specific_spin_squared\": \"(s11**2 + 2*s12**2 + 2*s13**2 + s22**2 + 2*s23**2 + s33**2)/2\",\n  \"factor\": \"1/4\",\n  \"relation_holds\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "26": [
+   {
+    "script": "research/v26/spin_equation_candidate_test.py",
+    "returncode": 0,
+    "seconds": 0.84,
+    "timeout": false,
+    "stdout_tail": "{\n  \"candidate_A_symmetric\": true,\n  \"candidate_B_antisymmetric\": true,\n  \"candidate_A_contracts_sigma_to_zero\": true,\n  \"candidate_B_is_algebraic_constraint_if_nonzero\": \"Matrix([[0, o12*s11 + o12*s22 + o13*s23 - o23*s13, o12*s23 + o13*s11 + o13*s33 + o23*s12], [-o12*s11 - o12*s22 - o13*s23 + o23*s13, 0, -o12*s13 + o13*s12 + o23*s22 + o23*s33], [-o12*s23 - o13*s11 - o13*s33 - o23*s12, o12*s13 - o13*s12 - o23*s22 - o23*s33, 0]])\"\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "45": [
+   {
+    "script": "research/v45_transport_independent_divergence/symbolic_tests.py",
+    "returncode": 0,
+    "seconds": 0.95,
+    "timeout": false,
+    "stdout_tail": "{\n  \"D\": [\n    [\n      \"0\",\n      \"c*(Derivative(sxy(t, x, y, z), y) + Derivative(sxz(t, x, y, z), z))\",\n      \"c*(-Derivative(sxy(t, x, y, z), x) + Derivative(syz(t, x, y, z), z))\",\n      \"c*(-Derivative(sxz(t, x, y, z), x) - Derivative(syz(t, x, y, z), y))\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ]\n  ],\n  \"D_pure_flux\": true,\n  \"D_flux_matches\": true,\n  \"divergence\": [\n    \"0\",\n    \"c*(Derivative(sxy(t, x, y, z), t, y) + Derivative(sxz(t, x, y, z), t, z))\",\n    \"c*(-Derivative(sxy(t, x, y, z), t, x) + Derivative(syz(t, x, y, z), t, z))\",\n    \"-c*(Derivative(sxz(t, x, y, z), t, x) + Derivative(syz(t, x, y, z), t, y))\"\n  ],\n  \"divergence_is_time_derivative_of_flux\": true,\n  \"divergence_generically_nonzero\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "46": [
+   {
+    "script": "research/v46_frenkel_counterexample/symbolic_tests.py",
+    "returncode": 0,
+    "seconds": 0.8,
+    "timeout": false,
+    "stdout_tail": "{\n  \"spin_tensor\": [\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"A*t*x**2\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"-A*t*x**2\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ]\n  ],\n  \"frenkel_satisfied\": true,\n  \"antisymmetric\": true,\n  \"velocity_normalized\": true,\n  \"D\": [\n    [\n      \"0\",\n      \"0\",\n      \"-2*A*c*t*x\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"0\",\n      \"0\"\n    ]\n  ],\n  \"D_02\": \"-2*A*c*t*x\",\n  \"divergence\": [\n    \"0\",\n    \"0\",\n    \"-2*A*c*x\",\n    \"0\"\n  ],\n  \"divergence_2\": \"-2*A*c*x\",\n  \"nonzero_divergence\": true,\n  \"no_transport_assumed\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "49F": [
+   {
+    "script": "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+    "returncode": 0,
+    "seconds": 0.68,
+    "timeout": false,
+    "stdout_tail": "{\n  \"matrix_dimensions\": [\n    30,\n    60\n  ],\n  \"rank\": 30,\n  \"nullity\": 30,\n  \"nullspace_dimension\": 30,\n  \"expected_rank\": 30,\n  \"expected_nullity\": 30,\n  \"pass\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "49N": [
+   {
+    "script": "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+    "returncode": 0,
+    "seconds": 0.71,
+    "timeout": false,
+    "stdout_tail": "{\n  \"dimensions\": [\n    30,\n    60\n  ],\n  \"rank\": 30,\n  \"nullity\": 30,\n  \"nullspace_dimension\": 30\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+    "returncode": 0,
+    "seconds": 0.63,
+    "timeout": false,
+    "stdout_tail": "{\n  \"symmetric_pairs\": 10,\n  \"equation_count\": 30\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "59": [
+   {
+    "script": "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+    "returncode": 0,
+    "seconds": 1.15,
+    "timeout": false,
+    "stdout_tail": "{\n  \"Gamma^k_0i_minus_H_delta\": \"0\",\n  \"Gamma_lambda_lambda_0\": \"3*Derivative(a(t), t)/a(t)\",\n  \"divergence_11\": \"Derivative(s(t), t) + s(t)*Derivative(a(t), t)/a(t)\",\n  \"divergence_minus_expected\": \"0\",\n  \"solution\": \"Eq(s(t), C1/a(t))\",\n  \"scaling\": {\n    \"S_11\": \"C/a\",\n    \"S^11\": \"C/a^5\",\n    \"S2\": \"C^2/(2*a^6)\",\n    \"sigma_11\": \"2*C/a^3\"\n  }\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "62": [
+   {
+    "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+    "returncode": 0,
+    "seconds": 0.8,
+    "timeout": false,
+    "stdout_tail": "{\n  \"S_lower\": \"a**2*sigma/2\",\n  \"S_upper\": \"sigma/(2*a**2)\",\n  \"S2\": \"sigma**2/8\",\n  \"S2_minus_raw_over_8\": \"0\",\n  \"S2_minus_half_over_4\": \"0\",\n  \"raw_definition\": \"sigma^2 = sigma_ij sigma^ij\",\n  \"half_definition\": \"tilde_sigma^2 = (1/2) sigma_ij sigma^ij\",\n  \"scaling_exponent_a\": \"-6\"\n}\n",
+    "stderr_tail": ""
+   },
+   {
+    "script": "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+    "returncode": 0,
+    "seconds": 1.09,
+    "timeout": false,
+    "stdout_tail": "squared_scaling_from_sigma_squared\": \"-6\"\n      },\n      \"minus_plus_plus_plus\": {\n        \"S_lower\": \"C12/(2*a)\",\n        \"S_upper\": \"C12/(2*a**5)\",\n        \"S_squared\": \"(C12**2 + C13**2 + C23**2)/(4*a**6)\",\n        \"S_lower_scaling_exponent\": \"-1\",\n        \"S_upper_scaling_exponent\": \"-5\",\n        \"S_squared_scaling_exponent\": \"-6\",\n        \"sigma_scaling_exponent\": \"-3\",\n        \"S_squared_scaling_from_sigma_squared\": \"-6\"\n      }\n    },\n    \"computed_exponents\": {\n      \"plus_minus_minus_minus\": {\n        \"S_lower\": \"-1\",\n        \"S_upper\": \"-5\",\n        \"S_squared\": \"-6\",\n        \"sigma\": \"-3\"\n      },\n      \"minus_plus_plus_plus\": {\n        \"S_lower\": \"-1\",\n        \"S_upper\": \"-5\",\n        \"S_squared\": \"-6\",\n        \"sigma\": \"-3\"\n      }\n    }\n  },\n  \"scope\": {\n    \"normalization_identity\": \"A within project definitions (exact algebraic identity)\",\n    \"FLRW_scaling\": \"B under the stated FLRW/homogeneity/transport assumptions\",\n    \"source_variable_equivalence_OK_PBO\": \"C - not established by this calculation\",\n    \"note\": \"The aperture exponent -6 is computed by logarithmic differentiation of S^2(a); the script has no hard-coded exponent or conditional false branch.\"\n  }\n}\n",
+    "stderr_tail": ""
+   }
+  ],
+  "66": [
+   {
+    "script": "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+    "returncode": 0,
+    "seconds": 0.83,
+    "timeout": false,
+    "stdout_tail": "{\n  \"rotation_terms\": \"Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\",\n  \"cancel\": true,\n  \"mu_squared_preserved\": true\n}\n",
+    "stderr_tail": ""
+   }
+  ]
+ },
+ "sandbox_changes": {
+  "research/v4/artifacts/sha256_manifest.json": {
+   "status": "modified"
+  },
+  "research/v4/artifacts/v4_background_comparison.png": {
+   "status": "modified"
+  },
+  "research/v5/artifacts/experiment_results.json": {
+   "status": "modified"
+  },
+  "research/v5/artifacts/sha256_manifest.json": {
+   "status": "modified"
+  },
+  "research/v5/artifacts/v5_geometry_overview.png": {
+   "status": "modified"
+  },
+  "research/v6/artifacts/sha256_manifest.json": {
+   "status": "modified"
+  },
+  "research/v6/artifacts/software_environment.json": {
+   "status": "modified"
+  },
+  "research/v7/artifacts/phase7_results.json": {
+   "status": "modified"
+  },
+  "research/v7/artifacts/sha256_manifest.json": {
+   "status": "modified"
+  },
+  "research/v7/artifacts/validation_summary.json": {
+   "status": "modified"
+  },
+  "research/v7/artifacts/zenodo_hash_comparison.json": {
+   "status": "modified"
+  }
+ }
+}

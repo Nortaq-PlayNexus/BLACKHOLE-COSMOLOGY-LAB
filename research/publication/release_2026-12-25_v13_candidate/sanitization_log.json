@@ -1,0 +1,74 @@
+{
+ "policy": "Historical phase originals (v2-v28) and root application/Phase-1 files are included byte-identical to repository so archived sha256 manifests and hash comparisons remain valid; they retain historical local-path text, documented as archival content in D-010 and not used as clean-room dependencies. Added v13 workspace files (audit outputs/scripts/baseline) are sanitized by replacing local absolute paths with placeholders; original repository files are unchanged. v12.2 payload files were already sanitized.",
+ "replacements": {
+  "<repository> (backslash or slash)": "<REPOSITORY>",
+  "<home>/AppData/Local/Temp/opencode (backslash or slash)": "<TEMPORARY>",
+  "<home> user profile path": "<HOME>",
+  "<backup archive>/BLACKHOLE-COSMOLOGY-LAB (backslash or slash)": "<BACKUP_ARCHIVE>",
+  "<backup archive> prefix": "<BACKUP_ARCHIVE>"
+ },
+ "files_changed_count": 15,
+ "total_replacements": 12,
+ "files": [
+  {
+   "path": "research/full_phase_audit_2026-12-25/baseline/INVENTORY_BEFORE.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/baseline/PHASE_SCRIPT_RUNS_SANDBOX.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/baseline/SOURCE_PHASE_METADATA_2026-12-21.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/baseline/SOURCE_PHASE_REGISTER_2026-12-21.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/baseline/TEST_RUNS_SANDBOX.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/COMPLETE_PHASE_REGISTER.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/PHASE_BY_PHASE_AUDIT.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/PHASE_BY_PHASE_AUDIT.md",
+   "replacements": 7
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/reconstructed/phase49a_primary_evidence.md",
+   "replacements": 1
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/requirements_manifest.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/scripts/baseline_verify.py",
+   "replacements": 1
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/scripts/build_49a_evidence.py",
+   "replacements": 2
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/validation/INDEPENDENT_MATH_AUDIT.json",
+   "replacements": "json-cleaned"
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/validation/pytest_full_audit.log",
+   "replacements": 1
+  },
+  {
+   "path": "research/full_phase_audit_2026-12-25/validation/REPRODUCIBILITY_REPORT.json",
+   "replacements": "json-cleaned"
+  }
+ ]
+}

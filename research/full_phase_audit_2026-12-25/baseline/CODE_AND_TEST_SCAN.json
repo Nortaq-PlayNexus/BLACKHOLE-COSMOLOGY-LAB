@@ -1,0 +1,2022 @@
+{
+ "generated_utc": "2026-12-24T19:50:11Z",
+ "phase_rows": 104,
+ "phase_dirs_linked": 96,
+ "extra_v_dirs_not_in_register": [],
+ "root_tests": [
+  "tests/integration/test_database_and_exports.py",
+  "tests/integration/test_gui_smoke.py",
+  "tests/integration/test_reproducibility.py",
+  "tests/integration/test_sweeps.py",
+  "tests/numerical/test_analytical_solutions.py",
+  "tests/numerical/test_bounce_and_anisotropy.py",
+  "tests/numerical/test_validation.py",
+  "tests/regression/test_provenance.py",
+  "tests/unit/test_equations.py",
+  "tests/unit/test_symbolic_and_independent.py",
+  "tests/unit/test_validation_and_parameters.py"
+ ],
+ "root_test_files_count": 11,
+ "research_python_files": 196,
+ "python_files_with_local_abs_path": [
+  "research/build_zenodo_release_v9_candidate.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_final_manifest_and_check.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_phase29_supplementary_package.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_registers.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_repository_inventory.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/verify_math.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/reassess_phase29.py",
+  "research/v10/validation/run_phase10_validation.py",
+  "research/v11/validation/run_phase11_validation.py",
+  "research/v12/validation/run_phase12_validation.py",
+  "research/v13/validation/build_zenodo_complete_manifest.py",
+  "research/v13/validation/preservation_hardened.py",
+  "research/v13/validation/run_phase13_validation.py",
+  "research/v7/validation/run_phase7_validation.py",
+  "research/v9/validation/run_phase9_validation.py"
+ ],
+ "python_files_with_writes": [
+  "research/build_zenodo_release_v9_candidate.py",
+  "research/provenance/build_chronology.py",
+  "research/provenance/build_repository_inventory.py",
+  "research/provenance/build_snapshot.py",
+  "research/provenance/manifest_verification.py",
+  "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/provenance/verification/verify_antisymmetric_cancellation.py",
+  "research/provenance/verification/verify_h_sector.py",
+  "research/provenance/verification/verify_local_realizability.py",
+  "research/provenance/verification/verify_spin_invariant.py",
+  "research/publication/phase49_mathematical_results/build_release_assets.py",
+  "research/publication/phase49_mathematical_results/build_supplementary.py",
+  "research/publication/phase49_mathematical_results/manuscript_validation.py",
+  "research/publication/phase49_mathematical_results/supplementary/exact_evidence/h_sector_verification.py",
+  "research/publication/phase49_mathematical_results/supplementary/exact_evidence/independent_enumeration.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_antisymmetric_cancellation.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_h_sector.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_local_realizability.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_spin_invariant.py",
+  "research/publication/release_2026-12-25_v12_1_candidate/clean_room_validator.py",
+  "research/publication/release_2026-12-25_v12_2_candidate/clean_room_validator.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/annotate_event_ledger.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_final_manifest_and_check.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_phase29_supplementary_package.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_registers.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_repository_inventory.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_verification_register.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/parse_exports.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/verify_math.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/audit_repository.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/build_updated_registers.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/reassess_phase29.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/validate_all.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v15/verification/spin_averaging_closure.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/remediation_integrity_2026-12-25/scripts/independent_target_checks.py",
+  "research/remediation_integrity_2026-12-25/scripts/theoretical_gap_checks.py",
+  "research/remediation_v12_1_2026-12-25/scripts/build_v12_1_registers.py",
+  "research/remediation_v12_1_2026-12-25/scripts/cosmology_models_v12_1.py",
+  "research/remediation_v12_1_2026-12-25/scripts/independent_target_checks_v12_1.py",
+  "research/remediation_v12_1_2026-12-25/scripts/normalization_audit.py",
+  "research/remediation_v12_1_2026-12-25/scripts/run_validation_v12_1.py",
+  "research/remediation_v12_2_2026-12-25/scripts/build_v12_2_registers.py",
+  "research/remediation_v12_2_2026-12-25/scripts/dirac_branch_closure.py",
+  "research/remediation_v12_2_2026-12-25/scripts/micro_average_derivation.py",
+  "research/remediation_v12_2_2026-12-25/scripts/missing_phase_disposition.py",
+  "research/remediation_v12_2_2026-12-25/scripts/run_validation_v12_2.py",
+  "research/v10/engine/retrospective_calculations.py",
+  "research/v10/validation/run_phase10_validation.py",
+  "research/v10/verification/independent_phase10_audit.py",
+  "research/v11/validation/run_phase11_validation.py",
+  "research/v11/verification/independent_phase11_audit.py",
+  "research/v12/validation/run_phase12_validation.py",
+  "research/v12/verification/independent_phase12_audit.py",
+  "research/v13/validation/build_zenodo_complete_manifest.py",
+  "research/v13/validation/preservation_hardened.py",
+  "research/v13/validation/run_phase13_validation.py",
+  "research/v13/validation/verify_zenodo_complete_manifest.py",
+  "research/v13/verification/independent_phase13_audit.py",
+  "research/v14d/verification/averaging_numerical_checks.py",
+  "research/v15/verification/spin_averaging_closure.py",
+  "research/v2/independent_ec_audit.py",
+  "research/v3/independent_bounce_sensitivity.py",
+  "research/v3/independent_symbolic_ec_audit.py",
+  "research/v4/independent_closed_ec_derivation.py",
+  "research/v4/run_experiments.py",
+  "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/v5/independent_spherical_derivation.py",
+  "research/v5/run_experiments.py",
+  "research/v6/validation/equation_inventory.py",
+  "research/v6/validation/independent_covariant_audit.py",
+  "research/v6/validation/reproduce_phase5_initial_data.py",
+  "research/v6/validation/run_phase6_validation.py",
+  "research/v7/validation/run_phase7_validation.py",
+  "research/v7/verification/independent_phase7_audit.py",
+  "research/v8/validation/run_phase8_validation.py",
+  "research/v8/verification/independent_phase8_audit.py",
+  "research/v9/engine/parameter_space.py",
+  "research/v9/validation/run_phase9_validation.py",
+  "research/v9/verification/independent_phase9_audit.py",
+  "research/zenodo/build_bundle.py",
+  "research/zenodo/build_bundle_v2.py",
+  "research/zenodo/build_bundle_v2_split.py",
+  "research/zenodo/build_phase12_release_candidate.py",
+  "research/zenodo/build_stage_bundles.py",
+  "research/zenodo/publish_stage_chain.py",
+  "research/zenodo/update_zenodo_v2.py",
+  "research/zenodo/upload_zenodo_parts.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/build_zenodo_complete_manifest.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/preservation_hardened.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/run_phase13_validation.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/verify_zenodo_complete_manifest.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/verification/independent_phase13_audit.py",
+  "research/zenodo_release_v9_candidate/payload/research/v14d/verification/averaging_numerical_checks.py"
+ ],
+ "python_files_with_main": [
+  "research/build_zenodo_release_v9_candidate.py",
+  "research/provenance/build_chronology.py",
+  "research/provenance/build_repository_inventory.py",
+  "research/provenance/build_snapshot.py",
+  "research/provenance/manifest_verification.py",
+  "research/provenance/snapshot/files/research/v45_transport_independent_divergence/symbolic_tests.py",
+  "research/provenance/snapshot/files/research/v46_frenkel_counterexample/symbolic_tests.py",
+  "research/provenance/snapshot/files/research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+  "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/provenance/verification/verify_antisymmetric_cancellation.py",
+  "research/provenance/verification/verify_h_sector.py",
+  "research/provenance/verification/verify_local_realizability.py",
+  "research/provenance/verification/verify_spin_invariant.py",
+  "research/publication/phase49_mathematical_results/build_release_assets.py",
+  "research/publication/phase49_mathematical_results/build_supplementary.py",
+  "research/publication/phase49_mathematical_results/manuscript_validation.py",
+  "research/publication/phase49_mathematical_results/supplementary/exact_evidence/constraint_matrix_49f.py",
+  "research/publication/phase49_mathematical_results/supplementary/exact_evidence/h_sector_verification.py",
+  "research/publication/phase49_mathematical_results/supplementary/exact_evidence/independent_enumeration.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_antisymmetric_cancellation.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_h_sector.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_local_realizability.py",
+  "research/publication/phase49_mathematical_results/supplementary/verification/verify_spin_invariant.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/annotate_event_ledger.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_final_manifest_and_check.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_phase29_supplementary_package.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_repository_inventory.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_verification_register.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/parse_exports.py",
+  "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/verify_math.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/audit_repository.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/build_updated_registers.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/reassess_phase29.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/validate_all.py",
+  "research/reconciliation/repository_remediation_2026-12-21/scripts/verify_math_improved.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v15/verification/spin_averaging_closure.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v18/frenkel_preservation.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v21/spin_rotation_check.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v22/spin_density_factor_check.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v26/spin_equation_candidate_test.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v45_transport_independent_divergence/symbolic_tests.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v46_frenkel_counterexample/symbolic_tests.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+  "research/remediation_integrity_2026-12-25/isolated_phase_runs/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+  "research/v10/engine/retrospective_calculations.py",
+  "research/v10/validation/run_phase10_validation.py",
+  "research/v10/verification/independent_phase10_audit.py",
+  "research/v11/validation/run_phase11_validation.py",
+  "research/v11/verification/independent_phase11_audit.py",
+  "research/v12/validation/run_phase12_validation.py",
+  "research/v12/verification/independent_phase12_audit.py",
+  "research/v13/validation/build_zenodo_complete_manifest.py",
+  "research/v13/validation/preservation_hardened.py",
+  "research/v13/validation/run_phase13_preservation_checks.py",
+  "research/v13/validation/run_phase13_validation.py",
+  "research/v13/validation/verify_zenodo_complete_manifest.py",
+  "research/v13/verification/independent_phase13_audit.py",
+  "research/v14c/verification/spin_normalization_checks.py",
+  "research/v14d/verification/averaging_numerical_checks.py",
+  "research/v14d/verification/bounce_causal_boundary_checks.py",
+  "research/v14d/verification/nonzero_spin_characteristics.py",
+  "research/v15/verification/spin_averaging_closure.py",
+  "research/v18/frenkel_preservation.py",
+  "research/v2/independent_ec_audit.py",
+  "research/v21/spin_rotation_check.py",
+  "research/v22/spin_density_factor_check.py",
+  "research/v26/spin_equation_candidate_test.py",
+  "research/v3/independent_bounce_sensitivity.py",
+  "research/v3/independent_symbolic_ec_audit.py",
+  "research/v4/independent_closed_ec_derivation.py",
+  "research/v4/run_experiments.py",
+  "research/v45_transport_independent_divergence/symbolic_tests.py",
+  "research/v46_frenkel_counterexample/symbolic_tests.py",
+  "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+  "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+  "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+  "research/v5/independent_spherical_derivation.py",
+  "research/v5/run_experiments.py",
+  "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+  "research/v6/validation/equation_inventory.py",
+  "research/v6/validation/independent_covariant_audit.py",
+  "research/v6/validation/reproduce_phase5_initial_data.py",
+  "research/v6/validation/run_phase6_validation.py",
+  "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+  "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+  "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+  "research/v7/validation/run_phase7_validation.py",
+  "research/v7/verification/independent_phase7_audit.py",
+  "research/v8/validation/run_phase8_validation.py",
+  "research/v8/verification/independent_phase8_audit.py",
+  "research/v9/engine/parameter_space.py",
+  "research/v9/validation/run_phase9_validation.py",
+  "research/v9/verification/independent_phase9_audit.py",
+  "research/zenodo/build_bundle.py",
+  "research/zenodo/build_bundle_v2.py",
+  "research/zenodo/build_bundle_v2_split.py",
+  "research/zenodo/build_phase12_release_candidate.py",
+  "research/zenodo/build_stage_bundles.py",
+  "research/zenodo/publish_stage_chain.py",
+  "research/zenodo/update_zenodo_v2.py",
+  "research/zenodo/upload_zenodo_parts.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/build_zenodo_complete_manifest.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/preservation_hardened.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/run_phase13_preservation_checks.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/run_phase13_validation.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/validation/verify_zenodo_complete_manifest.py",
+  "research/zenodo_release_v9_candidate/payload/research/v13/verification/independent_phase13_audit.py",
+  "research/zenodo_release_v9_candidate/payload/research/v14c/verification/spin_normalization_checks.py",
+  "research/zenodo_release_v9_candidate/payload/research/v14d/verification/averaging_numerical_checks.py",
+  "research/zenodo_release_v9_candidate/payload/research/v14d/verification/bounce_causal_boundary_checks.py",
+  "research/zenodo_release_v9_candidate/payload/research/v14d/verification/nonzero_spin_characteristics.py"
+ ],
+ "py_files": [
+  {
+   "path": "research/build_zenodo_release_v9_candidate.py",
+   "phase_dir": "",
+   "bytes": 11943,
+   "sha256": "3bb6dd4d4079c0c540c83fbdf67294a7ea30b4239ee4a745f4669ee4b6ea424c",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/build_chronology.py",
+   "phase_dir": "provenance",
+   "bytes": 18909,
+   "sha256": "b1c1da1d517e831f9898be2bfcc2ae79b11fc89ecc71d5b8f25aaa77e01fa13c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/build_repository_inventory.py",
+   "phase_dir": "provenance",
+   "bytes": 14428,
+   "sha256": "c983e6f02549a9f1db53822c746ad675c012008773abe650a97df0b6c74a881e",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/build_snapshot.py",
+   "phase_dir": "provenance",
+   "bytes": 12083,
+   "sha256": "bd1654e03657f4b61751bee7cfefcf50ebce95e54f8ad626ce6443ad5ef544bb",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/manifest_verification.py",
+   "phase_dir": "provenance",
+   "bytes": 4905,
+   "sha256": "122318ddd495e8db85a3460b2f548948e90a38a19e7549f8083b56c53dfe0633",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/snapshot/files/research/v45_transport_independent_divergence/symbolic_tests.py",
+   "phase_dir": "provenance",
+   "bytes": 2328,
+   "sha256": "39b24877c815616263bfbe8cf0745b997a58bc99768de178e777c6718989627d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/snapshot/files/research/v46_frenkel_counterexample/symbolic_tests.py",
+   "phase_dir": "provenance",
+   "bytes": 2098,
+   "sha256": "f1575f0f42c5db65d72f1ef6b677d46a2460e0173d6b34bdaa74382a1e19e9dc",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/snapshot/files/research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+   "phase_dir": "provenance",
+   "bytes": 947,
+   "sha256": "f30eab4e86dae2f71334793ce12bfd60c1cf1568fd7b2348cf4f4d9793a65cd9",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+   "phase_dir": "provenance",
+   "bytes": 1765,
+   "sha256": "854829a2fcc5af72e0dafc83ff14a0013b3e3177f71b4fb1e17ab18b245bc897",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/snapshot/files/research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+   "phase_dir": "provenance",
+   "bytes": 1032,
+   "sha256": "f2aecb0e4f3b60ed89960b463332e23a3ff10f869c9aa79d56d20304e9a1273c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/verification/verify_antisymmetric_cancellation.py",
+   "phase_dir": "provenance",
+   "bytes": 9831,
+   "sha256": "2d32f305b04e15ce3cb9e923aa387cb8c269de6cf73330c3a9bbc6172ddb2b23",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/verification/verify_h_sector.py",
+   "phase_dir": "provenance",
+   "bytes": 6814,
+   "sha256": "ac8d85e5c2667a4d471f61089418cb30943d6f8f2de0407199addbad7862f0dd",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/verification/verify_local_realizability.py",
+   "phase_dir": "provenance",
+   "bytes": 5399,
+   "sha256": "91e9539da72810f0cbe6e0fe2a109b9e51c2d86038941e30a4d73300b1d226e2",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/provenance/verification/verify_spin_invariant.py",
+   "phase_dir": "provenance",
+   "bytes": 7074,
+   "sha256": "363ced8ed206156b9f2fe925f52baafd151697d5c0b13fe62e76b26e1fa0bafb",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/build_release_assets.py",
+   "phase_dir": "publication",
+   "bytes": 3846,
+   "sha256": "ee5ba82fbbeb3947e863ed79deddf06e9a9d6fb954d73989923bc471337df5bc",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/build_supplementary.py",
+   "phase_dir": "publication",
+   "bytes": 7709,
+   "sha256": "de1400f8a2ae0160e9dc3ee8c019e58e2b557c1eb229203f1dc87095074a4a1c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/manuscript_validation.py",
+   "phase_dir": "publication",
+   "bytes": 3711,
+   "sha256": "62721dd51d2f54f96d9d7063bc63b6d1700e176fc67d9b33bd3b5c322aebddd5",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/exact_evidence/constraint_matrix_49f.py",
+   "phase_dir": "publication",
+   "bytes": 947,
+   "sha256": "f30eab4e86dae2f71334793ce12bfd60c1cf1568fd7b2348cf4f4d9793a65cd9",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/exact_evidence/h_sector_verification.py",
+   "phase_dir": "publication",
+   "bytes": 1765,
+   "sha256": "854829a2fcc5af72e0dafc83ff14a0013b3e3177f71b4fb1e17ab18b245bc897",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/exact_evidence/independent_enumeration.py",
+   "phase_dir": "publication",
+   "bytes": 1032,
+   "sha256": "f2aecb0e4f3b60ed89960b463332e23a3ff10f869c9aa79d56d20304e9a1273c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/verification/verify_antisymmetric_cancellation.py",
+   "phase_dir": "publication",
+   "bytes": 9831,
+   "sha256": "2d32f305b04e15ce3cb9e923aa387cb8c269de6cf73330c3a9bbc6172ddb2b23",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/verification/verify_h_sector.py",
+   "phase_dir": "publication",
+   "bytes": 6814,
+   "sha256": "ac8d85e5c2667a4d471f61089418cb30943d6f8f2de0407199addbad7862f0dd",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/verification/verify_local_realizability.py",
+   "phase_dir": "publication",
+   "bytes": 5399,
+   "sha256": "91e9539da72810f0cbe6e0fe2a109b9e51c2d86038941e30a4d73300b1d226e2",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/phase49_mathematical_results/supplementary/verification/verify_spin_invariant.py",
+   "phase_dir": "publication",
+   "bytes": 7074,
+   "sha256": "363ced8ed206156b9f2fe925f52baafd151697d5c0b13fe62e76b26e1fa0bafb",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/publication/release_2026-12-25_v12_1_candidate/clean_room_validator.py",
+   "phase_dir": "publication",
+   "bytes": 20016,
+   "sha256": "98a29e913aaf090933a039d6aa95d2d96a69767146044cf6a4eb363bc07fe415",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/publication/release_2026-12-25_v12_2_candidate/clean_room_validator.py",
+   "phase_dir": "publication",
+   "bytes": 21898,
+   "sha256": "2c9123c8fc7d0a3b99cd27d4d5334f0e2fdbe06f7e6fc485f867b5b35b740075",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/annotate_event_ledger.py",
+   "phase_dir": "reconciliation",
+   "bytes": 8063,
+   "sha256": "d30dcfed6560581d4b878079015b93d4124590685f593854fcc270fe3a216166",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_final_manifest_and_check.py",
+   "phase_dir": "reconciliation",
+   "bytes": 18603,
+   "sha256": "debd3e82d13784443da9b067230c9f2ce9b6f595b0d80c7860edf9199d6437ec",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_phase29_supplementary_package.py",
+   "phase_dir": "reconciliation",
+   "bytes": 12943,
+   "sha256": "f8185d3bb81f34277af1fad9e3ed6d73b2a062f15f5bdc75b219813afeb39d88",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_registers.py",
+   "phase_dir": "reconciliation",
+   "bytes": 115618,
+   "sha256": "f11579169eafda2a27ca94705990c289b13ce19d1e39458769a85d970b3b95a8",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_repository_inventory.py",
+   "phase_dir": "reconciliation",
+   "bytes": 3419,
+   "sha256": "e0c2774e054a124843f8f6ebe1f9376f5804d80b0799384dd94df70f3fce809f",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/build_verification_register.py",
+   "phase_dir": "reconciliation",
+   "bytes": 27323,
+   "sha256": "54e46ba7eadae4340b4d159e02c28766944bdfe724d133e10715ff7e3d15e9ca",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/parse_exports.py",
+   "phase_dir": "reconciliation",
+   "bytes": 20443,
+   "sha256": "a27b64a1213e314511c32098d6a2d620592d075d7238e5e274b11c42255a6ccc",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/blackhole_research_reconciliation_2026-12-21/scripts/verify_math.py",
+   "phase_dir": "reconciliation",
+   "bytes": 41551,
+   "sha256": "559e6ccd3b2761fc4c22145c114411fa8bf2028eeba4588300f81d362c3eb37c",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/repository_remediation_2026-12-21/scripts/audit_repository.py",
+   "phase_dir": "reconciliation",
+   "bytes": 15107,
+   "sha256": "e8e7f0f2d017e2a826a07b2833ae81cf847d81be6546d7b17fde38419f1ea9a7",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/repository_remediation_2026-12-21/scripts/build_updated_registers.py",
+   "phase_dir": "reconciliation",
+   "bytes": 29385,
+   "sha256": "7933e7612e1a4aa7a76872d242c45076cf27226ece62221c97016154f74f5e6b",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/repository_remediation_2026-12-21/scripts/reassess_phase29.py",
+   "phase_dir": "reconciliation",
+   "bytes": 12588,
+   "sha256": "717351f7a40fbbf23d73a97c77a78db0091abd55d15593930b5d93df2ad35bcc",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/repository_remediation_2026-12-21/scripts/validate_all.py",
+   "phase_dir": "reconciliation",
+   "bytes": 15073,
+   "sha256": "9c784a12f15c82c1c167fd86444d5a968e81d341e475ba2a48068b24165b4351",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/reconciliation/repository_remediation_2026-12-21/scripts/verify_math_improved.py",
+   "phase_dir": "reconciliation",
+   "bytes": 53834,
+   "sha256": "9ae11b02464612c054d16bf679bfb399a1a06d5a294ac5c6631eca0e1605bf80",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v15/tests/test_spin_averaging_closure.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1105,
+   "sha256": "3064be86dc35a557b3a54a8a9c05d18329ea1eb4ffcccc2348a77f328d48e939",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v15/verification/spin_averaging_closure.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 3188,
+   "sha256": "9175f4f07edc482b33839e5c4c279967babe30dbd71ca33e1cb1439678cfb98b",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v18/frenkel_preservation.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 871,
+   "sha256": "ec3208855f743e320f78bdeeaa55ddea07b1ac4c1cad291158b32d6a34107d0d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v21/spin_rotation_check.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1102,
+   "sha256": "925702db731f0804389abe70736734a54ae25693c02b978c7aa50283c0c555b7",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v22/spin_density_factor_check.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1344,
+   "sha256": "e1b8255b5d668cfbb87d8e200ffec65906444c23558be274aa3203bc4a5fcb45",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v26/spin_equation_candidate_test.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1199,
+   "sha256": "9f207dbd7a99b07ac5645f4cf25c873886f18630026a5bf72e94f0556848640b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v45_transport_independent_divergence/symbolic_tests.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 2328,
+   "sha256": "39b24877c815616263bfbe8cf0745b997a58bc99768de178e777c6718989627d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v46_frenkel_counterexample/symbolic_tests.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 2098,
+   "sha256": "f1575f0f42c5db65d72f1ef6b677d46a2460e0173d6b34bdaa74382a1e19e9dc",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 947,
+   "sha256": "f30eab4e86dae2f71334793ce12bfd60c1cf1568fd7b2348cf4f4d9793a65cd9",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/h_sector_verification.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1765,
+   "sha256": "854829a2fcc5af72e0dafc83ff14a0013b3e3177f71b4fb1e17ab18b245bc897",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v49n_minimal_h_sector_verification/independent_enumeration.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 1032,
+   "sha256": "f2aecb0e4f3b60ed89960b463332e23a3ff10f869c9aa79d56d20304e9a1273c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 2063,
+   "sha256": "d7dbc904568e5087ecf773f9a61c63dd31e78acd3ef370a3051528612a6b0277",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 885,
+   "sha256": "2cceebe80e3ec417719d569355542dab7e38c7ae8a8ac46e6965e2d9ad088344",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 8651,
+   "sha256": "f7b9df7f79053547936d79dbc35deea7d190469409f6807be1dc0a6a0961799b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/isolated_phase_runs/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 870,
+   "sha256": "741797372baa5f6a1627d9f239978532799dfacf35c4d819aea4f380e7e19f1c",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/scripts/independent_target_checks.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 36757,
+   "sha256": "9b9183505c0dd4701e8930b0991f9d295aa5a0e77df11bd5c2b8cf390da419d6",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/scripts/theoretical_gap_checks.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 29358,
+   "sha256": "65eb7a60c0c03d3620a7de9c45948c57c7c38e82e45d0b86d24fdd2538dc9ceb",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_integrity_2026-12-25/tests/test_remediation_regressions.py",
+   "phase_dir": "remediation_integrity_2026-12-25",
+   "bytes": 4834,
+   "sha256": "5d28bf7583f1d131dafb945f228fc4e4949d1e3a8f191c96c6579c82bee1a3e6",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/scripts/build_v12_1_registers.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 26597,
+   "sha256": "79d0fae1c03c4903e2c70e3d83affde08d8f4c68f0b9285d50fd5f9d2cf0a7a3",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/scripts/cosmology_models_v12_1.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 10182,
+   "sha256": "1a4c7a52371fe9d96bc0637e419cbbcb2bcf03dd349215c6933f953cc760eb8d",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/scripts/independent_target_checks_v12_1.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 17092,
+   "sha256": "fea6df011a9bc562124901d14933240b10bef44d6e63b9defbd82fe36ebb39ef",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/scripts/normalization_audit.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 12451,
+   "sha256": "39caaa7042667b2def5023c0152ffa7f9e377c83f7e871fb58e90ab79c11e292",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/scripts/run_validation_v12_1.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 6450,
+   "sha256": "4617acbccc8d3e0f290a90b1a45749b8466e294c4ffe65f63b00ee9da92d7ec4",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_1_2026-12-25/tests/test_v12_1_regressions.py",
+   "phase_dir": "remediation_v12_1_2026-12-25",
+   "bytes": 14265,
+   "sha256": "b0b6c70826b445efac5f293ba2af4c3197f27cdb2b276de1cbeac77247dcaf2f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/scripts/build_v12_2_registers.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 22648,
+   "sha256": "5e7e9cbf541158aba5404c93cbec5eec3761aaaee5c5b1a5e4ea51921225cb70",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/scripts/dirac_branch_closure.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 9038,
+   "sha256": "59df3cb2ddf7967e3fc7ce720704fd09319eaf66b6eb3496b0df991eb76157e4",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/scripts/micro_average_derivation.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 9552,
+   "sha256": "f334593df1999d7640b83d31324dc8bdfcb7b123e9d6dcfdc9935ae294f3b659",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/scripts/missing_phase_disposition.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 5411,
+   "sha256": "a4b4215789cbcc762c78d2cb0e8b10119c381b57585f5871985f76716b50a138",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/scripts/run_validation_v12_2.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 4978,
+   "sha256": "00c72762b939780c4d4a79d619c23bdbb0d0036ee55103d46374e369fe36858f",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": false
+  },
+  {
+   "path": "research/remediation_v12_2_2026-12-25/tests/test_v12_2_resolutions.py",
+   "phase_dir": "remediation_v12_2_2026-12-25",
+   "bytes": 8570,
+   "sha256": "7ca9d7a1a7e0d79aa9d9c423692e5a716b457b2d065c6d5d33f9270eeca6dc51",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/__init__.py",
+   "phase_dir": "v10",
+   "bytes": 67,
+   "sha256": "80c4174a618aee92bcda5a053f50e1c8bb720d267255bf983102e014a6d9acd7",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/engine/__init__.py",
+   "phase_dir": "v10",
+   "bytes": 55,
+   "sha256": "c9f028cce59e7d8e8a971ae1f08855d892971a00d7e7d757b9a3a003c0228cee",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/engine/retrospective_calculations.py",
+   "phase_dir": "v10",
+   "bytes": 17913,
+   "sha256": "d2233955f4e0cdc1b5f98da01aafd06ea713206b00b9a406a1b2fb1e74bc6958",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v10/tests/__init__.py",
+   "phase_dir": "v10",
+   "bytes": 22,
+   "sha256": "1382c61d2196cb7a79c468d38f3f70ec4deeee19d801494e422becc151b475d3",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/tests/test_phase10.py",
+   "phase_dir": "v10",
+   "bytes": 5891,
+   "sha256": "e4ec836a901a837a35d698c72c3d8b879564c5c5a7bca737817c5f4a9f4f1ea2",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/validation/__init__.py",
+   "phase_dir": "v10",
+   "bytes": 51,
+   "sha256": "c84fb4a1bffa6d0fb639cf6cc2fc1c1d8daa1f5a4ef431763793ebb2a1543bd8",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/validation/run_phase10_validation.py",
+   "phase_dir": "v10",
+   "bytes": 13186,
+   "sha256": "0e8eadab2f815bf475df32030e711578813574a9ec87857067dc7395d437ec7c",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v10/verification/__init__.py",
+   "phase_dir": "v10",
+   "bytes": 50,
+   "sha256": "3798cc7d7cd015f259023072a7764a3a3bc20c15e1f01f92e7a947d13eb0e868",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v10/verification/independent_phase10_audit.py",
+   "phase_dir": "v10",
+   "bytes": 15525,
+   "sha256": "efded9b73a661c41d4fc9fe8fd037ecd61ab1402cdd5d88165feed30a16d2cd4",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v11/__init__.py",
+   "phase_dir": "v11",
+   "bytes": 68,
+   "sha256": "07cee8f2f276450f9b47f3fa91835cf462333cd2219dc115f373a0878b4abf7e",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v11/tests/__init__.py",
+   "phase_dir": "v11",
+   "bytes": 22,
+   "sha256": "7291024c41037914479906072b599459317eae21abb1a5f03b3969f941a8788d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v11/tests/test_phase11.py",
+   "phase_dir": "v11",
+   "bytes": 2598,
+   "sha256": "fb0a5ab9bca65efc4058855047a316bb569849d85c11ff33486225b432739e33",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v11/validation/__init__.py",
+   "phase_dir": "v11",
+   "bytes": 51,
+   "sha256": "7f367ebfe9237ba9964b2734043364a66362c0bd4b21f71f24b663bf2d6fc85c",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v11/validation/run_phase11_validation.py",
+   "phase_dir": "v11",
+   "bytes": 9225,
+   "sha256": "7a3def23527ecec16c3ff5f1ef16ee0dbcc46e12b834ac4cfe25e539c01e7ac4",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v11/verification/__init__.py",
+   "phase_dir": "v11",
+   "bytes": 54,
+   "sha256": "1eba896f2d859779c0dfa8006ca0cb066219839a3b4762a2e6eb9233884c5385",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v11/verification/independent_phase11_audit.py",
+   "phase_dir": "v11",
+   "bytes": 10529,
+   "sha256": "f79a7dd05554d846ead4262a62560e660f0eeeba8719cf1fc6454dda6d7c99ef",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v12/__init__.py",
+   "phase_dir": "v12",
+   "bytes": 72,
+   "sha256": "95f18ff3baf9b8801a9a58f6b5418f8b48460327754de191d47ee048cba32fdf",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v12/tests/__init__.py",
+   "phase_dir": "v12",
+   "bytes": 22,
+   "sha256": "c3737476250a349bf3e725e6b6825ae76f6600b0e633a004f258878365b93cc0",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v12/tests/test_phase12.py",
+   "phase_dir": "v12",
+   "bytes": 2666,
+   "sha256": "8f94f294c47871677290d6e16bb2cc4aee6a3af8adbb2d8378f68b52635ce97b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v12/validation/__init__.py",
+   "phase_dir": "v12",
+   "bytes": 51,
+   "sha256": "5d986088bf7135f18687ebcb93f67f885c2e0d8e1132bf69583a3475b672e268",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v12/validation/run_phase12_validation.py",
+   "phase_dir": "v12",
+   "bytes": 8762,
+   "sha256": "91491f8fe35130fbc389df0c350e96664b0be3591c3d3f7b93df85a4ece58214",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v12/verification/__init__.py",
+   "phase_dir": "v12",
+   "bytes": 54,
+   "sha256": "2640a3abb7ab30aff2cb66b71e6552469594db79f571fcf755e7cc79ec9ecdb3",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v12/verification/independent_phase12_audit.py",
+   "phase_dir": "v12",
+   "bytes": 11205,
+   "sha256": "1815e6c3954a6caf0404f03dc8012ed77d7348fa23baba549ba54d41287f6adc",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/tests/test_phase13.py",
+   "phase_dir": "v13",
+   "bytes": 2751,
+   "sha256": "ee362ff0451bbf01d7035a6602c79c23390a39f5e43901e72fa3f1e86bf09976",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v13/validation/build_zenodo_complete_manifest.py",
+   "phase_dir": "v13",
+   "bytes": 6776,
+   "sha256": "bc9a4c997a941639f153fba4696f743ef19988f79e912aa97a90e593e285d8ae",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/validation/preservation_hardened.py",
+   "phase_dir": "v13",
+   "bytes": 18157,
+   "sha256": "b108b0300d0b939ecaaebb7c88dc26f5d427ab8ddb238ab8f4fa6c3d15cad994",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/validation/run_phase13_preservation_checks.py",
+   "phase_dir": "v13",
+   "bytes": 1233,
+   "sha256": "85364ccb46867cc773d5519bf67785d6057b15fcfe747a1b91bf7daade1b4cd7",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/validation/run_phase13_validation.py",
+   "phase_dir": "v13",
+   "bytes": 8817,
+   "sha256": "92b55b3f75191ac63252d35e8d313a2455c291242e6b6e8050614726bf40ecd4",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/validation/verify_zenodo_complete_manifest.py",
+   "phase_dir": "v13",
+   "bytes": 11280,
+   "sha256": "d2db0d57cdfb347a9087f7c5f72f84131593bc3408eded19b2a261af6551a235",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v13/verification/independent_phase13_audit.py",
+   "phase_dir": "v13",
+   "bytes": 11750,
+   "sha256": "9ddc117082546015d707637e365bc3016e4bd41e7019d79d716d49bc38e4f5d7",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v14b/verification/matter_checks.py",
+   "phase_dir": "v14b",
+   "bytes": 1124,
+   "sha256": "cf37cdf2cb328456ba8e10ee9299c0e1747fdf2bcdca69941b61a79c068dbf7e",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v14c/tests/test_phase14c.py",
+   "phase_dir": "v14c",
+   "bytes": 2371,
+   "sha256": "e257bb279767844639afdbbf6aecf3d522c1e1f45f7076c9f3fd9325b878db95",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v14c/verification/spin_normalization_checks.py",
+   "phase_dir": "v14c",
+   "bytes": 2991,
+   "sha256": "ce8ba4e5b987974ea2542cef80ac8f32527a3c0492dc87c9645638cb39ca1d54",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v14d/tests/averaging_tests.py",
+   "phase_dir": "v14d",
+   "bytes": 1503,
+   "sha256": "1e1039de5d3202b185f1f7934a265ff92ab392c75c59b842ab8fd309534dfde4",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v14d/tests/bounce_causal_boundary_tests.py",
+   "phase_dir": "v14d",
+   "bytes": 1187,
+   "sha256": "eeffb87216b5d1f8145c343e5a1eb3572725b1ab85537537a2be41e862d224d1",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v14d/tests/nonzero_spin_tests.py",
+   "phase_dir": "v14d",
+   "bytes": 757,
+   "sha256": "fb34388103e79a1e2970598a40da3fa579d940061863a4ac48df406a4e1e97ea",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v14d/verification/averaging_numerical_checks.py",
+   "phase_dir": "v14d",
+   "bytes": 7041,
+   "sha256": "5ae62c3b58a37401ee902f4b52f9c4ed513c170121cef3cee19a1f8229737bdd",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v14d/verification/bounce_causal_boundary_checks.py",
+   "phase_dir": "v14d",
+   "bytes": 2645,
+   "sha256": "5ded408d4da554d2fb31847cce55eaa2f4647019c55acf37e126cb96cd8b5f4f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v14d/verification/nonzero_spin_characteristics.py",
+   "phase_dir": "v14d",
+   "bytes": 1207,
+   "sha256": "8c92003efef2632019e7de68e50bff1e9c0709850d9f372e39c915a6526e3fcb",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v15/tests/test_spin_averaging_closure.py",
+   "phase_dir": "v15",
+   "bytes": 1105,
+   "sha256": "3064be86dc35a557b3a54a8a9c05d18329ea1eb4ffcccc2348a77f328d48e939",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v15/verification/spin_averaging_closure.py",
+   "phase_dir": "v15",
+   "bytes": 3188,
+   "sha256": "9175f4f07edc482b33839e5c4c279967babe30dbd71ca33e1cb1439678cfb98b",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v18/frenkel_preservation.py",
+   "phase_dir": "v18",
+   "bytes": 871,
+   "sha256": "ec3208855f743e320f78bdeeaa55ddea07b1ac4c1cad291158b32d6a34107d0d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v2/independent_ec_audit.py",
+   "phase_dir": "v2",
+   "bytes": 8884,
+   "sha256": "5e77490566c20eef82deda818696d9541338212a7b15e7d462c1479cf30361c4",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v21/spin_rotation_check.py",
+   "phase_dir": "v21",
+   "bytes": 1102,
+   "sha256": "925702db731f0804389abe70736734a54ae25693c02b978c7aa50283c0c555b7",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v22/spin_density_factor_check.py",
+   "phase_dir": "v22",
+   "bytes": 1344,
+   "sha256": "e1b8255b5d668cfbb87d8e200ffec65906444c23558be274aa3203bc4a5fcb45",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v26/spin_equation_candidate_test.py",
+   "phase_dir": "v26",
+   "bytes": 1199,
+   "sha256": "9f207dbd7a99b07ac5645f4cf25c873886f18630026a5bf72e94f0556848640b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v3/__init__.py",
+   "phase_dir": "v3",
+   "bytes": 69,
+   "sha256": "5ccadef9f9a83bbd595a405ee6b6195c32c8f8124a37e991a433dee325c3e22f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v3/independent_bounce_sensitivity.py",
+   "phase_dir": "v3",
+   "bytes": 9992,
+   "sha256": "11774f9e23ee14363219c0705cd99e457234314450d38fc2acce75989a080ac3",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v3/independent_symbolic_ec_audit.py",
+   "phase_dir": "v3",
+   "bytes": 7422,
+   "sha256": "f154b65d18dc22c2b0a850b813b84baf26d5d43b207e2157a5d2f947a6ad791f",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v3/tests/__init__.py",
+   "phase_dir": "v3",
+   "bytes": 56,
+   "sha256": "3f2122508903e3f5f90b911e86cf32dbec58f542dc547b2b4a1f773544879563",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v3/tests/test_phase3_audit.py",
+   "phase_dir": "v3",
+   "bytes": 1997,
+   "sha256": "3429c58762ed4848689a7f218b982ef578d1e10a6fc53318ce0e54cf685f24e0",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/__init__.py",
+   "phase_dir": "v4",
+   "bytes": 82,
+   "sha256": "853f3ec3819f27a6ca120acf948c32bbd312579a383dabd892dab107872b13ae",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/independent_closed_ec_derivation.py",
+   "phase_dir": "v4",
+   "bytes": 11245,
+   "sha256": "ffd8be141a0fe38173c91a46cfce657c0c9cca71a04b7bd37941afc5a7332921",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v4/run_experiments.py",
+   "phase_dir": "v4",
+   "bytes": 24636,
+   "sha256": "80638e6e0f2d0e85cefc79ee2f3b7cba8bc49273735d07dc659f6471ff9959df",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v4/engine/__init__.py",
+   "phase_dir": "v4",
+   "bytes": 1122,
+   "sha256": "0fa3e75719232ef7bef3e23a93ecec36ecb44bbbebec70087d529ef5c5390312",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/engine/geometry.py",
+   "phase_dir": "v4",
+   "bytes": 6921,
+   "sha256": "1c4e5a24c20565aa708030ce9a09b929b3ee93133e423a67ae41f526d4eabab0",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/engine/integrator.py",
+   "phase_dir": "v4",
+   "bytes": 22139,
+   "sha256": "7c15eed0ccc218b42d5eac87291df5961b459b9f94fd5d1ff196d4110cac8df5",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/engine/model.py",
+   "phase_dir": "v4",
+   "bytes": 11274,
+   "sha256": "f756aafab233ae5d1924ca2e7e3cf8f4bc3612bdfd308f53368e20c7802d51f2",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/tests/__init__.py",
+   "phase_dir": "v4",
+   "bytes": 41,
+   "sha256": "4385cd296afa25d467ce5072e0e63df14782daa2bbb75414d937ef26721eb86f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v4/tests/test_phase4_model.py",
+   "phase_dir": "v4",
+   "bytes": 6718,
+   "sha256": "fee79472cdaf361182b879a78856260a7e2abf38903864b42d409c1f9711c8e1",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v45_transport_independent_divergence/symbolic_tests.py",
+   "phase_dir": "v45_transport_independent_divergence",
+   "bytes": 2328,
+   "sha256": "39b24877c815616263bfbe8cf0745b997a58bc99768de178e777c6718989627d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v46_frenkel_counterexample/symbolic_tests.py",
+   "phase_dir": "v46_frenkel_counterexample",
+   "bytes": 2098,
+   "sha256": "f1575f0f42c5db65d72f1ef6b677d46a2460e0173d6b34bdaa74382a1e19e9dc",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v49f_second_frenkel_reproducibility/constraint_matrix.py",
+   "phase_dir": "v49f_second_frenkel_reproducibility",
+   "bytes": 947,
+   "sha256": "f30eab4e86dae2f71334793ce12bfd60c1cf1568fd7b2348cf4f4d9793a65cd9",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v49n_minimal_h_sector_verification/h_sector_verification.py",
+   "phase_dir": "v49n_minimal_h_sector_verification",
+   "bytes": 1765,
+   "sha256": "854829a2fcc5af72e0dafc83ff14a0013b3e3177f71b4fb1e17ab18b245bc897",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v49n_minimal_h_sector_verification/independent_enumeration.py",
+   "phase_dir": "v49n_minimal_h_sector_verification",
+   "bytes": 1032,
+   "sha256": "f2aecb0e4f3b60ed89960b463332e23a3ff10f869c9aa79d56d20304e9a1273c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v5/independent_spherical_derivation.py",
+   "phase_dir": "v5",
+   "bytes": 13059,
+   "sha256": "91eae939b2f5b329bd8d7aa73e16b1c7499ad21efef02f43e25a7cca25b3e3b1",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v5/run_experiments.py",
+   "phase_dir": "v5",
+   "bytes": 18795,
+   "sha256": "e6f37a3b345638fb560a85b1943f2b3816a32417ac32ff79a6d59378ae1aa35a",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v5/engine/__init__.py",
+   "phase_dir": "v5",
+   "bytes": 824,
+   "sha256": "f196c45be2f7fc2ab3a59c91943e00f8ec3bd92fd6b99ee5bb31941564a6762b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v5/engine/geometry.py",
+   "phase_dir": "v5",
+   "bytes": 2899,
+   "sha256": "97381ae8302ea4c85acd3715b7bd149854b40ca8679aeab4deb709bc331231c6",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v5/engine/initial_data.py",
+   "phase_dir": "v5",
+   "bytes": 24885,
+   "sha256": "17315871f297e495804af5185e9716e1dae9670dff1565bcb3c1d555f7390516",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v5/engine/profiles.py",
+   "phase_dir": "v5",
+   "bytes": 6009,
+   "sha256": "16106f3db9575cf54cfefa0bb529b828f31a80b450fefc0bde9278eb8aa1ec04",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v5/tests/__init__.py",
+   "phase_dir": "v5",
+   "bytes": 41,
+   "sha256": "475974106b4f2a0bce9969ce7532fb328803a6717d70a2b4ba9f1785768d8fbd",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v5/tests/test_phase5_model.py",
+   "phase_dir": "v5",
+   "bytes": 9609,
+   "sha256": "b54ac05e7cb5bfae04b01249ba42c4edae6f4687988033cebc67b2b98793d0ee",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v59_homogeneous_conservation_audit/phase59_symbolic_verification.py",
+   "phase_dir": "v59_homogeneous_conservation_audit",
+   "bytes": 2063,
+   "sha256": "d7dbc904568e5087ecf773f9a61c63dd31e78acd3ef370a3051528612a6b0277",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v6/__init__.py",
+   "phase_dir": "v6",
+   "bytes": 223,
+   "sha256": "e931891a8d5c3834dc314b0961586b8351036170a533a698a5dab1510b3a91da",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v6/tests/__init__.py",
+   "phase_dir": "v6",
+   "bytes": 37,
+   "sha256": "01a1baf05d71ab87c093fa4794d3401c5ff48f89146784d890189267ef5267bb",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v6/tests/test_phase6_gate.py",
+   "phase_dir": "v6",
+   "bytes": 2579,
+   "sha256": "69cbbe9e21b9a45bf04c58198c3bf8aa4e7e05957c1d646189737addcbd52b14",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v6/validation/__init__.py",
+   "phase_dir": "v6",
+   "bytes": 67,
+   "sha256": "4c3c570c6523169f637f290b85b48b54f5a42aa5a56fad20c99a10e985c89e7f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v6/validation/equation_inventory.py",
+   "phase_dir": "v6",
+   "bytes": 10661,
+   "sha256": "65533c44b47582e4beb73cc3d16510ae771f3b6efebdbd1507b05e524ba79ea7",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v6/validation/independent_covariant_audit.py",
+   "phase_dir": "v6",
+   "bytes": 14060,
+   "sha256": "383e932b861c6b21548994f1becc8513861ba3f1f16dc278cc7e3ebbdbd26379",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v6/validation/reproduce_phase5_initial_data.py",
+   "phase_dir": "v6",
+   "bytes": 4911,
+   "sha256": "68b42fbc62826b1d48e85b2c1a2257c13f630c6f8667d38a65eb8afdf2734ed2",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v6/validation/run_phase6_validation.py",
+   "phase_dir": "v6",
+   "bytes": 17841,
+   "sha256": "47b0824d8bfd646377222a418b658d30b21da3680e03985b9e7ebcebcbfcd811",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v62_spin_normalization_audit/phase62_symbolic_verification.py",
+   "phase_dir": "v62_spin_normalization_audit",
+   "bytes": 885,
+   "sha256": "2cceebe80e3ec417719d569355542dab7e38c7ae8a8ac46e6965e2d9ad088344",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v62_spin_normalization_audit/phase62_symbolic_verification_successor_2026-12-21.py",
+   "phase_dir": "v62_spin_normalization_audit",
+   "bytes": 8651,
+   "sha256": "f7b9df7f79053547936d79dbc35deea7d190469409f6807be1dc0a6a0961799b",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v66_material_frame_convention_audit/phase66_symbolic_verification.py",
+   "phase_dir": "v66_material_frame_convention_audit",
+   "bytes": 870,
+   "sha256": "741797372baa5f6a1627d9f239978532799dfacf35c4d819aea4f380e7e19f1c",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/v7/tests/test_phase7_audit.py",
+   "phase_dir": "v7",
+   "bytes": 1693,
+   "sha256": "21cfa71a9051ce2980319cf76d70609e31f1282667abc5df83635cb01d51fefd",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v7/validation/run_phase7_validation.py",
+   "phase_dir": "v7",
+   "bytes": 8369,
+   "sha256": "bdf4b5bc6c0cae641308abd8d57012929fe3b221c4e57522a25d92622125da7a",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v7/verification/independent_phase7_audit.py",
+   "phase_dir": "v7",
+   "bytes": 13058,
+   "sha256": "c43be8715e453e34d2af9ffddaf0ee795c0ab20b3047e3fa30a68e083bf33666",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v8/tests/__init__.py",
+   "phase_dir": "v8",
+   "bytes": 21,
+   "sha256": "d88b5febae016deaf55b4ecb52c400654aeb23878ec66d2dc72c77f79c461c1e",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v8/tests/test_phase8_gate.py",
+   "phase_dir": "v8",
+   "bytes": 2741,
+   "sha256": "6b023439275b14c7725ae846ad0e877ec43c498005b35448fc59449dd6c1ba18",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v8/validation/__init__.py",
+   "phase_dir": "v8",
+   "bytes": 55,
+   "sha256": "c6f792c6a2272080a3a0b59f2b781f05795e112095d9b248486094f10e083b34",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v8/validation/run_phase8_validation.py",
+   "phase_dir": "v8",
+   "bytes": 8792,
+   "sha256": "65999f7ddb416d54fedaeb9e2ac3ae792e1d04fc6d0d0e39b707b1cf01da6086",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v8/verification/__init__.py",
+   "phase_dir": "v8",
+   "bytes": 51,
+   "sha256": "e15bf3024047a352d3e1f00f71de923ea2f059fc1cd8ef7e2f345d4f55106764",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v8/verification/independent_phase8_audit.py",
+   "phase_dir": "v8",
+   "bytes": 16150,
+   "sha256": "d090bb411e9cf7594db345e188bed8ca8bd9e53880f065656a06edecc2ed1a8d",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v9/__init__.py",
+   "phase_dir": "v9",
+   "bytes": 82,
+   "sha256": "7d9e4b5240a68d3b27d0bdd17ac1f43a0d2b07d7dd43ac884edb5a9d099d8791",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/engine/__init__.py",
+   "phase_dir": "v9",
+   "bytes": 80,
+   "sha256": "40ec81583c1013122dbe6826536d2a087b3fc87bc5849ee8a8cebc877f2ee30c",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/engine/parameter_space.py",
+   "phase_dir": "v9",
+   "bytes": 18193,
+   "sha256": "266fb243abda52c220c278fb8f1c9d624508e1e9b84a4c54f46737158a03bc69",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v9/tests/__init__.py",
+   "phase_dir": "v9",
+   "bytes": 21,
+   "sha256": "aa9d6cadb1d6622ebb6bd0a477befa03b709328d9039e7cf1959c09e9b4a66e3",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/tests/test_phase9.py",
+   "phase_dir": "v9",
+   "bytes": 5289,
+   "sha256": "fa63437431801c11716535d09e5ec2c37fbff4789daeb019e17a6994e30f25cf",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/validation/__init__.py",
+   "phase_dir": "v9",
+   "bytes": 50,
+   "sha256": "4e1ceb6634a803593549a46a7f55c58fe31ab95062fd06563eeb9d9551433300",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/validation/run_phase9_validation.py",
+   "phase_dir": "v9",
+   "bytes": 10487,
+   "sha256": "ae229425caf2d12d574bcf611481f07fd052186bcad39278fbe56504bc28c7f2",
+   "local_abs_path": true,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/v9/verification/__init__.py",
+   "phase_dir": "v9",
+   "bytes": 53,
+   "sha256": "c9884561a8e496df5dfb9127d287af37b61e2fc1416a97bcca51873d4fb60b7d",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/v9/verification/independent_phase9_audit.py",
+   "phase_dir": "v9",
+   "bytes": 19361,
+   "sha256": "983108c697da72e5cd63af6c5e904581636a255e1e5fb8e883ceb537f77ec307",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/build_bundle.py",
+   "phase_dir": "zenodo",
+   "bytes": 10604,
+   "sha256": "17eafab80654cdd2fd23e6383c71f3ef4fd9a58582cbc75ae5d1b6604a855f5b",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/build_bundle_v2.py",
+   "phase_dir": "zenodo",
+   "bytes": 10610,
+   "sha256": "5f482520e370f86f6034de95c56844dbfb2fbbf4cd4d9a7155544010448e0cdd",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/build_bundle_v2_split.py",
+   "phase_dir": "zenodo",
+   "bytes": 7704,
+   "sha256": "d37ae4e419788025d6c7755a7a75438cfa85846b2dedc44de2ff4ad0a325fee7",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/build_phase12_release_candidate.py",
+   "phase_dir": "zenodo",
+   "bytes": 4464,
+   "sha256": "4f00944a8a4cd2622ced0e327ef61a35edcf223c1fc1d8c4c3f3a75d64e01554",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/build_stage_bundles.py",
+   "phase_dir": "zenodo",
+   "bytes": 8640,
+   "sha256": "e826c5b34ea482f810e20f2dfb0dc69ef046b5732c13398cfedb56d64ad38e5d",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/publish_stage_chain.py",
+   "phase_dir": "zenodo",
+   "bytes": 8916,
+   "sha256": "37a28bb8c7b3c494622f1eedaddc0b45d8c1735777fc5b0ae90566226a2b2404",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/update_zenodo_v2.py",
+   "phase_dir": "zenodo",
+   "bytes": 5833,
+   "sha256": "75b170c5bcd441fdd5eb058b8eccc4f406d38135028210bb2b771a8eb14ec69c",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo/upload_zenodo_parts.py",
+   "phase_dir": "zenodo",
+   "bytes": 5379,
+   "sha256": "52b99a765fe2f5ed893116f83835f592f61e4ef001c277c5e1aa325818790ff1",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/tests/test_phase13.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 2751,
+   "sha256": "ee362ff0451bbf01d7035a6602c79c23390a39f5e43901e72fa3f1e86bf09976",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/validation/build_zenodo_complete_manifest.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 6706,
+   "sha256": "b49b58704d0e551c340de062f91f50143fe4f73f7bc4f5c301dd89496c7a4f1e",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/validation/preservation_hardened.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 18122,
+   "sha256": "82c33118dac629e5ccc73a1aaf5058aac48fa4973d2f2e9a99fa99b850041391",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/validation/run_phase13_preservation_checks.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 1233,
+   "sha256": "85364ccb46867cc773d5519bf67785d6057b15fcfe747a1b91bf7daade1b4cd7",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/validation/run_phase13_validation.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 8782,
+   "sha256": "313e53f9a8431f2a590f8ccaa612f78398c242585eb012794cb4f019f115a0a3",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/validation/verify_zenodo_complete_manifest.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 11280,
+   "sha256": "d2db0d57cdfb347a9087f7c5f72f84131593bc3408eded19b2a261af6551a235",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v13/verification/independent_phase13_audit.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 11750,
+   "sha256": "9ddc117082546015d707637e365bc3016e4bd41e7019d79d716d49bc38e4f5d7",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14b/verification/matter_checks.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 1124,
+   "sha256": "cf37cdf2cb328456ba8e10ee9299c0e1747fdf2bcdca69941b61a79c068dbf7e",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14c/tests/test_phase14c.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 2371,
+   "sha256": "e257bb279767844639afdbbf6aecf3d522c1e1f45f7076c9f3fd9325b878db95",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14c/verification/spin_normalization_checks.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 2991,
+   "sha256": "ce8ba4e5b987974ea2542cef80ac8f32527a3c0492dc87c9645638cb39ca1d54",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/tests/averaging_tests.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 1503,
+   "sha256": "1e1039de5d3202b185f1f7934a265ff92ab392c75c59b842ab8fd309534dfde4",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/tests/bounce_causal_boundary_tests.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 1187,
+   "sha256": "eeffb87216b5d1f8145c343e5a1eb3572725b1ab85537537a2be41e862d224d1",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/tests/nonzero_spin_tests.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 757,
+   "sha256": "fb34388103e79a1e2970598a40da3fa579d940061863a4ac48df406a4e1e97ea",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": false
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/verification/averaging_numerical_checks.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 7041,
+   "sha256": "5ae62c3b58a37401ee902f4b52f9c4ed513c170121cef3cee19a1f8229737bdd",
+   "local_abs_path": false,
+   "writes_file": true,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/verification/bounce_causal_boundary_checks.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 2645,
+   "sha256": "5ded408d4da554d2fb31847cce55eaa2f4647019c55acf37e126cb96cd8b5f4f",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  },
+  {
+   "path": "research/zenodo_release_v9_candidate/payload/research/v14d/verification/nonzero_spin_characteristics.py",
+   "phase_dir": "zenodo_release_v9_candidate",
+   "bytes": 1207,
+   "sha256": "8c92003efef2632019e7de68e50bff1e9c0709850d9f372e39c915a6526e3fcb",
+   "local_abs_path": false,
+   "writes_file": false,
+   "has_main": true
+  }
+ ]
+}

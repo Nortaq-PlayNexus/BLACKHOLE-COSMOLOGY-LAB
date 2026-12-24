@@ -1,0 +1,81 @@
+{
+ "generated_utc": "2026-12-24T20:30:09.688469+00:00",
+ "artifact": "v13_full_audit_validation_summary",
+ "command": "python -B -X utf8 research/full_phase_audit_2026-12-25/scripts/run_full_audit.py",
+ "environment": {
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "script_results": {
+  "audit_phase_artifacts.py": {
+   "returncode": 0,
+   "seconds": 2.26,
+   "timeout": false
+  },
+  "independent_math_audit.py": {
+   "returncode": 0,
+   "seconds": 1.91,
+   "timeout": false
+  },
+  "reconstructed_legacy_validation.py": {
+   "returncode": 0,
+   "seconds": 0.19,
+   "timeout": false
+  },
+  "build_defect_register.py": {
+   "returncode": 0,
+   "seconds": 0.08,
+   "timeout": false
+  },
+  "build_complete_phase_register.py": {
+   "returncode": 0,
+   "seconds": 0.22,
+   "timeout": false
+  },
+  "build_audit_reports.py": {
+   "returncode": 0,
+   "seconds": 0.13,
+   "timeout": false
+  }
+ },
+ "phase_register": {
+  "rows": 104,
+  "disposition_counts": {
+   "PASS_WITH_LIMITATIONS": 20,
+   "BLOCKED": 2,
+   "PARTIAL": 68,
+   "UNRESOLVED": 3,
+   "NOT_FOUND": 1,
+   "PASS": 1,
+   "NOT_COMPLETED": 6,
+   "RECONSTRUCTED_AND_VERIFIED": 3
+  }
+ },
+ "math_audit": {
+  "total": 11,
+  "passed": 11,
+  "failed": 0,
+  "status": "ALL PASS"
+ },
+ "legacy_reconstructed": {
+  "phases_checked": 6,
+  "passed": 6,
+  "failed": 0
+ },
+ "defect_counts": {
+  "total_discovered": 24,
+  "repaired": 20,
+  "confirmed_limitation": 3,
+  "resolved_policy": 1,
+  "remaining_actionable": 0
+ },
+ "pytest": {
+  "passed": 12,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "returncode": 0,
+  "log": "validation/pytest_full_audit.log"
+ },
+ "overall_status": "PASS"
+}

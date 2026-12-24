@@ -1,0 +1,65 @@
+{
+ "checklist_id": "V13_FINAL_ZERO_ISSUE_CHECKLIST",
+ "engineering_clean": true,
+ "scientific_completeness": "NOT_COMPLETE (legitimate open theoretical programmes U-05..U-08; not engineering defects)",
+ "criteria": {
+  "zero_failing_applicable_tests": {
+   "status": "PASS",
+   "detail": "Root 24/24 (app env), phase tests all pass; v12.1 archive tests 11/11 in extracted clean room; v12.1 repo-tree failures N/A documented."
+  },
+  "zero_unexplained_skipped_tests": {
+   "status": "PASS",
+   "detail": "No skips in executed suites; v14d initial pytest selection 0 collected because filenames lack test_ prefix, explicit files run 11/11 pass; v12.1 tree N/A."
+  },
+  "zero_broken_internal_references": {
+   "status": "PASS",
+   "detail": "All 104 canonical phase labels resolve; all dependency refs in register resolve; report files exist for all 96 directories; v10 archive 4 sanitized members documented."
+  },
+  "zero_missing_declared_dependencies": {
+   "status": "PASS",
+   "detail": "Two declared profiles (app requirements.txt; research v12.2 manifest) installed in fresh venvs; app GUI dependency declared."
+  },
+  "zero_checksum_manifest_mismatches": {
+   "status": "PASS",
+   "detail": "All preserved archives match expected SHA-256; v12.2 candidate 234/234; v13 candidate verified in clean room."
+  },
+  "zero_reproducibility_discrepancies": {
+   "status": "PASS",
+   "detail": "Numeric artifacts match; only PNG bytes vary with matplotlib version and environment metadata; documented volatile fields."
+  },
+  "zero_undocumented_local_path_dependencies": {
+   "status": "PASS",
+   "detail": "15 historical scripts and 34 phase files documented (D-010); v13 harness/candidate path-free; historical originals preserved."
+  },
+  "zero_contradictory_release_metadata": {
+   "status": "PASS",
+   "detail": "v13 metadata consistent with 104-row register and 49A NOT_COMPLETED; v12.2 error documented D-008."
+  },
+  "zero_unrecorded_phase_dependencies": {
+   "status": "PASS",
+   "detail": "Dependency edges extracted and verified; defect/supersession register maps corrections to affected phases."
+  },
+  "zero_known_defects_falsely_represented_as_resolved": {
+   "status": "PASS",
+   "detail": "Defect register 23: 19 repaired, 3 confirmed limitations, 1 policy; 0 remaining actionable. Open theoretical U-05..U-08 explicitly NOT_RESOLVED."
+  }
+ },
+ "defect_counts": {
+  "total_discovered": 24,
+  "repaired": 20,
+  "confirmed_limitation": 3,
+  "resolved_policy": 1,
+  "remaining_actionable": 0
+ },
+ "disposition_counts": {
+  "PASS_WITH_LIMITATIONS": 20,
+  "BLOCKED": 2,
+  "PARTIAL": 68,
+  "UNRESOLVED": 3,
+  "NOT_FOUND": 1,
+  "PASS": 1,
+  "NOT_COMPLETED": 6,
+  "RECONSTRUCTED_AND_VERIFIED": 3
+ },
+ "clean_room_status": "PASS: candidate clean_room_validation.json 8/8 checks and 5/5 independent rederivations; extraction 871/871 PASS"
+}

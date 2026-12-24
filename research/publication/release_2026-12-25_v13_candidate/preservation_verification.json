@@ -1,0 +1,33 @@
+{
+ "verification_id": "V13_PRESERVATION_AND_RELATIONSHIP_CHECK",
+ "generated_utc": "2026-12-24T20:30:29Z",
+ "v11_archive_sha256": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
+ "v11_archive_unchanged": true,
+ "v10_archive_sha256": "ba99212f01d8cdc187e4a2e88f6fdd2767c807587612c7678aeb45de08ea366c",
+ "v10_archive_unchanged": true,
+ "v12_0_candidate_archive_sha256": "2285d9972cd49f6d6279000849b84ff915c3abe594f522ed84bafc174f3eebeb",
+ "v12_0_candidate_archive_unchanged": true,
+ "v12_0_candidate_directory_unchanged": true,
+ "v12_1_candidate_archive_sha256": "9b2bcaa4f9e4365720cf0d524a5df454cf319705f075a773f56b6fe379572edc",
+ "v12_1_candidate_archive_unchanged": true,
+ "v12_1_candidate_directory_unchanged_vs_commit_efc7f50": true,
+ "v12_2_candidate_archive_sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+ "v12_2_candidate_archive_unchanged": true,
+ "v12_2_candidate_directory_unchanged_vs_commit_ed84a5c": true,
+ "emergency_preservation_archive_sha256": "e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471",
+ "emergency_preservation_archive_unchanged": true,
+ "database_sha256": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
+ "database_unchanged": true,
+ "v13_archive_sha256": "09f82ad9c394d52ef7869b9a6db885dfdcc65d5ff8d7b813193aaced0d62a199",
+ "v13_archive_bytes": 15537122,
+ "v13_payload_files": 871,
+ "payload_relationships": {
+  "v12_2_payload_files_byte_identical": 233,
+  "v12_2_readme_release_replaced": 1,
+  "v12_2_files_changed_other_than_readme": [],
+  "added_files": 637,
+  "v13_workspace_files": 52,
+  "root_app_and_phase_sources_added": 585
+ },
+ "all_preserved": true
+}

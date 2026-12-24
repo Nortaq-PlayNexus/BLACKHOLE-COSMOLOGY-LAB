@@ -1,0 +1,17 @@
+[
+ {
+  "label": "2A",
+  "disposition": "NOT_APPLICABLE",
+  "note": "Hypothetical naming choice in Phase 2 recommendations; no task, prompt, directory or files exist."
+ },
+ {
+  "label": "51A-51J",
+  "disposition": "NOT_FOUND",
+  "note": "Requested Phase 51 sub-deliverables not created; only phase51_report.md and phase51_results.json exist. Not separate canonical phases; recorded as missing sub-deliverables."
+ },
+ {
+  "label": "14A",
+  "disposition": "NOT_APPLICABLE",
+  "note": "No Phase 14A exists; sequence jumps from 14 to 14B; treated as never defined."
+ }
+]

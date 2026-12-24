@@ -1,0 +1,84 @@
+{
+ "manifest_id": "V13_FULL_AUDIT_REQUIREMENTS_MANIFEST_2026-12-25",
+ "scope": "Two declared reproducible environments: research dependency profile for audit/v12.1/v12.2/research tests, and application dependency profile from root requirements.txt for root production/Phase 1 tests incl. GUI.",
+ "research_profile": {
+  "python": "3.12.10",
+  "direct_dependencies": {
+   "sympy": "1.14.0",
+   "numpy": "2.5.4",
+   "scipy": "1.18.1",
+   "pytest": "9.2.0"
+  },
+  "transitive_dependencies": {
+   "mpmath": "1.3.0",
+   "colorama": "0.4.6",
+   "iniconfig": "2.3.1",
+   "packaging": "26.4",
+   "pluggy": "1.7.0",
+   "Pygments": "2.21.1"
+  },
+  "pip_freeze_expected": [
+   "colorama==0.4.6",
+   "iniconfig==2.3.1",
+   "mpmath==1.3.0",
+   "numpy==2.5.4",
+   "packaging==26.4",
+   "pluggy==1.7.0",
+   "Pygments==2.21.1",
+   "pytest==9.2.0",
+   "scipy==1.18.1",
+   "sympy==1.14.0"
+  ],
+  "install_command": "python -m venv venv_research && venv_research/Scripts/python -m pip install --disable-pip-version-check --no-cache-dir sympy==1.14.0 numpy==2.5.4 scipy==1.18.1 pytest==9.2.0",
+  "purpose": "audit harness, reconstructed validators, v12.1/v12.2 validation, legacy phase tests (v3-v15)"
+ },
+ "application_profile": {
+  "python": "3.12.10",
+  "source": "repository root requirements.txt and pyproject.toml (declared pins)",
+  "direct_dependencies": {
+   "numpy": "2.2.3",
+   "scipy": "1.15.2",
+   "sympy": "1.13.3",
+   "matplotlib": "3.10.1",
+   "PySide6": "6.8.2.1",
+   "pyqtgraph": "0.13.7",
+   "pytest": "8.3.5",
+   "pytest-cov": "6.0.0"
+  },
+  "pip_freeze_observed": [
+   "colorama==0.4.6",
+   "contourpy==1.4.0",
+   "coverage==7.18.0",
+   "cycler==0.12.1",
+   "fonttools==4.69.1",
+   "iniconfig==2.3.1",
+   "kiwisolver==1.5.1",
+   "matplotlib==3.10.1",
+   "mpmath==1.3.0",
+   "numpy==2.2.3",
+   "packaging==26.4",
+   "pillow==13.0.0",
+   "pluggy==1.7.0",
+   "pyparsing==3.3.4",
+   "pyqtgraph==0.13.7",
+   "PySide6==6.8.2.1",
+   "PySide6_Addons==6.8.2.1",
+   "PySide6_Essentials==6.8.2.1",
+   "pytest==8.3.5",
+   "pytest-cov==6.0.0",
+   "python-dateutil==4.0.0",
+   "scipy==1.15.2",
+   "shiboken6==6.8.2.1",
+   "sympy==1.13.3",
+   "tzdata==2026.6"
+  ],
+  "install_command": "python -m venv venv_app && venv_app/Scripts/python -m pip install --disable-pip-version-check --no-cache-dir -r requirements.txt",
+  "purpose": "root production/Phase 1 tests 24/24 including offscreen PySide6 GUI smoke test; PNG byte reproducibility"
+ },
+ "clean_room_commands": {
+  "research": "python -B -X utf8 research/full_phase_audit_2026-12-25/scripts/run_full_audit.py",
+  "application": "venv_app/Scripts/python -B -X utf8 -m pytest -q -p no:cacheprovider tests"
+ },
+ "external_inputs_required_to_run_audit": "none for core audit: all necessary archived registers/baseline snapshots are inside the extracted archive. Optional external provenance files (<BACKUP_ARCHIVE> session exports, emergency preservation archive, repository git metadata) are used only for baseline/preservation/primary-export rechecks when present; archived evidence copies support clean-room fallbacks.",
+ "note": "The two exact pin sets are mutually incompatible (sympy 1.13.3 vs 1.14.0, numpy 2.2.3 vs 2.5.4, scipy 1.15.2 vs 1.18.1, pytest 8.3.5 vs 9.2.0); they are kept as separate declared profiles and clean-room venvs."
+}

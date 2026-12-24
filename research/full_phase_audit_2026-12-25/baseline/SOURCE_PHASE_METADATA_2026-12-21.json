@@ -1,0 +1,1158 @@
+{
+ "generated_utc": "2026-12-21T05:48:06Z",
+ "phases": [
+  {
+   "label": "1",
+   "directory": null,
+   "prompts": [
+    0
+   ],
+   "reports": [
+    74
+   ],
+   "outcome": "COMPLETE — v1.0 baseline built and verified"
+  },
+  {
+   "label": "2",
+   "directory": "v2",
+   "prompts": [
+    76
+   ],
+   "reports": [
+    108
+   ],
+   "outcome": "COMPLETE — conditional independent audit"
+  },
+  {
+   "label": "3",
+   "directory": "v3",
+   "prompts": [
+    110
+   ],
+   "reports": [
+    155
+   ],
+   "outcome": "C — defer production expansion/full Tolman implementation"
+  },
+  {
+   "label": "4",
+   "directory": "v4",
+   "prompts": [
+    157
+   ],
+   "reports": [
+    217
+   ],
+   "outcome": "COMPLETE research prototype (conditional scientific scope)"
+  },
+  {
+   "label": "5",
+   "directory": "v5",
+   "prompts": [
+    313
+   ],
+   "reports": [
+    387
+   ],
+   "outcome": "COMPLETE initial-data/local-geometry prototype; full evolution UNRESOLVED"
+  },
+  {
+   "label": "6",
+   "directory": "v6",
+   "prompts": [
+    389
+   ],
+   "reports": [
+    457
+   ],
+   "outcome": "NO-GO — scientific gate failed"
+  },
+  {
+   "label": "7",
+   "directory": "v7",
+   "prompts": [
+    459
+   ],
+   "reports": [
+    548
+   ],
+   "outcome": "NO-GO for solver authorization; conditional closure results"
+  },
+  {
+   "label": "8",
+   "directory": "v8",
+   "prompts": [
+    592
+   ],
+   "reports": [
+    679
+   ],
+   "outcome": "C — NO-GO for dynamical solver"
+  },
+  {
+   "label": "9",
+   "directory": "v9",
+   "prompts": [
+    681
+   ],
+   "reports": [
+    777
+   ],
+   "outcome": "Reproduced incompatibility; no causal spin-supported homogeneous bounce in the investigated model"
+  },
+  {
+   "label": "10",
+   "directory": "v10",
+   "prompts": [
+    779
+   ],
+   "reports": [
+    844
+   ],
+   "outcome": "B — confirmed with qualifications"
+  },
+  {
+   "label": "11",
+   "directory": "v11",
+   "prompts": [
+    934
+   ],
+   "reports": [
+    967
+   ],
+   "outcome": "CONDITIONAL"
+  },
+  {
+   "label": "12",
+   "directory": "v12",
+   "prompts": [
+    969
+   ],
+   "reports": [
+    1005
+   ],
+   "outcome": "PARTIAL/CONDITIONAL — covariance and zero-speed modes; strong hyperbolicity unresolved"
+  },
+  {
+   "label": "13",
+   "directory": "v13",
+   "prompts": [
+    1007,
+    1055,
+    1150
+   ],
+   "reports": [
+    1075,
+    1163
+   ],
+   "outcome": "C — depends on formulation, constraint treatment or closure"
+  },
+  {
+   "label": "14",
+   "directory": "v14",
+   "prompts": [
+    1165
+   ],
+   "reports": [
+    1172
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "14B",
+   "directory": "v14b",
+   "prompts": [
+    1174
+   ],
+   "reports": [
+    1195
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "14C",
+   "directory": "v14c",
+   "prompts": [
+    1197
+   ],
+   "reports": [
+    1206
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "14D",
+   "directory": "v14d",
+   "prompts": [
+    1208
+   ],
+   "reports": [
+    1229
+   ],
+   "outcome": "UNRESOLVED; test-quality defect confirmed in Phase 14C"
+  },
+  {
+   "label": "14E",
+   "directory": "v14e",
+   "prompts": [
+    1231
+   ],
+   "reports": [
+    1236
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "14F",
+   "directory": "v14f",
+   "prompts": [
+    1238
+   ],
+   "reports": [
+    1241
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "15",
+   "directory": "v15",
+   "prompts": [
+    1257
+   ],
+   "reports": [
+    1263
+   ],
+   "outcome": "DERIVATION in reduced model; conditional"
+  },
+  {
+   "label": "16",
+   "directory": "v16",
+   "prompts": [
+    1269,
+    1281,
+    1286
+   ],
+   "reports": [
+    1289
+   ],
+   "outcome": "PARTIAL/UNRESOLVED — source-limited"
+  },
+  {
+   "label": "17",
+   "directory": "v17",
+   "prompts": [
+    1296
+   ],
+   "reports": [
+    1301
+   ],
+   "outcome": "PARTIAL/UNRESOLVED"
+  },
+  {
+   "label": "18",
+   "directory": "v18",
+   "prompts": [
+    1303
+   ],
+   "reports": [
+    1306
+   ],
+   "outcome": "PARTIAL/UNRESOLVED"
+  },
+  {
+   "label": "19",
+   "directory": "v19",
+   "prompts": [
+    1308
+   ],
+   "reports": [
+    1311
+   ],
+   "outcome": "PARTIAL/UNRESOLVED; Phase 18 corrected, magnitude result retained"
+  },
+  {
+   "label": "20",
+   "directory": "v20",
+   "prompts": [
+    1313
+   ],
+   "reports": [
+    1316
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "21",
+   "directory": "v21",
+   "prompts": [
+    1318
+   ],
+   "reports": [
+    1324
+   ],
+   "outcome": "PARTIAL/UNRESOLVED"
+  },
+  {
+   "label": "22",
+   "directory": "v22",
+   "prompts": [
+    1326
+   ],
+   "reports": [
+    1330
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "23",
+   "directory": "v23",
+   "prompts": [
+    1332
+   ],
+   "reports": [
+    1335
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "24",
+   "directory": "v24",
+   "prompts": [
+    1337
+   ],
+   "reports": [
+    1342
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "25",
+   "directory": "v25",
+   "prompts": [
+    1344
+   ],
+   "reports": [
+    1347
+   ],
+   "outcome": "UNRESOLVED"
+  },
+  {
+   "label": "26",
+   "directory": "v26",
+   "prompts": [
+    1349
+   ],
+   "reports": [
+    1353
+   ],
+   "outcome": "UNRESOLVED; source status corrected"
+  },
+  {
+   "label": "27",
+   "directory": "v27",
+   "prompts": [
+    1364
+   ],
+   "reports": [
+    1367
+   ],
+   "outcome": "UNRESOLVED; matrix algebra corrected"
+  },
+  {
+   "label": "28",
+   "directory": "v28",
+   "prompts": [
+    1369
+   ],
+   "reports": [
+    1375
+   ],
+   "outcome": "Visual Eq. (3.31) inspection; UNRESOLVED dotted-index meaning"
+  },
+  {
+   "label": "29",
+   "directory": null,
+   "prompts": [
+    1388
+   ],
+   "reports": [
+    1389
+   ],
+   "outcome": "UNRESOLVED — chat response only; no files created"
+  },
+  {
+   "label": "30",
+   "directory": "v30",
+   "prompts": [
+    1391
+   ],
+   "reports": [
+    1394
+   ],
+   "outcome": "B — PARTIAL DERIVATION"
+  },
+  {
+   "label": "31",
+   "directory": "v31",
+   "prompts": [
+    1396
+   ],
+   "reports": [
+    1402
+   ],
+   "outcome": "C — source-limited / UNRESOLVED"
+  },
+  {
+   "label": "32",
+   "directory": "v32",
+   "prompts": [
+    1404
+   ],
+   "reports": [
+    1406
+   ],
+   "outcome": "C — mathematically underdetermined from available source evidence"
+  },
+  {
+   "label": "33",
+   "directory": "v33_falsification",
+   "prompts": [
+    1411
+   ],
+   "reports": [
+    1413
+   ],
+   "outcome": "UNRESOLVED — no contradiction proven"
+  },
+  {
+   "label": "34",
+   "directory": "v34_variational_reconstruction",
+   "prompts": [
+    1415
+   ],
+   "reports": [
+    1417
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "35",
+   "directory": "v35_source_recovery",
+   "prompts": [
+    1419
+   ],
+   "reports": [
+    1421
+   ],
+   "outcome": "B — established under explicit assumptions; source recovery partial"
+  },
+  {
+   "label": "36",
+   "directory": "v36_spin_current_uniqueness",
+   "prompts": [
+    1423
+   ],
+   "reports": [
+    1425
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "37",
+   "directory": "v37_identifiability",
+   "prompts": [
+    1427
+   ],
+   "reports": [
+    1429
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "38",
+   "directory": "v38_physical_equivalence",
+   "prompts": [
+    1431
+   ],
+   "reports": [
+    1433
+   ],
+   "outcome": "PARTIAL/C — physical equivalence not established"
+  },
+  {
+   "label": "39",
+   "directory": "v39_explicit_transport_test",
+   "prompts": [
+    1440
+   ],
+   "reports": [
+    1442
+   ],
+   "outcome": "PARTIAL/UNRESOLVED"
+  },
+  {
+   "label": "40",
+   "directory": "v40_original_variational_reconstruction",
+   "prompts": [
+    1444
+   ],
+   "reports": [
+    1446
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "41",
+   "directory": "v41_spin_current_reconstruction",
+   "prompts": [
+    1448
+   ],
+   "reports": [
+    1450
+   ],
+   "outcome": "PARTIAL/UNRESOLVED"
+  },
+  {
+   "label": "42",
+   "directory": "v42_effective_fluid_verification",
+   "prompts": [
+    1452
+   ],
+   "reports": [
+    1454
+   ],
+   "outcome": "PARTIAL — source equations B; spin normalization/conversion C"
+  },
+  {
+   "label": "43",
+   "directory": "v43_pbo_derivative_spin",
+   "prompts": [
+    1456
+   ],
+   "reports": [
+    1460
+   ],
+   "outcome": "Exact PBO Eq. (4.7) visually recovered; exact spin equation C"
+  },
+  {
+   "label": "44",
+   "directory": "v44_pbo_conservation",
+   "prompts": [
+    1462
+   ],
+   "reports": [
+    1464
+   ],
+   "outcome": "PARTIAL/C — Eq. (4.7) verification A; complete conservation C"
+  },
+  {
+   "label": "45",
+   "directory": "v45_transport_independent_divergence",
+   "prompts": [
+    1466
+   ],
+   "reports": [
+    1470
+   ],
+   "outcome": "PARTIAL — restricted calculation verified; general divergence C"
+  },
+  {
+   "label": "46",
+   "directory": "v46_frenkel_counterexample",
+   "prompts": [
+    1472
+   ],
+   "reports": [
+    1475
+   ],
+   "outcome": "EXPLICIT COUNTEREXAMPLE — Frenkel alone does not imply divergence zero"
+  },
+  {
+   "label": "47",
+   "directory": "v47_source_dynamics_test",
+   "prompts": [
+    1477
+   ],
+   "reports": [
+    1479
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "48",
+   "directory": "v48_source_notation_resolution",
+   "prompts": [
+    1481
+   ],
+   "reports": [
+    1483
+   ],
+   "outcome": "C — UNDERDETERMINED"
+  },
+  {
+   "label": "49A",
+   "directory": null,
+   "prompts": [
+    1493
+   ],
+   "reports": [
+    1494
+   ],
+   "outcome": "UNRESOLVED — declared unable to complete; no files created"
+  },
+  {
+   "label": "49B",
+   "directory": null,
+   "prompts": [
+    1496
+   ],
+   "reports": [
+    1497
+   ],
+   "outcome": "UNRESOLVED beyond curvature commutator; no files created"
+  },
+  {
+   "label": "49C",
+   "directory": "v49c_second_derivative",
+   "prompts": [
+    1499
+   ],
+   "reports": [
+    1501
+   ],
+   "outcome": "PARTIAL/C"
+  },
+  {
+   "label": "49D",
+   "directory": "v49d_frenkel_rank",
+   "prompts": [
+    1503
+   ],
+   "reports": [
+    1505
+   ],
+   "outcome": "PARTIAL/C"
+  },
+  {
+   "label": "49E",
+   "directory": "v49e_second_frenkel",
+   "prompts": [
+    1507
+   ],
+   "reports": [
+    1509
+   ],
+   "outcome": "PARTIAL — formal rank B; local realizability/divergence C"
+  },
+  {
+   "label": "49F",
+   "directory": "v49f_second_frenkel_reproducibility",
+   "prompts": [
+    1524
+   ],
+   "reports": [
+    1527
+   ],
+   "outcome": "PARTIAL — exact encoded 30×60 rank 30/nullity 30; structure hand-derived; historical audit not completed"
+  },
+  {
+   "label": "49G",
+   "directory": "v49g_divergence_nullspace",
+   "prompts": [
+    1529
+   ],
+   "reports": [
+    1531
+   ],
+   "outcome": "PARTIAL/B restricted — restricted divergence map rank 3, kernel 27"
+  },
+  {
+   "label": "49H",
+   "directory": null,
+   "prompts": [
+    1534
+   ],
+   "reports": [
+    1535
+   ],
+   "outcome": "UNRESOLVED — no files created"
+  },
+  {
+   "label": "49I",
+   "directory": "v49i_general_divergence_derivation",
+   "prompts": [
+    1537
+   ],
+   "reports": [
+    1539
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "49J",
+   "directory": "v49j_curvature_and_symbolic_verification",
+   "prompts": [
+    1541
+   ],
+   "reports": [
+    1543
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "49K",
+   "directory": null,
+   "prompts": [
+    1545
+   ],
+   "reports": [
+    1546
+   ],
+   "outcome": "UNRESOLVED — no files created"
+  },
+  {
+   "label": "49L",
+   "directory": null,
+   "prompts": [
+    1548
+   ],
+   "reports": [
+    1549
+   ],
+   "outcome": "UNRESOLVED — no files created"
+  },
+  {
+   "label": "49M",
+   "directory": null,
+   "prompts": [
+    1551
+   ],
+   "reports": [
+    1552
+   ],
+   "outcome": "UNRESOLVED — no files created"
+  },
+  {
+   "label": "49N",
+   "directory": "v49n_minimal_h_sector_verification",
+   "prompts": [
+    1554
+   ],
+   "reports": [
+    1560
+   ],
+   "outcome": "PASS for the formal H-sector — rank 30, nullity 30"
+  },
+  {
+   "label": "49O",
+   "directory": "v49o_complete_frenkel_source_reconstruction",
+   "prompts": [
+    1562
+   ],
+   "reports": [
+    1564
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "49P",
+   "directory": "v49p_frenkel_source_compatibility",
+   "prompts": [
+    1566
+   ],
+   "reports": [
+    1568
+   ],
+   "outcome": "PARTIAL — temporal source compatibility resolved under assumptions"
+  },
+  {
+   "label": "49Q",
+   "directory": "v49q_curvature_derivative_ordering",
+   "prompts": [
+    1570
+   ],
+   "reports": [
+    1572
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "49R",
+   "directory": "v49r_complete_curvature_compatibility",
+   "prompts": [
+    1574
+   ],
+   "reports": [
+    1576
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "49S",
+   "directory": "v49s_explicit_curvature_source",
+   "prompts": [
+    1578
+   ],
+   "reports": [
+    1580
+   ],
+   "outcome": "PARTIAL — explicit curvature-source placement later corrected by 49T"
+  },
+  {
+   "label": "49T",
+   "directory": "v49t_ordered_symmetric_identity_audit",
+   "prompts": [
+    1582
+   ],
+   "reports": [
+    1584
+   ],
+   "outcome": "Projection mismatch identified — 49S placement corrected"
+  },
+  {
+   "label": "49U",
+   "directory": "v49u_antisymmetric_identity_verification",
+   "prompts": [
+    1586
+   ],
+   "reports": [
+    1588
+   ],
+   "outcome": "Antisymmetric projection is an identity under stated torsion-free convention (hand derivation)"
+  },
+  {
+   "label": "49V",
+   "directory": "v49v_exact_frenkel_decomposition",
+   "prompts": [
+    1590
+   ],
+   "reports": [
+    1592
+   ],
+   "outcome": "PARTIAL — independent verification of decomposition not completed"
+  },
+  {
+   "label": "49W",
+   "directory": "v49w_local_realizability",
+   "prompts": [
+    1594
+   ],
+   "reports": [
+    1596
+   ],
+   "outcome": "A restricted — local realizability of all 30 residual directions in flat constant-u, source-free setting"
+  },
+  {
+   "label": "49X",
+   "directory": "v49x_exact_local_realizability_audit",
+   "prompts": [
+    1598
+   ],
+   "reports": [
+    1600
+   ],
+   "outcome": "Local Frenkel realizability by hand; fixed-magnitude restriction derived; stationarity wording later corrected by 49Y"
+  },
+  {
+   "label": "49Y",
+   "directory": "v49y_spin_invariant_transport_audit",
+   "prompts": [
+    1602
+   ],
+   "reports": [
+    1604
+   ],
+   "outcome": "PARTIAL — Hessian correction; 18/30 survive restricted ideal transport"
+  },
+  {
+   "label": "50",
+   "directory": "v50_covariant_frenkel_transport_compatibility",
+   "prompts": [
+    1606
+   ],
+   "reports": [
+    1608
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "51",
+   "directory": "v51_independent_transport_verification",
+   "prompts": [
+    1610
+   ],
+   "reports": [
+    1613
+   ],
+   "outcome": "PARTIAL — independent exact 30×60 and 42×60 checks; 18-dimensional restricted sector"
+  },
+  {
+   "label": "52",
+   "directory": "v52_expanding_cosmological_spin_compatibility",
+   "prompts": [
+    1615
+   ],
+   "reports": [
+    1617
+   ],
+   "outcome": "PARTIAL — FLRW spin compatibility; later a^-3 scaling claim corrected by Phase 58"
+  },
+  {
+   "label": "53",
+   "directory": "v53_expanding_perturbative_compatibility",
+   "prompts": [
+    1619,
+    1622
+   ],
+   "reports": [
+    1620,
+    1624
+   ],
+   "outcome": "PARTIAL — scaling qualification raised"
+  },
+  {
+   "label": "54",
+   "directory": "v54_spin_variable_reconciliation",
+   "prompts": [
+    1626
+   ],
+   "reports": [
+    1628
+   ],
+   "outcome": "PARTIAL — conflict unresolved; later corrected by 55/58"
+  },
+  {
+   "label": "55",
+   "directory": "v55_source_convention_lock",
+   "prompts": [
+    1633
+   ],
+   "reports": [
+    1636
+   ],
+   "outcome": "PARTIAL — correction S^2=sigma^2/8 under stated definitions"
+  },
+  {
+   "label": "56",
+   "directory": "v56_spin_transport_consistency",
+   "prompts": [
+    1638
+   ],
+   "reports": [
+    1641
+   ],
+   "outcome": "PARTIAL — conditional algebraic contradiction among three stated assumptions"
+  },
+  {
+   "label": "57",
+   "directory": "v57_spin_transport_provenance",
+   "prompts": [
+    1643
+   ],
+   "reports": [
+    1645
+   ],
+   "outcome": "PARTIAL — source provenance of a^-3/a^-6 branches; lower-index claim later corrected"
+  },
+  {
+   "label": "58",
+   "directory": "v58_covariant_divergence_reconstruction",
+   "prompts": [
+    1647
+   ],
+   "reports": [
+    1649
+   ],
+   "outcome": "PASS for corrected analytic divergence; complete conservation not established"
+  },
+  {
+   "label": "59",
+   "directory": "v59_homogeneous_conservation_audit",
+   "prompts": [
+    1651
+   ],
+   "reports": [
+    1654
+   ],
+   "outcome": "PARTIAL — corrected FLRW transport independently verified symbolically; complete conservation C"
+  },
+  {
+   "label": "60",
+   "directory": "v60_action_current_recovery",
+   "prompts": [
+    1656
+   ],
+   "reports": [
+    1658
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "61",
+   "directory": "v61_convention_bridge",
+   "prompts": [
+    1660
+   ],
+   "reports": [
+    1662
+   ],
+   "outcome": "PARTIAL — convention matrix and unresolved source mappings"
+  },
+  {
+   "label": "62",
+   "directory": "v62_spin_normalization_audit",
+   "prompts": [
+    1664
+   ],
+   "reports": [
+    1669
+   ],
+   "outcome": "PARTIAL — notation ambiguity resolved algebraically; source equivalence remains C"
+  },
+  {
+   "label": "63",
+   "directory": "v63_density_weighted_spin_recovery",
+   "prompts": [
+    1671
+   ],
+   "reports": [
+    1673
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "64",
+   "directory": "v64_ok_spin_definition_recovery",
+   "prompts": [
+    1675
+   ],
+   "reports": [
+    1679
+   ],
+   "outcome": "PARTIAL — OK exact spin-density definition recovered"
+  },
+  {
+   "label": "65",
+   "directory": "v65_spin_density_transport_bridge",
+   "prompts": [
+    1681
+   ],
+   "reports": [
+    1683
+   ],
+   "outcome": "B for transport bridge under stated source assumptions; C for full source equivalence"
+  },
+  {
+   "label": "66",
+   "directory": "v66_material_frame_convention_audit",
+   "prompts": [
+    1685
+   ],
+   "reports": [
+    1689
+   ],
+   "outcome": "PARTIAL/C — rotation terms cancel for arbitrary antisymmetric omega in restricted setting"
+  },
+  {
+   "label": "67",
+   "directory": "v67_material_tetrad_equivalence",
+   "prompts": [
+    1691
+   ],
+   "reports": [
+    1693
+   ],
+   "outcome": "B conversion under orthogonal internal transformations; C full source equivalence"
+  },
+  {
+   "label": "68",
+   "directory": "v68_time_dependent_tetrad_equivalence",
+   "prompts": [
+    1695
+   ],
+   "reports": [
+    1697
+   ],
+   "outcome": "Angular-velocity law derived; spin-transport covariance conditional/not proven under sign convention"
+  },
+  {
+   "label": "69",
+   "directory": "v69_angular_velocity_sign_audit",
+   "prompts": [
+    1699
+   ],
+   "reports": [
+    1701
+   ],
+   "outcome": "Angular-velocity transformation confirmed; specific-spin covariance not established under naive contraction"
+  },
+  {
+   "label": "70",
+   "directory": "v70_exact_spin_transport_covariance",
+   "prompts": [
+    1703
+   ],
+   "reports": [
+    1705
+   ],
+   "outcome": "C — residual contraction-dependent, not a verified source-level failure"
+  },
+  {
+   "label": "71",
+   "directory": "v71_dotted_index_source_audit",
+   "prompts": [
+    1707
+   ],
+   "reports": [
+    1709
+   ],
+   "outcome": "C — dotted-index meaning remains unresolved"
+  },
+  {
+   "label": "72",
+   "directory": "v72_original_tensor_notation_audit",
+   "prompts": [
+    1711
+   ],
+   "reports": [
+    1713
+   ],
+   "outcome": "C — dot most parsimoniously typographical separator; covariance unresolved"
+  },
+  {
+   "label": "73",
+   "directory": "v73_master_integrity_audit",
+   "prompts": [
+    1718,
+    1722
+   ],
+   "reports": [
+    1720,
+    1724
+   ],
+   "outcome": "PARTIAL — bounded torsion/curvature audit plus three continuation deliverables"
+  },
+  {
+   "label": "74",
+   "directory": "v74_source_equation_correspondence",
+   "prompts": [
+    1726
+   ],
+   "reports": [
+    1728
+   ],
+   "outcome": "PARTIAL"
+  },
+  {
+   "label": "75",
+   "directory": "v75_energy_momentum_reconstruction",
+   "prompts": [
+    1730
+   ],
+   "reports": [
+    1732
+   ],
+   "outcome": "PARTIAL"
+  }
+ ]
+}
