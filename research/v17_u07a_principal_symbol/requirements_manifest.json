@@ -1,0 +1,11 @@
+{
+ "workspace": "research/v17_u07a_principal_symbol",
+ "programme": "U-07a",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; SymPy symbolic algebra plus NumPy numerical plane-wave and torsion-operator checks."
+}

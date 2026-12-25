@@ -1,0 +1,142 @@
+{
+ "experiment": "U07A_PRINCIPAL_SYMBOL",
+ "generated_utc": "2026-12-25T00:21:45Z",
+ "scope": "Massless Dirac + algebraic Einstein-Cartan-Holst after torsion elimination, linearized about flat space in harmonic gauge; plus reduced ideal spin-fluid acoustic block with Holst q=theta*q_min.",
+ "dirac_principal_symbol": {
+  "clifford_algebra_holds": true,
+  "P_squared_equals_omega2_minus_k2_I": true,
+  "dirac_symbol_determinant": "(kx**2 + ky**2 + kz**2 - omega**2)**2",
+  "dirac_determinant_equals_omega2_minus_k2_squared": true,
+  "dirac_characteristic_roots": "omega = +/- |k|, each with algebraic multiplicity 2",
+  "dirac_to_speed": 1.0
+ },
+ "metric_principal_symbol": {
+  "variables": "10 symmetric trace-reversed metric components in harmonic gauge",
+  "principal_matrix": "(omega^2-k^2) I_10",
+  "determinant": "(k_squared - omega**2)**10",
+  "characteristic_roots": "omega = +/- |k|, each with algebraic multiplicity 10 in this gauge",
+  "gauge_speed": 1.0,
+  "constraints": "4 harmonic constraints C_mu = partial^nu trace-reversed h_{mu nu} = 0; residual gauge remains",
+  "note": "Only the linearized harmonic-gauge system is analysed; physical quotient is standard 2 gravitational polarizations plus Dirac modes, not derived as a nonlinear DOF count here."
+ },
+ "massless_dirac_plane_wave": {
+  "null_momentum_squared": -3.885780586188048e-16,
+  "dirac_matrix_singular_values": [
+   2.740000000000001,
+   2.74,
+   3.1343138605805717e-16,
+   2.4670348307992967e-16
+  ],
+  "massless_dirac_rank": 2,
+  "nullspace_dimension": 2,
+  "stress_divergence_norm": 4.910462595695867e-16,
+  "stress_conserved_on_massless_plane_wave": true,
+  "axial_current_norm": 0.12856089379047175
+ },
+ "torsion_algebraic_operator": {
+  "dimension": 24,
+  "wavevector_dependence": false,
+  "time_derivative_present": false,
+  "beta_checks": [
+   {
+    "beta": 0.25,
+    "operator_rank": 24,
+    "smallest_singular_value": 3.4407636535600523,
+    "largest_singular_value": 4.940763653560053,
+    "invertible": true,
+    "has_spacetime_derivatives": false,
+    "note": "24x24 algebraic torsion operator; independent of wavevector/omega; solved as a constraint, not an evolution equation."
+   },
+   {
+    "beta": 1.0,
+    "operator_rank": 24,
+    "smallest_singular_value": 0.8507810593582121,
+    "largest_singular_value": 2.350781059358213,
+    "invertible": true,
+    "has_spacetime_derivatives": false,
+    "note": "24x24 algebraic torsion operator; independent of wavevector/omega; solved as a constraint, not an evolution equation."
+   },
+   {
+    "beta": 2.0,
+    "operator_rank": 24,
+    "smallest_singular_value": 0.5962912017836258,
+    "largest_singular_value": 2.096291201783626,
+    "invertible": true,
+    "has_spacetime_derivatives": false,
+    "note": "24x24 algebraic torsion operator; independent of wavevector/omega; solved as a constraint, not an evolution equation."
+   },
+   {
+    "beta": -1.0,
+    "operator_rank": 24,
+    "smallest_singular_value": 0.850781059358212,
+    "largest_singular_value": 2.3507810593582126,
+    "invertible": true,
+    "has_spacetime_derivatives": false,
+    "note": "24x24 algebraic torsion operator; independent of wavevector/omega; solved as a constraint, not an evolution equation."
+   },
+   {
+    "beta": 10.0,
+    "operator_rank": 24,
+    "smallest_singular_value": 0.5039936203984452,
+    "largest_singular_value": 2.0039936203984454,
+    "invertible": true,
+    "has_spacetime_derivatives": false,
+    "note": "24x24 algebraic torsion operator; independent of wavevector/omega; solved as a constraint, not an evolution equation."
+   }
+  ],
+  "eliminated_form": "T = A(beta)^(-1) b(psi); no independent propagating torsion mode in this algebraic EC+Holst theory."
+ },
+ "holst_parameter_checks": {
+  "dirac_quartic_coefficient_in_project_kappa": "3*kappa*theta/16",
+  "dirac_quartic_equals_3_kappa_theta_over_16": true,
+  "derivative_order_of_quartic_term": 0,
+  "principal_symbol_contains_theta": false,
+  "interpretation": "In the torsion-eliminated Dirac+Holst system the parameter beta/theta enters only the algebraic torsion solution and zero-derivative four-fermion coupling; it does not change the principal symbol or characteristic speeds."
+ },
+ "constraint_propagation": {
+  "harmonic_gauge_constraints": "C_mu = partial^nu bar{h}_{mu nu} = 0",
+  "metric_principal_operator_scalar": "P_metric = (omega^2-|k|^2) I_10",
+  "constraint_propagation_identity": "box C_mu = -2 kappa partial^nu T_{mu nu}; on-shell free Dirac T is conserved -> box C_mu = 0",
+  "linearized_dirac_stress_conserved": true,
+  "torsion_constraints": "algebraic 24x24 system A(beta) T = source(psi); A(beta) invertible for tested beta -> torsion determined by matter, no torsion constraint propagation",
+  "dirac_constraints": "massless Dirac first-order equation has no extra Hamiltonian constraint beyond evolution; null characteristic cone; mass/quartic terms lower order",
+  "full_nonlinear_constraint_algebra": "NOT DERIVED in U-07a; only linearized principal-symbol/constraint propagation is checked"
+ },
+ "reduced_spin_fluid_acoustic_block": {
+  "q_holst": "alpha*n**2*theta",
+  "W": "-2*alpha*n**2*theta + rho*(w + 1)",
+  "alpha_effective": "alpha*theta",
+  "det_B_minus_lambda_A": "lambda*(2*alpha*lambda**2*n**2*theta - 2*alpha*n**2*theta - lambda**2*rho*w - lambda**2*rho + rho*w**2 + rho*w)",
+  "expected": "lambda*(2*alpha*lambda**2*n**2*theta - 2*alpha*n**2*theta - lambda**2*rho*w - lambda**2*rho + rho*w**2 + rho*w)",
+  "matches_factorized_form": true,
+  "roots": [
+   "-sqrt((-2*alpha*n**2*theta + rho*w**2 + rho*w)/(-2*alpha*n**2*theta + rho*w + rho))",
+   "sqrt((-2*alpha*n**2*theta + rho*w**2 + rho*w)/(-2*alpha*n**2*theta + rho*w + rho))"
+  ],
+  "nonzero_speed_squared": "(2*alpha*n**2*theta - rho*w*(w + 1))/(2*alpha*n**2*theta - rho*(w + 1))",
+  "spin_derivative_coupling_note": "The determinant is independent of any spin-to-acoustic derivative coupling D in the block upper-right; only the geometric multiplicity/Jordan structure of the zero-speed sector can depend on D (Phase 11).",
+  "scope_note": "Reduced ideal zero-background-spin acoustic/spin block only; not the full constrained Einstein-Cartan symbol."
+ },
+ "checks": {
+  "dirac_clifford": true,
+  "dirac_determinant": true,
+  "dirac_plane_wave_null_and_rank": true,
+  "dirac_plane_wave_stress_conserved": true,
+  "torsion_operator_invertible_all_beta": true,
+  "holst_quartic_lower_order": true,
+  "acoustic_block_factorizes_with_theta": true
+ },
+ "summary": {
+  "status": "PASS",
+  "torsion_propagating_modes": 0,
+  "principal_speeds_for_massless_metric_and_dirac_sector": "null cone, |omega|=|k|, speed 1",
+  "holst_effect_on_principal_symbol": "none (theta enters only algebraic torsion solution and zero-derivative quartic coupling)"
+ },
+ "limitations": [
+  "Linearized flat-background Dirac+gravity system in harmonic gauge; no nonlinear full EC well-posedness proof.",
+  "The 10 metric components in harmonic gauge include gauge/longitudinal directions; the physical graviton count (2 polarizations) is standard linearized GR and not derived here as a full nonlinear constraint quotient.",
+  "Massless Dirac plane-wave stress conservation is checked; massive/quartic-interaction lower-order terms are not included in the principal-symbol proof.",
+  "The reduced spin-fluid acoustic block is a separate effective mean-field model (Phase 11), not the full constrained EC symbol; its spin derivative coupling and zero-speed Jordan structure remain partially unresolved.",
+  "No physical DOF count for the full nonlinear Einstein-Cartan system, no strong-hyperbolicity theorem, and no U-08 inhomogeneous claim."
+ ]
+}
