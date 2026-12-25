@@ -1,0 +1,12 @@
+{
+ "workspace": "research/v22_frontier_phase_II",
+ "programme": "Frontier Programme Phase II",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; baseline audit and independent verification use only repository files and declared dependencies. No Zenodo publication authorization is implied."
+}

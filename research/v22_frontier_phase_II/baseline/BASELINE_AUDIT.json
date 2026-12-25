@@ -1,0 +1,77 @@
+{
+ "audit_id": "PHASE_II_BASELINE_AUDIT",
+ "generated_utc": "2026-12-25T03:57:37Z",
+ "git": {
+  "branch": "research/v22-frontier-phase-II",
+  "head": "e0a4e130d65700ce1d483fd1162119233204aef4",
+  "recent": [
+   "e0a4e13 Research(v21): frontier programme Phase I obstructions and conditional reductions",
+   "cf0624e Publish v14.0.0 increment on Zenodo and record receipt (DOI 10.5281/zenodo.25617486)",
+   "21dfb38 Research(v20): scalar perturbation instability of effective spin-fluid bounce",
+   "bb46f72 Research(v19): explicit Dirac canonical-to-Belinfante bridge and Holst quartic term",
+   "d87df9f Research(v18): torsionful Weyssenhoff transport cancellation and FLRW limit",
+   "de347ec Research(v17): principal symbol and constraint checks for Dirac EC-Holst system"
+  ],
+  "scoped_status_before": "?? research/v22_frontier_phase_II/"
+ },
+ "published_baseline": {
+  "version": "14.0.0",
+  "record_id": 25617486,
+  "doi": "10.5281/zenodo.25617486",
+  "concept_doi": "10.5281/zenodo.25312341",
+  "v14_archive_bytes": 111228,
+  "v14_archive_sha256": "5fd8935348f631a75306cc6d44de6f868396c1e8a211fcfdd26c423f3d00d916",
+  "v14_release_assets_bad": []
+ },
+ "preservation_checks": {
+  "v14_archive_manifest": true,
+  "v14_archive_expected_sha": true,
+  "v14_manifest_file_count": true,
+  "v14_assets_all_match": true,
+  "v14_public_receipt_exists": true,
+  "v13_archive_unchanged": true,
+  "v12_2_archive_unchanged": true,
+  "v11_archive_unchanged": true,
+  "database_unchanged": true,
+  "emergency_archive_unchanged": true
+ },
+ "workspace_inventory": {
+  "v14_u05_holst_torsion_elimination": {
+   "files": 8,
+   "bytes": 49862
+  },
+  "v15_u05b_holst_cosmology": {
+   "files": 7,
+   "bytes": 69365
+  },
+  "v16_u05c_nieh_yan_boundary": {
+   "files": 7,
+   "bytes": 29208
+  },
+  "v17_u07a_principal_symbol": {
+   "files": 7,
+   "bytes": 36155
+  },
+  "v18_u06a_torsionful_transport": {
+   "files": 7,
+   "bytes": 34950
+  },
+  "v19_u05d_belinfante_bridge": {
+   "files": 7,
+   "bytes": 28924
+  },
+  "v20_u08a_scalar_perturbations": {
+   "files": 7,
+   "bytes": 29559
+  },
+  "v21_frontier_programme_2026-12-25": {
+   "files": 7,
+   "bytes": 33753
+  },
+  "v22_frontier_phase_II": {
+   "files": 16,
+   "bytes": 67809
+  }
+ },
+ "all_baseline_checks_pass": true
+}
