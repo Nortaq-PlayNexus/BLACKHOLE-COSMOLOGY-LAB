@@ -1,0 +1,81 @@
+{
+ "experiment": "PHASE_IV_SELF_CONSISTENT_PLANAR_WALL",
+ "generated_utc": "2026-12-25T10:18:14Z",
+ "G_delta_LC_mixed": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.5,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.5,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "beta_rows": [
+  {
+   "beta": 0.5,
+   "theta": 0.2,
+   "torsion_jump_nonzero_components": 8,
+   "max_abs_G_delta_difference_from_LC": 5.551115123125783e-17,
+   "normal_components_zero": true,
+   "self_consistent_torsion_contribution_zero": true
+  },
+  {
+   "beta": 1.0,
+   "theta": 0.5,
+   "torsion_jump_nonzero_components": 8,
+   "max_abs_G_delta_difference_from_LC": 5.551115123125783e-17,
+   "normal_components_zero": true,
+   "self_consistent_torsion_contribution_zero": true
+  },
+  {
+   "beta": 2.0,
+   "theta": 0.8,
+   "torsion_jump_nonzero_components": 8,
+   "max_abs_G_delta_difference_from_LC": 5.551115123125783e-17,
+   "normal_components_zero": true,
+   "self_consistent_torsion_contribution_zero": true
+  },
+  {
+   "beta": 10.0,
+   "theta": 0.9900990099009901,
+   "torsion_jump_nonzero_components": 8,
+   "max_abs_G_delta_difference_from_LC": 0.0,
+   "normal_components_zero": true,
+   "self_consistent_torsion_contribution_zero": true
+  },
+  {
+   "beta": 1000000.0,
+   "theta": 0.999999999999,
+   "torsion_jump_nonzero_components": 8,
+   "max_abs_G_delta_difference_from_LC": 5.551115123125783e-17,
+   "normal_components_zero": true,
+   "self_consistent_torsion_contribution_zero": true
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "result": "For a step spin S^{12} sourced through the U-05a Cartan operator A(beta), the induced torsion/contortion step gives zero delta-Einstein contribution to the planar wall for all tested beta (0.5..1e6); normal components vanish. The antisymmetric torsion contribution in the Phase III arbitrary torsion-step toy is not self-consistent with the Cartan source relation and should not be interpreted as a physical spin-step wall stress."
+ },
+ "limitations": [
+  "Planar kinematic test; signature (-,+,+,+) used for delta Einstein while U-05a torsion operator uses (+---) components reinterpreted; sign translation not fully covariant.",
+  "No surface spin stress from eliminating torsion is added separately; only connection jump in Einstein tensor computed.",
+  "Not a full nonlinear horizon/interior wall solution."
+ ]
+}

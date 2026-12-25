@@ -1,0 +1,7 @@
+{
+ "workspace": "research/v24_frontier_phase_IV",
+ "programme": "Phase IV self-consistent planar wall hardening",
+ "python": "3.12.10",
+ "direct_dependencies": {"numpy": "2.5.4", "sympy": "1.14.0", "pytest": "9.2.0"},
+ "notes": "Uses repository-internal U-05a operator helper via relative path; planar kinematic test only."
+}
