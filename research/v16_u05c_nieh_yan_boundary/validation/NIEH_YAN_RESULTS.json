@@ -1,0 +1,163 @@
+{
+ "experiment": "U05C_NIEH_YAN_BOUNDARY",
+ "generated_utc": "2026-12-25T00:16:13Z",
+ "conventions": {
+  "metric": "+---",
+  "epsilon_upper_0123": 1,
+  "epsilon_lower_0123": -1,
+  "identity": "eps^{abcd} R_{abcd}(Gamma) = -(1/2) eps^{abcd} T^e_{ac} T_{ebd} - d_c S^c",
+  "S_c": "S^c = eps^{c a b d} T_{a b d}",
+  "holst_density": "eps^{abcd} R_{abcd}(Gamma)/(2 beta) = QT/(2 beta) - d_c S^c/(2 beta)",
+  "scope": "local identity verified on a flat background with coordinate-dependent polynomial torsion; equivalent local form on curved backgrounds after density factors"
+ },
+ "polynomial_field": {
+  "degree": 2,
+  "independent_torsion_components": 24,
+  "coordinate_variables": [
+   "x0",
+   "x1",
+   "x2",
+   "x3"
+  ],
+  "symbolic_derivatives_computed": true
+ },
+ "point_checks": [
+  {
+   "point": [
+    0.23,
+    -0.41,
+    0.17,
+    0.09
+   ],
+   "R_scalar": 22.249907080000003,
+   "eps_R": 10.15067084,
+   "quadratic_QT": 29.670670840000007,
+   "S_up": [
+    -10.100999999999999,
+    -5.732800000000001,
+    0.5157999999999996,
+    3.4112
+   ],
+   "div_S": 19.519999999999996,
+   "identity_residual": -1.0658141036401503e-14,
+   "constant_torsion_eps_R": 29.67067084,
+   "constant_torsion_residual": -7.105427357601002e-15,
+   "identity_holds_1e-10": true,
+   "constant_reduction_holds_1e-10": true
+  },
+  {
+   "point": [
+    -0.31,
+    0.27,
+    -0.13,
+    0.37
+   ],
+   "R_scalar": 17.31433646,
+   "eps_R": 56.32527284,
+   "quadratic_QT": 68.56527283999998,
+   "S_up": [
+    -2.2754000000000003,
+    2.5607999999999995,
+    -5.2170000000000005,
+    5.4092
+   ],
+   "div_S": 12.239999999999995,
+   "identity_residual": 1.4210854715202004e-14,
+   "constant_torsion_eps_R": 68.56527283999999,
+   "constant_torsion_residual": 1.4210854715202004e-14,
+   "identity_holds_1e-10": true,
+   "constant_reduction_holds_1e-10": true
+  },
+  {
+   "point": [
+    0.07,
+    0.19,
+    -0.29,
+    -0.11
+   ],
+   "R_scalar": 19.52118456,
+   "eps_R": 44.288952280000004,
+   "quadratic_QT": 48.44895228000002,
+   "S_up": [
+    -2.6350000000000002,
+    3.2744000000000004,
+    -0.5322000000000005,
+    3.7632000000000003
+   ],
+   "div_S": 4.159999999999999,
+   "identity_residual": -2.1316282072803006e-14,
+   "constant_torsion_eps_R": 48.44895227999999,
+   "constant_torsion_residual": -2.842170943040401e-14,
+   "identity_holds_1e-10": true,
+   "constant_reduction_holds_1e-10": true
+  }
+ ],
+ "beta_checks": [
+  {
+   "beta": 0.25,
+   "holst_lhs": 20.30134168,
+   "quadratic_rhs": 59.34134168000001,
+   "boundary_rhs": -39.03999999999999,
+   "total_rhs": 20.30134168000002,
+   "residual": -2.1316282072803006e-14,
+   "matches_1e-10": true
+  },
+  {
+   "beta": 1.0,
+   "holst_lhs": 5.07533542,
+   "quadratic_rhs": 14.835335420000003,
+   "boundary_rhs": -9.759999999999998,
+   "total_rhs": 5.075335420000005,
+   "residual": -5.329070518200751e-15,
+   "matches_1e-10": true
+  },
+  {
+   "beta": 2.0,
+   "holst_lhs": 2.53766771,
+   "quadratic_rhs": 7.417667710000002,
+   "boundary_rhs": -4.879999999999999,
+   "total_rhs": 2.5376677100000027,
+   "residual": -2.6645352591003757e-15,
+   "matches_1e-10": true
+  },
+  {
+   "beta": -1.0,
+   "holst_lhs": -5.07533542,
+   "quadratic_rhs": -14.835335420000003,
+   "boundary_rhs": 9.759999999999998,
+   "total_rhs": -5.075335420000005,
+   "residual": 5.329070518200751e-15,
+   "matches_1e-10": true
+  },
+  {
+   "beta": 10.0,
+   "holst_lhs": 0.507533542,
+   "quadratic_rhs": 1.4835335420000004,
+   "boundary_rhs": -0.9759999999999998,
+   "total_rhs": 0.5075335420000007,
+   "residual": -6.661338147750939e-16,
+   "matches_1e-10": true
+  }
+ ],
+ "boundary_analysis": {
+  "bulk_effect": "No change to the U-05a bulk torsion-eliminated theta(beta) result; the Holst quadratic part still scales as theta.",
+  "surface_term": "-(1/(2 beta kappa16)) integral_{boundary} dSigma_c S^c on a region with boundary, for the Holst part.",
+  "variation_on_boundary": "delta S_boundary = -(1/(2 beta kappa16)) integral_boundary dSigma_c delta S^c; free torsion variation requires delta S^c|boundary=0 or a compensating boundary counterterm.",
+  "counterterm": "+(1/(2 beta kappa16)) integral_boundary dSigma_c S^c cancels the on-shell Holst boundary term for a manifold with boundary (up to the chosen orientation/convention).",
+  "closed_or_falloff": "The boundary term vanishes on a closed manifold or with sufficiently rapid torsion falloff/periodic identification; bulk physics is unchanged.",
+  "beta_to_zero": "As beta -> 0, the boundary coefficient 1/beta diverges; the boundary prescription/counterterm becomes essential in the strong-Holst limit, while the bulk theta(beta) -> 0 suppression of quadratic source terms remains.",
+  "sign_orientation_note": "Overall orientation sign follows eps^{0123}=+1; the identity and boundary coefficient are verified numerically in this convention."
+ },
+ "summary": {
+  "status": "PASS",
+  "all_identity_checks": true,
+  "all_constant_reduction_checks": true,
+  "all_beta_checks": true
+ },
+ "limitations": [
+  "The component check uses a flat background with coordinate-dependent polynomial torsion; global curved-boundary terms and densitized epsilon factors require the standard covariant exterior-form treatment and are stated, not independently simulated on a curved 4-manifold.",
+  "No boundary counterterm is added to the action in U-05a/U-05b; those bulk analyses correspond to closed/no-boundary or fixed-torsion boundary conditions.",
+  "No black-hole entropy, torsion charge, junction condition or quantum-gravity claim is made.",
+  "U-05 remains PARTIAL/NOT_RESOLVED overall; this resolves the local Nieh-Yan/boundary decomposition of the Holst action (U-05c)."
+ ]
+}

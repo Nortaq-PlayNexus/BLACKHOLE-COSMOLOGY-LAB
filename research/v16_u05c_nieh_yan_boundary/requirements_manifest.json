@@ -1,0 +1,11 @@
+{
+ "workspace": "research/v16_u05c_nieh_yan_boundary",
+ "programme": "U-05c",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; SymPy symbolic derivatives are evaluated numerically at generic points."
+}
