@@ -1,0 +1,15 @@
+{
+ "register_id": "PHASE_II_CROSS_PROGRAMME_CONSISTENCY_REGISTER",
+ "checks": [
+  {"id": "CP-01", "pair": "Action-derived transport vs phenomenological BHL transport", "status": "CONTRADICTION_OPEN", "detail": "No complete fundamental fluid action; algebraic action has no transport, derivative toy is second-order, Dirac spin current symmetry differs from Weyssenhoff."},
+  {"id": "CP-02", "pair": "Stress-energy vs Hamiltonian constraints", "status": "BLOCKED", "detail": "Nonlinear Dirac-Bergmann/bracket closure not computed; only toy algebraic second-class elimination and free Dirac flat-space Belinfante bridge available."},
+  {"id": "CP-03", "pair": "Spin-current conservation vs Noether identities", "status": "BLOCKED", "detail": "No complete matter action/Noether identity for Weyssenhoff fluid; free-field Dirac identity verified only at flat level."},
+  {"id": "CP-04", "pair": "Torsion elimination vs beta-dependent effective interactions", "status": "CONSISTENT_CONDITIONAL", "detail": "Holst theta(beta) suppression verified in U-05a/b/c; beta=0 boundary/regularization and full NL closure remain open."},
+  {"id": "CP-05", "pair": "Background equations vs perturbation equations", "status": "PARTIAL_NOGO", "detail": "Effective spin-fluid background reproduced; scalar perturbations superluminal/pole/gradient unstable; tensor speed 1; full action-derived perturbations blocked."},
+  {"id": "CP-06", "pair": "Perturbation equations vs numerical evolution", "status": "NOT_PERFORMED", "detail": "No inhomogeneous nonlinear evolution attempted in Phase II; scalar UV instability obstructs effective model."},
+  {"id": "CP-07", "pair": "Junction conditions vs bulk field equations", "status": "PARTIAL", "detail": "Finite-jump formal conditions and non-symmetric RC extrinsic curvature identity; delta spin layer undefined (delta^2); no full nonlinear matching solution."},
+  {"id": "CP-08", "pair": "Horizon conditions vs regularity requirements", "status": "OPEN", "detail": "Spinless vacuum horizons locally torsion-free GR-like; spinning surface layers require regularization; no horizon/interior matching solution."}
+ ],
+ "contradictions_recorded": ["CP-01", "CP-02", "CP-03"],
+ "all_workstreams_independently_confirmed_complete": false
+}
