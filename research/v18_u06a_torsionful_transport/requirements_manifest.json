@@ -1,0 +1,11 @@
+{
+ "workspace": "research/v18_u06a_torsionful_transport",
+ "programme": "U-06a",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; uses cached 24x24 U-05a torsion quadratic forms, numerical tensor checks, and SymPy FLRW verification."
+}
