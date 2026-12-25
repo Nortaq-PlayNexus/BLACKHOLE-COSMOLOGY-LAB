@@ -15,4 +15,4 @@ def test_interacting_counterexample():
     assert len(r["rows"])==9
     assert all(x["R_norm"]<1e-10 for x in r["rows"] if x["lambda"]==0)
     assert all(x["R_norm"]>1.0 for x in r["rows"] if x["lambda"]>0)
-    assert "requires" in r["summary"]["result"] and "ERR-04" in r["summary"]["result"]
+    assert "required" in r["summary"]["result"] and "ERR-04" in r["summary"]["result"]
