@@ -48,7 +48,7 @@ def run():
         rows.append({'trial':trial,'residual_norm':norm,'T_norm':float(np.linalg.norm(T)),'divS_norm':float(np.linalg.norm(divS))})
     ok=all(r['residual_norm']>1e-3 for r in rows)
     return {'experiment':'PHASE_V_OFFSHELL_BELINFANTE_CHECK','generated_utc':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-            'rows':rows,'summary':{'status':'PASS' if ok else 'FAIL','result':'Free-field off-shell residual nonzero; free on-shell Belinfante identity does not automatically extend to interacting quartic theory. Interacting U-05d remains OPEN and is recorded as ERR-04.'},
+            'rows':rows,'summary':{'status':'PASS' if ok else 'FAIL','result':'Free-field off-shell residual nonzero; the free-field identity is on-shell only and does not automatically extend to interacting quartic theory. Interacting U-05d remains OPEN and is recorded as ERR-04.'},
             'limitations':['Does not solve the interacting Noether identity; only proves the free identity is on-shell and cannot be assumed for quartic interactions.','No full material-tetrad action/constraint closure/bounce/horizon solution attempted in this hardening pass.']}
 
 def main():

@@ -1,6 +1,6 @@
 {
  "experiment": "PHASE_V_OFFSHELL_BELINFANTE_CHECK",
- "generated_utc": "2026-12-25T10:43:41Z",
+ "generated_utc": "2026-12-25T10:44:16Z",
  "rows": [
   {
    "trial": 0,
@@ -23,7 +23,7 @@
  ],
  "summary": {
   "status": "PASS",
-  "result": "Free-field off-shell residual nonzero; free on-shell Belinfante identity does not automatically extend to interacting quartic theory. Interacting U-05d remains OPEN and is recorded as ERR-04."
+  "result": "Free-field off-shell residual nonzero; the free-field identity is on-shell only and does not automatically extend to interacting quartic theory. Interacting U-05d remains OPEN and is recorded as ERR-04."
  },
  "limitations": [
   "Does not solve the interacting Noether identity; only proves the free identity is on-shell and cannot be assumed for quartic interactions.",
