@@ -1,0 +1,158 @@
+{
+ "experiment": "U08A_SCALAR_PERTURBATIONS",
+ "generated_utc": "2026-12-25T00:39:17Z",
+ "model_and_assumptions": [
+  "Effective homogeneous spin-fluid FLRW background after torsion elimination (flat radiation + q=alpha n^2, n~a^-3, rho~a^-4).",
+  "Holst/Immirzi parameter enters only through q(beta)=theta q_min and a_b(beta)=sqrt(theta) a_b(infinity).",
+  "Adiabatic barotropic perturbation closure: delta q/q = 2 delta n/n = (3/2) delta rho/rho, giving c_s^2=(4/9-2u)/(4/3-2u), u=q/rho=1/x^2.",
+  "Conformal Newtonian gauge, perfect fluid, no anisotropic stress (Phi=Psi), single scalar potential equation; no entropy, vorticity, vector/tensor or spin-perturbation modes.",
+  "Dimensionless variable x=a/a_b; physical wavenumber enters as K=k a_b."
+ ],
+ "closure_and_cs2": {
+  "closure_derivation": {
+   "delta_q_over_q": "2 delta n/n",
+   "radiation_relation": "delta n/n = (3/4) delta rho/rho",
+   "delta_rho_eff_over_delta_rho": "(-3*alpha*n**2/2 + rho)/rho",
+   "delta_p_eff_over_delta_rho": "(-9*alpha*n**2 + 2*rho)/(6*rho)",
+   "cs2_from_closure": "(9*alpha*n**2 - 2*rho)/(3*(3*alpha*n**2 - 2*rho))"
+  },
+  "cs2_u_formula": "(9*u - 2)/(3*(3*u - 2))",
+  "cs2_x_formula": "(2*x**2 - 9)/(3*(2*x**2 - 3))",
+  "matches_phase11_acoustic_speed": true,
+  "positive_real_x_zeros_of_numerator": [
+   "3*sqrt(2)/2"
+  ],
+  "positive_real_x_poles_of_denominator": [
+   "sqrt(6)/2"
+  ],
+  "cs2_at_bounce_x_eq_1": "7/3",
+  "cs2_as_x_to_infinity": "1/3"
+ },
+ "potential_equation_validation": {
+  "potential_equation": "Phi'' + 3 Hcal(1+c_s^2) Phi' + [2 Hcal' + (1+3c_s^2)Hcal^2 + c_s^2 k^2] Phi = 0",
+  "radiation_equation": "k**2*Phi(eta)/3 + Derivative(Phi(eta), (eta, 2)) + 4*Derivative(Phi(eta), eta)/eta",
+  "radiation_test_solution": "Phi ~ (sin x - x cos x)/x^3, x=k eta/sqrt(3)",
+  "radiation_residual": "0",
+  "radiation_solution_passes": true,
+  "matter_equation": "Derivative(Phi(eta), (eta, 2)) + 6*Derivative(Phi(eta), eta)/eta",
+  "matter_expected_equation": "Derivative(Phi(eta), (eta, 2)) + 6*Derivative(Phi(eta), eta)/eta",
+  "matter_equation_matches": true,
+  "matter_solution": "Phi = C1 + C2/eta^5",
+  "matter_residual": "0",
+  "matter_solution_passes": true
+ },
+ "sample_regimes": [
+  {
+   "x_a_over_a_b": 1.0,
+   "u_q_over_rho": 1.0,
+   "cs2": 2.333333333333333,
+   "regime": "superluminal >1"
+  },
+  {
+   "x_a_over_a_b": 1.1,
+   "u_q_over_rho": 0.8264462809917354,
+   "cs2": 3.7816091954022997,
+   "regime": "superluminal >1"
+  },
+  {
+   "x_a_over_a_b": 1.2259696162629803,
+   "u_q_over_rho": 0.6653353306699964,
+   "cs2": -332.83341662512777,
+   "regime": "gradient instability cs2<0"
+  },
+  {
+   "x_a_over_a_b": 1.5,
+   "u_q_over_rho": 0.4444444444444444,
+   "cs2": -1.0,
+   "regime": "gradient instability cs2<0"
+  },
+  {
+   "x_a_over_a_b": 2.0,
+   "u_q_over_rho": 0.25,
+   "cs2": -0.06666666666666671,
+   "regime": "gradient instability cs2<0"
+  },
+  {
+   "x_a_over_a_b": 2.119199023216083,
+   "u_q_over_rho": 0.22266733422333468,
+   "cs2": -0.0010025060142838814,
+   "regime": "gradient instability cs2<0"
+  },
+  {
+   "x_a_over_a_b": 2.5,
+   "u_q_over_rho": 0.16,
+   "cs2": 0.12280701754385963,
+   "regime": "subluminal 0<cs2<=1/3"
+  },
+  {
+   "x_a_over_a_b": 3.0,
+   "u_q_over_rho": 0.1111111111111111,
+   "cs2": 0.19999999999999998,
+   "regime": "subluminal 0<cs2<=1/3"
+  },
+  {
+   "x_a_over_a_b": 5.0,
+   "u_q_over_rho": 0.04,
+   "cs2": 0.2907801418439716,
+   "regime": "subluminal 0<cs2<=1/3"
+  }
+ ],
+ "wkb_growth": {
+  "instability_band_x": [
+   1.224744871391589,
+   2.1213203435596424
+  ],
+  "instability_band_u": [
+   0.22222222222222227,
+   0.6666666666666667
+  ],
+  "integral_formula": "G(K) = sqrt(3)*K * integral_{x1}^{x2} x sqrt(-c_s^2(x))/sqrt(x^2-1) dx, K=k*a_b",
+  "dimensionless_integral": 1.3754824267622983,
+  "quadrature_error": 3.445910223831561e-12,
+  "coefficient_G_over_K": 2.3824054480704375,
+  "rows_by_K": [
+   {
+    "K_equals_k_a_b": 1.0,
+    "wkb_exponent_G": 2.3824054480704375,
+    "amplification_exp_G": 10.830924781314755
+   },
+   {
+    "K_equals_k_a_b": 10.0,
+    "wkb_exponent_G": 23.824054480704376,
+    "amplification_exp_G": 22215464462.081944
+   },
+   {
+    "K_equals_k_a_b": 100.0,
+    "wkb_exponent_G": 238.24054480704376,
+    "amplification_exp_G": 2.927884734398668e+103
+   },
+   {
+    "K_equals_k_a_b": 1000.0,
+    "wkb_exponent_G": 2382.4054480704376,
+    "amplification_exp_G": ">1e304"
+   }
+  ],
+  "note": "WKB estimate across the negative-c_s^2 band; the exact mode equation is singular at the endpoint c_s^2 pole x=sqrt(3/2), so this is an instability diagnostic rather than a rigorous transfer matrix."
+ },
+ "checks": {
+  "closure_matches_phase11": true,
+  "bounce_cs2_equals_7_over_3": true,
+  "pole_is_sqrt_3_over_2": true,
+  "zero_is_3_over_sqrt_2": true,
+  "radiation_potential_solution": true,
+  "matter_potential_solution": true,
+  "wkb_coefficient_positive": true
+ },
+ "summary": {
+  "status": "PASS",
+  "main_result": "The effective spin-fluid bounce fails linear scalar-perturbation health: c_s^2=7/3>1 at the bounce (superluminal), has a pole at x=sqrt(3/2) (u=2/3), is negative (gradient instability) for sqrt(3/2)<x<sqrt(9/2), and only becomes a healthy 0<c_s^2<=1/3 for x>sqrt(9/2). A WKB estimate across the unstable band gives an amplification exponent G≈2.3824 k a_b.",
+  "holst_effect": "Holst theta rescales a_b (and thus K=k a_b) but does not remove the dimensionless pathologies; for any finite theta>0 high-k modes remain in the unstable band."
+ },
+ "limitations": [
+  "This is a linear scalar perturbation analysis of the effective homogeneous spin-fluid fluid model, not a full inhomogeneous Einstein-Cartan solution.",
+  "The barotropic adiabatic closure and absence of anisotropic stress are model assumptions; spin perturbations, entropy perturbations, anisotropic covariance and torsion perturbations are not included.",
+  "The scalar potential equation has a singular coefficient at c_s^2 pole x=sqrt(3/2); the WKB growth estimate is indicative and not a rigorous mode-matching result.",
+  "No vector/tensor perturbations, no horizon/junction conditions, no black-hole interior or baby-universe claim.",
+  "U-08 remains PARTIAL/NOT_RESOLVED overall; U-08a establishes an instability/no-go diagnostic for linear scalar perturbations of the effective bounce model."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "workspace": "research/v20_u08a_scalar_perturbations",
+ "programme": "U-08a",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "sympy": "1.14.0",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; SymPy symbolic closure/potential checks and SciPy quadrature for the WKB instability estimate."
+}
