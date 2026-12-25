@@ -1,0 +1,32 @@
+{
+ "experiment": "PHASE_V_OFFSHELL_BELINFANTE_CHECK",
+ "generated_utc": "2026-12-25T10:43:41Z",
+ "rows": [
+  {
+   "trial": 0,
+   "residual_norm": 34.77414908555851,
+   "T_norm": 20.33293757404187,
+   "divS_norm": 24.43408422892051
+  },
+  {
+   "trial": 1,
+   "residual_norm": 22.81649356935576,
+   "T_norm": 15.60872794211676,
+   "divS_norm": 14.39640421339745
+  },
+  {
+   "trial": 2,
+   "residual_norm": 23.448974963407476,
+   "T_norm": 15.68166641338187,
+   "divS_norm": 12.528230495671231
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "result": "Free-field off-shell residual nonzero; free on-shell Belinfante identity does not automatically extend to interacting quartic theory. Interacting U-05d remains OPEN and is recorded as ERR-04."
+ },
+ "limitations": [
+  "Does not solve the interacting Noether identity; only proves the free identity is on-shell and cannot be assumed for quartic interactions.",
+  "No full material-tetrad action/constraint closure/bounce/horizon solution attempted in this hardening pass."
+ ]
+}

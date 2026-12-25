@@ -18,7 +18,7 @@
 | Torsion has zero propagating modes in algebraic EC+Holst Dirac | CONDITIONALLY ESTABLISHED | linearized flat harmonic gauge + tested β; nonlinear closure open |
 | Effective spin-fluid bounce scalar `c_s²` path | CONDITIONALLY ESTABLISHED | adiabatic closure only; scalar pathologies are conditional NO-GO (ERR-06) |
 | Delta surface spin → δ² curvature obstruction | PROVEN | distributional product in algebraic Cartan; regularization dependence open |
-| Finite-jump planar RC wall example | NUMERICALLY VERIFIED / illustrative | kinematic, not Cartan-matched solution (ERR-07) |
+| Finite-jump planar RC wall example | NUMERICALLY VERIFIED / illustrative | Phase III arbitrary torsion toy superseded by Phase IV: Cartan-sourced tangential spin step gives zero delta-Einstein torsion contribution for tested β; full matching still open (ERR-12) |
 | Full fundamental spin-fluid action | OPEN | no candidate passes A1–A15 |
 | Full nonlinear EC constraint closure | OPEN/BLOCKED | no nonlinear brackets/DOF count |
 | Complete non-ideal transport | OPEN | telegraph minimal model only; not action-derived |

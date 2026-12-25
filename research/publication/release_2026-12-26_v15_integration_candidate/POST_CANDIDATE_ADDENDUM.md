@@ -1,0 +1,3 @@
+# Post-candidate addendum (after v15 integration candidate build)
+
+This candidate archive was built before Phase IV (`research/v24_frontier_phase_IV/`). Phase IV rechecked the Phase III planar wall using a Cartan-sourced tangential spin step through U-05a `A(β)` and found the self-consistent torsion contribution to the delta Einstein tensor is zero (`max|ΔG|=0`) for tested β = 0.5, 1, 2, 10, 10^6. Thus the Phase III arbitrary torsion-step antisymmetric `G^δ_xy` result is illustrative only, not a physical spin-step wall stress (ERR-12). Any future rebuild of this candidate should include `v24_frontier_phase_IV` and update ERR-07/ERR-12; this directory's existing archive is preserved as a pre-Phase-IV snapshot and remains unpublished.
