@@ -1,0 +1,5 @@
+- [ ] Review errata register ERR-01..ERR-11 (research/integration_2026-12-25 inside archive).
+- [ ] Verify archive bytes 15,713,487 and SHA-256 fc57f20ad9da6c9aa6210e080b60d797262e6940dde7732ce575ab8e4e7c7636 vs manifest/extraction.
+- [ ] Reproduce 95 tests in fresh extraction.
+- [ ] Confirm neutral archive status wording and external publication status protocol.
+- [ ] Confirm no publish without explicit authorization; v13/v14 records untouched.

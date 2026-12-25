@@ -1,0 +1,18 @@
+{
+ "verification_id": "RELEASE_V15_INDEPENDENT_EXTRACTION",
+ "generated_utc": "2026-12-25T09:38:46Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v15-integration-correction.zip",
+ "archive_sha256": "fc57f20ad9da6c9aa6210e080b60d797262e6940dde7732ce575ab8e4e7c7636",
+ "archive_bytes": 15713487,
+ "testzip_bad": null,
+ "manifest_files": 958,
+ "zip_members": 958,
+ "extracted_files": 958,
+ "total_payload_bytes": 33855383,
+ "missing": [],
+ "mismatch": [],
+ "extra": [],
+ "sha256sums_match": true,
+ "forbidden_present": [],
+ "result": "PASS"
+}

@@ -1,0 +1,39 @@
+{
+ "upload_type": "publication",
+ "publication_type": "workingpaper",
+ "title": "BLACKHOLE COSMOLOGY LAB research record: v15.0.0 integration and correction candidate (self-contained v13 baseline, v14-v23 workspaces, errata and master conventions)",
+ "version": "15.0.0",
+ "publication_date": "2026-12-26",
+ "creators": [
+  {
+   "name": "Clark, Nathan",
+   "affiliation": "Independent Researcher",
+   "orcid": "0009-0005-4567-437X"
+  }
+ ],
+ "license": "MIT",
+ "language": "eng",
+ "keywords": [
+  "einstein-cartan theory",
+  "weyssenhoff fluid",
+  "holst term",
+  "research integrity",
+  "errata",
+  "integration",
+  "reproducibility"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.25312341",
+   "relation": "isVersionOf",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25617486",
+   "relation": "isNewVersionOf",
+   "scheme": "doi"
+  }
+ ],
+ "description": "UNPUBLISHED integration/correction release candidate v15.0.0 on concept DOI 10.5281/zenodo.25312341, successor candidate to published v14.0.0 (DOI 10.5281/zenodo.25617486). Self-contained archive bundling the complete v13.0.0 baseline payload (root application, phases 1-75 sources and audit workspace, v12.2 payload) with additive workspaces U-05a/b/c, U-06a, U-05d, U-07a, U-08a, Phase I, Phase II, Phase III and integration errata/conventions/status documents. Fixes presentation contradictions of published v13/v14 archives (pre-publication candidate status text and v14 increment-only scope) in a new neutral archive without modifying published records. Includes errata/qualification register for U-05d interacting Belinfante, U-06a numerical cancellation, U-08a closure dependence and Phase III kinematic planar wall scope. Scientific status remains partial/open: no complete fundamental spin-fluid action, full nonlinear EC constraint closure, complete action-derived non-ideal transport, full inhomogeneous EC bounce solution, horizon or junction solution is claimed. Clean-room extraction PASS, 95 tests pass. Not peer-reviewed. Not published.",
+ "notes": "UNPUBLISHED CANDIDATE v15.0.0. Archive: BLACKHOLE-COSMOLOGY-LAB-research-v15-integration-correction.zip; bytes: 15713487; SHA-256: fc57f20ad9da6c9aa6210e080b60d797262e6940dde7732ce575ab8e4e7c7636; payload files: 958. Neutral root README; publication status maintained externally. Published v13.0.0 and v14.0.0 records remain immutable. No Zenodo publication performed; explicit authorization required."
+}

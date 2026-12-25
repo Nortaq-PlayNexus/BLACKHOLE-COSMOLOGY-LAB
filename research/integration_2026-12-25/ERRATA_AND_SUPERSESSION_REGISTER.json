@@ -1,0 +1,17 @@
+{
+ "register_id": "V15_INTEGRATION_ERRATA_AND_SUPERSESSION",
+ "published_records_immutable": true,
+ "errata": [
+  {"id": "ERR-01", "target": "v13 archive manifest/README", "issue": "Published archive says CANDIDATE - NOT PUBLISHED", "correction": "immutable record; future archives use neutral release wording; publication status maintained outside archive"},
+  {"id": "ERR-02", "target": "v14 archive manifest/README", "issue": "Published archive says CANDIDATE - PREPARED FOR ZENODO PUBLICATION", "correction": "immutable record; v15 integration candidate uses neutral wording"},
+  {"id": "ERR-03", "target": "v14 archive", "issue": "Increment-only 53 files; not self-contained", "correction": "v15 candidate bundles v13 baseline payload plus v14-v23 workspaces and integration docs"},
+  {"id": "ERR-04", "target": "U-05d", "issue": "Interacting quartic Belinfante/Noether extension inferred by derivative counting", "correction": "free-field bridge PROVEN; interacting extension OPEN"},
+  {"id": "ERR-05", "target": "U-06a", "issue": "contortion cancellation verified numerically not symbolically", "correction": "classify NUMERICALLY VERIFIED/CONDITIONALLY ESTABLISHED; symbolic proof and boosted covariance open"},
+  {"id": "ERR-06", "target": "U-08a/Workstream D", "issue": "scalar no-go depends on adiabatic barotropic closure", "correction": "conditional NO-GO for effective closure only; not universal EC theorem"},
+  {"id": "ERR-07", "target": "Phase III planar wall", "issue": "torsion step not Cartan-source matched; (-,+,+,+) signature", "correction": "illustrative kinematic example only; sign translation and self-consistent source open"},
+  {"id": "ERR-08", "target": "U-07a/B", "issue": "linearized flat principal symbol not nonlinear constraint closure", "correction": "nonlinear brackets/DOF count remain OPEN"},
+  {"id": "ERR-09", "target": "version lineage", "issue": "v14 increment plus never-published v12 candidates", "correction": "canonical reading v13 full + v14 increment + later research; v15 candidate self-contained"},
+  {"id": "ERR-10", "target": "GitHub integration", "issue": "default branch v13; v14-v23 only branches; 112 untracked local entries", "correction": "integration branch includes tracked v13-v23 workspaces/docs; preservation manifest inventories 112 entries; untracked files not committed"},
+  {"id": "ERR-11", "target": "conventions", "issue": "mixed (+---) and (-,+,+,+) signatures; beta/kappa/torsion sign variants", "correction": "MASTER_CONVENTION_LEDGER.md records conventions; signs must be translated before combination"}
+ ]
+}

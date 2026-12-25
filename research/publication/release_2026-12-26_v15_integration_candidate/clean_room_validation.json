@@ -1,0 +1,19 @@
+{
+ "validator": "v15_integration_cleanroom",
+ "generated_utc": "2026-12-25T09:39:05Z",
+ "checks": {
+  "extraction": true,
+  "tests_pass": true,
+  "no_caches_after_runs": true,
+  "archive_root_readme_neutral": true
+ },
+ "pytest": {
+  "returncode": 0,
+  "tail": "........................................................................ [ 75%]\n.......................                                                  [100%]\n95 passed in 18.09s"
+ },
+ "caches": [],
+ "summary": {
+  "all_passed": true,
+  "result": "PASS"
+ }
+}
