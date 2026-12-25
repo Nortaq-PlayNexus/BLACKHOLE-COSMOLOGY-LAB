@@ -1,0 +1,12 @@
+{
+ "workspace": "research/v21_frontier_programme_2026-12-25",
+ "programme": "U-F1..U-F5 Phase I",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; symbolic/numeric obstruction and conditional checks only. None of the five full frontier programmes is claimed complete."
+}

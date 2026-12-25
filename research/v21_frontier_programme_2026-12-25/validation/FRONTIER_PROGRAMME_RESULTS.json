@@ -1,0 +1,89 @@
+{
+ "experiment": "FRONTIER_PROGRAMME_PHASE_I",
+ "generated_utc": "2026-12-25T02:06:23Z",
+ "status_matrix": {
+  "complete_fundamental_spin_fluid_action": "OPEN / obstruction established (U-F1): algebraic spin-density action has no spin transport; Dirac fundamental completion has different spin-current symmetry; coarse-graining map missing.",
+  "full_nonlinear_EC_constraint_closure": "OPEN / conditional reduction (U-F2): algebraic torsion eliminates auxiliary variables; full nonlinear closure requires a diffeomorphism-invariant matter action with conserved symmetric Belinfante stress (U-05d only free Dirac) and non-degenerate torsion kinetic matrix; no full nonlinear proof.",
+  "complete_nonideal_spin_transport": "OPEN / minimal relaxation model (U-F3): causal relaxation/entropy positivity for one coefficient; full Israel-Stewart spin hydrodynamics with diffusion, viscosity, thermal-spin coupling, action derivation and causal second-order terms missing.",
+  "full_inhomogeneous_EC_bounce_solution": "OPEN / conditional no-go (U-F4): effective spin-fluid bounce suffers superluminality, singular c_s^2 pole and gradient instability for high-k scalar modes; no smooth stable inhomogeneous bounce of this class; full alternative closure missing.",
+  "full_horizon_and_junction_conditions": "OPEN / distributional obstruction and formal conditions (U-F5): delta spin layer yields undefined delta^2 curvature; finite jumps require RC Israel-like conditions and surface-stress/spin prescription; smooth spinless vacuum horizons remain GR-like; full nonlinear matching open."
+ },
+ "f1_action_obstruction": {
+  "weyssenhoff_current_nonzero_norm": 1.4142135623730951,
+  "weyssenhoff_total_antisym_projection_norm": 0.816496580927726,
+  "weyssenhoff_current_is_totally_antisymmetric": false,
+  "weyssenhoff_nonantisymmetric_ratio": 0.5773502691896257,
+  "no_derivative_spin_variation": "K120*alpha/2 + lambda",
+  "variation_contains_time_derivative": false,
+  "dirac_current_symmetry_type": "totally antisymmetric (U-05d)",
+  "obstruction": "An action depending on spin density only algebraically produces algebraic spin equations and no spin transport; the fundamental Dirac completion has a totally antisymmetric spin current, not the Weyssenhoff u^lambda S^{mu nu} current. A complete fundamental spin-fluid action requires a derivative spinor/spin-potential kinetic term and a coarse-graining/ensemble map to Weyssenhoff variables."
+ },
+ "f3_nonideal_relaxation": {
+  "frenkel_projector_idempotence_norm": 0.0,
+  "projected_spin_frenkel_norm": 0.0,
+  "relaxation_dsolve": "Eq(s(t), C1*exp(-t/tau)/a(t))",
+  "test_solution": "S_ij(t) = C_ij exp(-t/tau)/a(t) (for zero equilibrium spin)",
+  "ode_residual": "0",
+  "spin_invariant_scaling": "S^2 ~ a^-6 exp(-2t/tau)",
+  "entropy_production_density": "S_sq/(2*T*tau)",
+  "entropy_production_positive_for_positive_coefficients": true,
+  "status": "Minimal phenomenological relaxation model; complete covariant non-ideal Israel-Stewart spin transport with diffusion, rotational viscosity, thermal-spin coupling, causal second-order terms and an action derivation remains open."
+ },
+ "f4_inhomogeneous_nogo": {
+  "bounce_cs2": 2.3333333333333335,
+  "pole_x": 1.224744871391589,
+  "zero_x": 2.1213203435596424,
+  "instability_band": [
+   1.224744871391589,
+   2.1213203435596424
+  ],
+  "wkb_coefficient_G_over_K": 2.3824054480700294,
+  "nogo_lemma": "If a smooth inhomogeneous Einstein-Cartan solution has a homogeneous bounce limit described by the effective adiabatic spin-fluid M1-M4 closure, then its high-k linear scalar modes encounter c_s^2=7/3>1 (superluminal) at the bounce, a singular c_s^2 pole at x=sqrt(3/2), and a negative-c_s^2 band (gradient instability) for sqrt(3/2)<x<sqrt(9/2). Short-wavelength perturbations are unbounded/ill-posed; hence no stable smooth inhomogeneous bounce of this effective class exists without additional UV/spin/entropy closure.",
+  "scope": "Conditional no-go for the effective spin-fluid class; not a no-go for every possible Einstein-Cartan matter action."
+ },
+ "f5_junction_obstruction": {
+  "distributional_obstruction": "Cartan torsion is algebraic in spin density: T = A(beta)^(-1) J_spin. A delta-function surface spin layer implies a delta-function torsion/contortion; the curvature contains products K*K, hence delta(z)^2, which is not a defined distribution. Requiring finite junction conditions excludes a delta spin layer unless a regularization/renormalization prescription for the wall spin density and divergent wall stress is supplied.",
+  "regularization_rows": [
+   {
+    "epsilon": 0.1,
+    "integral_delta_sq": 1.5915493464871662,
+    "analytic_1_over_2pi_eps": 1.5915494309189535
+   },
+   {
+    "epsilon": 0.01,
+    "integral_delta_sq": 15.91549346487167,
+    "analytic_1_over_2pi_eps": 15.915494309189533
+   },
+   {
+    "epsilon": 0.001,
+    "integral_delta_sq": 159.15493464871665,
+    "analytic_1_over_2pi_eps": 159.15494309189532
+   },
+   {
+    "epsilon": 0.0001,
+    "integral_delta_sq": 1591.5493464871672,
+    "analytic_1_over_2pi_eps": 1591.5494309189535
+   }
+  ],
+  "rudimentary_junction_conditions_for_finite_jumps": [
+   "[h_{ab}] = 0 (induced metric continuous)",
+   "[K^{RC}_{ab}] finite; torsion/contortion jumps sourced by finite spin-density jumps, not delta layers",
+   "Israel-like jump of full RC extrinsic curvature equals surface stress tensor, with torsion-step contributions to the distributional Einstein tensor",
+   "Vacuum regions with zero spin have zero algebraic torsion (for finite beta), so exterior black-hole horizons are locally torsion-free Schwarzschild/Kerr unless a surface spin layer is introduced"
+  ],
+  "horizon_scope": "A smooth horizon in a spinless vacuum exterior has standard GR local geometry; intrinsic torsion can be nonzero only inside spinning matter or in a surface layer. Full nonlinear horizon formation and Riemann-Cartan junction matching remain open."
+ },
+ "checks": {
+  "f1_weyssenhoff_not_totally_antisymmetric": true,
+  "f1_no_derivative_no_transport": true,
+  "f3_projector_idempotent": true,
+  "f3_projected_frenkel": true,
+  "f3_relaxation_residual_zero": true,
+  "f4_bounce_superluminal_and_band": true,
+  "f5_delta_sq_diverges": true
+ },
+ "summary": {
+  "status": "PASS",
+  "note": "Checks verify the Phase-I obstruction/conditional statements only; none of the five full establishments is claimed complete."
+ }
+}
