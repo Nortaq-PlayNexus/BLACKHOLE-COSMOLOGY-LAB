@@ -1,0 +1,89 @@
+{
+ "experiment": "U05D_BELINFANTE_BRIDGE",
+ "generated_utc": "2026-12-25T00:35:32Z",
+ "symbolic_algebra": {
+  "clifford_algebra_holds": true,
+  "sigma_antisymmetric": true,
+  "spin_current_M_total_antisymmetric": true,
+  "spin_current_definition": "S^{rho mu nu} = (1/4) bar(psi){gamma^rho, sigma^{mu nu}} psi",
+  "belinfante_definition": "T_B^{mu nu} = T_can^{mu nu} + (1/2) partial_rho S^{rho mu nu}",
+  "standard_symmetric_form": "T_B^{mu nu} = (i/4) bar(psi)[gamma^mu <->partial^nu + gamma^nu <->partial^mu]psi - eta^{mu nu} L"
+ },
+ "plane_wave_check": {
+  "description": "superposition of 3 free massive Dirac plane waves, generic points; numerical evaluation of bilinears and analytic derivatives",
+  "mass": 0.7,
+  "point_checks": [
+   {
+    "point": [
+     0.13,
+     -0.07,
+     0.21,
+     0.05
+    ],
+    "L_abs": 1.3322676295501878e-15,
+    "divS_plus_Tcan_antisym_norm": 2.5866350006912953e-15,
+    "TB_symmetry_norm": 2.5865605426535796e-15,
+    "TB_minus_standard_symmetric_norm": 1.1982821367705695e-15,
+    "TB_norm": 4.642216202685969,
+    "div_Tcan_norm": 3.4078182400138884e-15,
+    "S_antisym_rho_mu_norm": 0.0,
+    "S_antisym_mu_nu_norm": 0.0,
+    "identity_holds_1e-10": true,
+    "symmetric_1e-10": true,
+    "matches_standard_1e-10": true,
+    "canonical_conserved_1e-10": true
+   },
+   {
+    "point": [
+     -0.19,
+     0.23,
+     -0.11,
+     0.31
+    ],
+    "L_abs": 7.301351988545593e-16,
+    "divS_plus_Tcan_antisym_norm": 2.822893504526274e-15,
+    "TB_symmetry_norm": 2.7899531292183837e-15,
+    "TB_minus_standard_symmetric_norm": 1.416282470794335e-15,
+    "TB_norm": 4.290520556921541,
+    "div_Tcan_norm": 5.712324033330398e-15,
+    "S_antisym_rho_mu_norm": 0.0,
+    "S_antisym_mu_nu_norm": 0.0,
+    "identity_holds_1e-10": true,
+    "symmetric_1e-10": true,
+    "matches_standard_1e-10": true,
+    "canonical_conserved_1e-10": true
+   }
+  ]
+ },
+ "quartic_interaction_and_holst": {
+  "L_int": "L_quartic = (3/16) kappa theta(beta) J_5_mu J_5^mu + torsion-independent",
+  "coefficient": "3*kappa*theta/16",
+  "coefficient_equals_3kappa_theta_over_16": true,
+  "derivative_order": 0,
+  "contribution_to_canonical_stress": "-eta^{mu nu} L_quartic (symmetric)",
+  "contribution_to_spin_current": 0,
+  "effect_on_belinfante_improvement_operator": "none; improvement term (1/2) d_rho S^{rho mu nu} is unchanged; theta enters only the symmetric -eta L_int term and thus cancels from T_can^{mu nu}-T_can^{nu mu}",
+  "beta_dependence_of_bridge": "none beyond the overall coefficient theta(beta) in L_int"
+ },
+ "checks": {
+  "clifford": true,
+  "spin_current_total_antisym": true,
+  "all_points_identity": true,
+  "all_points_symmetric": true,
+  "all_points_match_standard": true,
+  "all_points_conserved": true,
+  "quartic_coefficient": true
+ },
+ "summary": {
+  "status": "PASS",
+  "main_result": "For the free Dirac field, canonical stress T_can^{mu nu} plus (1/2) partial_rho S^{rho mu nu} equals the symmetric standard Belinfante tensor and is conserved; the spin current S^{rho mu nu} is totally antisymmetric. The torsion-eliminated Holst quartic axial-current term has derivative order 0, contributes only the symmetric -eta L_int term to canonical stress and zero to S, so it does not change the Belinfante bridge or introduce beta-dependence into the derivative/Noether structure.",
+  "bridge_beta_independence": true
+ },
+ "limitations": [
+  "The explicit numerical/symbolic verification is for the free Dirac field in flat spacetime; the quartic Holst interaction argument is by derivative counting/Noether structure, not a full interacting curved-spacetime check.",
+  "Curved-spacetime metric/Hilbert stress variation, spin-connection/tetrad terms, boundary terms and torsion contributions to the Noether identity are not derived here.",
+  "The Belinfante-improved tensor is a flat-space canonical-to-symmetric bridge; equivalence to the full Einstein-Cartan metric stress with independent connection/boundary terms remains open.",
+  "No claim of a complete Noether identity for the interacting spin-fluid plus torsion system; U-05 remains PARTIAL/NOT_RESOLVED.",
+  "No physical solution, horizon, junction or black-hole-interior claim."
+ ]
+}

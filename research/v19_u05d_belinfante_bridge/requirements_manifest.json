@@ -1,0 +1,11 @@
+{
+ "workspace": "research/v19_u05d_belinfante_bridge",
+ "programme": "U-05d",
+ "python": "3.12.10",
+ "direct_dependencies": {
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "pytest": "9.2.0"
+ },
+ "notes": "Runs offline; symbolic gamma-matrix algebra plus numerical plane-wave superposition and analytic derivatives."
+}
