@@ -1,0 +1,292 @@
+{
+ "manifest_id": "RELEASE_V14_CANDIDATE_MANIFEST_2026-12-25",
+ "project": "BLACKHOLE COSMOLOGY LAB",
+ "status": "CANDIDATE - PREPARED FOR ZENODO PUBLICATION",
+ "proposed_version": "14.0.0",
+ "concept_doi": "10.5281/zenodo.25312341",
+ "current_published_version": "13.0.0",
+ "current_published_doi": "10.5281/zenodo.25614183",
+ "previous_published_doi": "10.5281/zenodo.25614183",
+ "generated_utc": "2026-12-25T00:44:48Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v14-holst-transport-programme.zip",
+ "archive_bytes": 111228,
+ "archive_sha256": "5fd8935348f631a75306cc6d44de6f868396c1e8a211fcfdd26c423f3d00d916",
+ "file_count": 53,
+ "total_payload_bytes": 283257,
+ "workspaces": [
+  "research/v14_u05_holst_torsion_elimination",
+  "research/v15_u05b_holst_cosmology",
+  "research/v16_u05c_nieh_yan_boundary",
+  "research/v17_u07a_principal_symbol",
+  "research/v18_u06a_torsionful_transport",
+  "research/v19_u05d_belinfante_bridge",
+  "research/v20_u08a_scalar_perturbations"
+ ],
+ "files": [
+  {
+   "path": "CITATION.cff",
+   "bytes": 1413,
+   "sha256": "ea52a28793d1cee752f3abfce0b6adae9575db78664920135a6a7b818e868201"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1093,
+   "sha256": "88d99b5d251afc906ea78488d9c9fcc95aa34286bcf018c3d70733d51ccf2bcf"
+  },
+  {
+   "path": "README_RELEASE.md",
+   "bytes": 2728,
+   "sha256": "6dc67057adb7a59d38155d913477f409e7f9833af72658633a6303a78e5b2b56"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/README.md",
+   "bytes": 2491,
+   "sha256": "81821313ee27c64c3926d4665fa98cbd38b8b7fa3095889ba4aab5fd0f986047"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/REPORT.md",
+   "bytes": 10647,
+   "sha256": "648b1943fb881e2279544e88b025a6beb87465ae0257075b9025636385689416"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/SOURCE_REGISTER.md",
+   "bytes": 3532,
+   "sha256": "2d070e98846ef0ae9fd3d4adba815c8057386589b28171d83096e99d3a02c12d"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/requirements_manifest.json",
+   "bytes": 343,
+   "sha256": "0702ecec3366a5ea8b92d21df5ea1b7b23c20ca9366171f6195b86608677babd"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/scripts/verify_holst_elimination.py",
+   "bytes": 16413,
+   "sha256": "1116a76aa81826016d93cf9f9bf0298da13771b71c6cba5a823105010a196a78"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/tests/test_holst_elimination.py",
+   "bytes": 4633,
+   "sha256": "0a8dbe07a6881cbcc1013d905906d6fc11b808e6cd56b553ae25c14247a70090"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/validation/HOLST_ELIMINATION_RESULTS.json",
+   "bytes": 11599,
+   "sha256": "ed17ecef6e568cc6855388bb09043447cecfc2cdb700b38355a977b9b40f361e"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/validation/pytest_holst.log",
+   "bytes": 204,
+   "sha256": "50cafb152177d0b163cc4265d84b7e2bb67f5f7a20bf3288843c43e55fff62f4"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/README.md",
+   "bytes": 2448,
+   "sha256": "0f75a04da889cbe22c963867f7d4b7b93d70523e898f9cfea04b3fb239160240"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/REPORT.md",
+   "bytes": 8120,
+   "sha256": "b6fde2b77088fb1e414731aae78ed241804d896ee890c71f92faab2e497c869e"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/requirements_manifest.json",
+   "bytes": 345,
+   "sha256": "9dc506b29ddf4ff81192408e4faf230760b6680dabc21b0e0585d946ab4a7f03"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/scripts/holst_cosmology_scaling.py",
+   "bytes": 18701,
+   "sha256": "3d22eb6a743288c70c1527a432d1edbc37b92abdf845855d662e448041fdeb7f"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/tests/test_holst_cosmology.py",
+   "bytes": 4677,
+   "sha256": "1f988a8662b08de9cee6168fe820d4dae8565bd73ce52c2727b75089b1b9bf76"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/validation/HOLST_COSMOLOGY_RESULTS.json",
+   "bytes": 34870,
+   "sha256": "78cb413c7bf103fc197075013ad4b9eb3a234ed46abb44cbdb7c75913942a09d"
+  },
+  {
+   "path": "research/v15_u05b_holst_cosmology/validation/pytest_holst_cosmology.log",
+   "bytes": 204,
+   "sha256": "ee3073a7827e32d649537ba47e309c5bd3e2093146dc2ef8182f1eb51ef2c764"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/README.md",
+   "bytes": 2735,
+   "sha256": "93a4c8bc234c1958335144d72b4cba65796ef1d34b778962683e8f54b2b9f803"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/REPORT.md",
+   "bytes": 5328,
+   "sha256": "7a9a3a58e2f983857007e50ce34ecbe38189b06fdd1bfdbdd936232fc1fb7f90"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/requirements_manifest.json",
+   "bytes": 291,
+   "sha256": "827b3877d299f9e1666555acc68846949852fe39f4ce20c7acf242b8b057bd17"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/scripts/verify_nieh_yan_boundary.py",
+   "bytes": 12191,
+   "sha256": "69036138da49c0d1610138c16fdf2446d58ce5e00be0d93c5ada313abcf067c3"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/tests/test_nieh_yan_boundary.py",
+   "bytes": 2830,
+   "sha256": "0959b2dcb555e198b0dc8777806df8c8fbe0e483c21ab0ee21d1141ab49edc5a"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/validation/NIEH_YAN_RESULTS.json",
+   "bytes": 5631,
+   "sha256": "63d175626fab554b7253e89c0baac78e86e9e4d041ec68352fec964af2140f04"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/validation/pytest_nieh_yan.log",
+   "bytes": 202,
+   "sha256": "d0cf7f09015b64e75a08675c0fea3df635b0cab1dbaaf811fd47a5132bdd18e7"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/README.md",
+   "bytes": 3121,
+   "sha256": "a58a663b731ce128282145b03ed62037572058def78a950602ed8781869bc7d3"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/REPORT.md",
+   "bytes": 6931,
+   "sha256": "18b24a5c7d48b29876fbd5dd1620b239b63c3234979fdd301e68c8aea4ef2bc8"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/requirements_manifest.json",
+   "bytes": 302,
+   "sha256": "4a63760449f205f16725b82f171abe5adb8341fe15bc24ba1c5a51ea9f7d1858"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/scripts/principal_symbol_u07a.py",
+   "bytes": 15223,
+   "sha256": "52f131acdfa79d9b3df9bba967e7c743ff2a3643f3cd67e9f3d6f27a56e9a241"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/tests/test_principal_symbol.py",
+   "bytes": 2753,
+   "sha256": "a390bf5259012fae23307d37b881e709c730d84270a52437fba1cd26970e418d"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/validation/PRINCIPAL_SYMBOL_RESULTS.json",
+   "bytes": 7623,
+   "sha256": "b1322b03f4bbbc608a6882028ac85f8b9c85c416b8974b6d73788ebc7443196c"
+  },
+  {
+   "path": "research/v17_u07a_principal_symbol/validation/pytest_principal_symbol.log",
+   "bytes": 202,
+   "sha256": "2bd87ce5bda74837d8ef570e3904a246d039cf2c3ec74fc2cc089809ebe7d49e"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/README.md",
+   "bytes": 2680,
+   "sha256": "f8bf1237ae5ffbf25867ff430cd421c32ac5cfc6dd643a841016a41f560a95fd"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/REPORT.md",
+   "bytes": 5404,
+   "sha256": "7b8a708c67abe420c759db0cdc8db7079d0c91880ced708a696ac93a2f3ecb00"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/requirements_manifest.json",
+   "bytes": 325,
+   "sha256": "1c5c8ad89d4caef2455fc051c011bb8602d8ac61002b5b764da8425e9dd16fba"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/scripts/verify_torsionful_transport.py",
+   "bytes": 16485,
+   "sha256": "692b2d12e2f3156e1502d8135530cdda00a3b4ecbfc7df7a2c1fbc5c8a3c9308"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/tests/test_torsionful_transport.py",
+   "bytes": 2359,
+   "sha256": "c73a5f85fce32c259b4b189e0e1379192b7883cb7a865a263ddc0ae3f2254689"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/validation/TORSIONFUL_TRANSPORT_RESULTS.json",
+   "bytes": 7495,
+   "sha256": "3253bc30c4bf1c237a2ed96d9a168293a9f98999386f4aad94a72bd00de6c46a"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/validation/pytest_torsionful_transport.log",
+   "bytes": 202,
+   "sha256": "a6f248dafaaa540336893f7118c9ce3bbf056f94a9eafd59e5e74c55eeec98ec"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/README.md",
+   "bytes": 2634,
+   "sha256": "376b4545dca8d236f251554a99dfcc812ea2770066436434a1b0580cf5406207"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/REPORT.md",
+   "bytes": 4799,
+   "sha256": "34e1717fbb6fa0a51ed7356b92beb3c69725115d363eb1335aca22c883e9bc55"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/requirements_manifest.json",
+   "bytes": 315,
+   "sha256": "5d16fae37e2936dfb9a41b3c7eed2433d075fc517824eb1b2afdeb205ee07a5e"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/scripts/verify_belinfante_bridge.py",
+   "bytes": 14211,
+   "sha256": "e2befd4545b1062f375b27c20b5d625c63a532cb43842a8c486aa1cabd0ebf4a"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/tests/test_belinfante_bridge.py",
+   "bytes": 2585,
+   "sha256": "9a4e87ec49b7e8454b68a6ce1fc784cd2532b8d3ea6feee7a89b01a3056b513e"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/validation/BELINFANTE_RESULTS.json",
+   "bytes": 4178,
+   "sha256": "6178bd8fb830b81b1e53f7afbb7eed4b1230eac80fb287049237eb42f55b485c"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/validation/pytest_belinfante.log",
+   "bytes": 202,
+   "sha256": "97423958b220072d204935f6a0e032069b86c6d945476dbe13209b12208a743f"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/README.md",
+   "bytes": 2821,
+   "sha256": "0163483a0588d46315d1103af2e7ef3666deb925f5fa6109538c47d0c1019ff6"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/REPORT.md",
+   "bytes": 5841,
+   "sha256": "466df43f569f6057c680b6d49a16d35eaf0cdd635dfd2e47e6009f7f637abe64"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/requirements_manifest.json",
+   "bytes": 318,
+   "sha256": "ae14eda32d85f0f57fc54fb49b8b2531b2f5bdd6c7450566782f01bc149b6b17"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/scripts/scalar_perturbations_u08a.py",
+   "bytes": 11301,
+   "sha256": "155f278907eeec9bd42904b4c4e8043b61263fdc1044bc94cc2376c7b127ccf4"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/tests/test_scalar_perturbations.py",
+   "bytes": 2806,
+   "sha256": "feec3f503b23e047a3beb59c7284027980ec6982a4c46018f116cd752bb65b60"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/validation/SCALAR_PERTURBATION_RESULTS.json",
+   "bytes": 6270,
+   "sha256": "01adcecaed0aa5e0a77b332ddd307f8a31eece072717ffee1df440f818db32dd"
+  },
+  {
+   "path": "research/v20_u08a_scalar_perturbations/validation/pytest_scalar_perturbations.log",
+   "bytes": 202,
+   "sha256": "b2d25ffa66e4b66cd3ca1b6905b8e2c6d050707f0c28e800f90d2b0350ea8aa8"
+  }
+ ]
+}

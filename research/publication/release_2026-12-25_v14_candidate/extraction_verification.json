@@ -1,0 +1,19 @@
+{
+ "verification_id": "RELEASE_V14_CANDIDATE_INDEPENDENT_EXTRACTION",
+ "generated_utc": "2026-12-25T00:45:21Z",
+ "archive": "BLACKHOLE-COSMOLOGY-LAB-research-v14-holst-transport-programme.zip",
+ "archive_sha256": "5fd8935348f631a75306cc6d44de6f868396c1e8a211fcfdd26c423f3d00d916",
+ "archive_bytes": 111228,
+ "testzip_bad_member": null,
+ "manifest_file_count": 53,
+ "zip_member_count": 53,
+ "extracted_file_count": 53,
+ "total_payload_bytes": 283257,
+ "missing": [],
+ "mismatch": [],
+ "extra": [],
+ "sha256sums_entries": 53,
+ "sha256sums_match_manifest": true,
+ "forbidden_files_present": [],
+ "result": "PASS"
+}

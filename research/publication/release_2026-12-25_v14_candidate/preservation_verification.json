@@ -1,0 +1,56 @@
+{
+ "verification_id": "V14_PRESERVATION_CHECK",
+ "generated_utc": "2026-12-25T00:46:12Z",
+ "checks": {
+  "v13_archive": {
+   "path": "BLACKHOLE-COSMOLOGY-LAB-research-v13-full-phase-audit.zip",
+   "sha256": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8",
+   "expected": "a3d221dc17565d0b57427cc00da8350d5168e479dd2040824f18184f97ee1de8",
+   "unchanged": true
+  },
+  "v12_2_archive": {
+   "path": "BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediation-v12-2.zip",
+   "sha256": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+   "expected": "d051bc131a91a0c57b1dff1835170008bfee56efa3b78cc7b52ff46ea7276ce0",
+   "unchanged": true
+  },
+  "v11_archive": {
+   "path": "BLACKHOLE-COSMOLOGY-LAB-research-v30-v75-remediated.zip",
+   "sha256": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
+   "expected": "a3a025820bdbe52183951290bf62d227c1e761b1f056e40b412ac3292c767c4f",
+   "unchanged": true
+  },
+  "emergency_archive": {
+   "path": "BLACKHOLE-COSMOLOGY-LAB_working_tree_2026-12-24T155047Z.zip",
+   "sha256": "e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471",
+   "expected": "e5c3261e53b7b7917aa18c130c0e684694d40412cda080720fe1adb9b51e3471",
+   "unchanged": true
+  },
+  "database": {
+   "path": "lab.sqlite3",
+   "sha256": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
+   "expected": "6e979cc066aadebbf672cf8016b10e3ac8a170aa740d55222358c3de982b7385",
+   "unchanged": true
+  },
+  "v13_zenodo_record_unchanged": {
+   "unchanged": true
+  }
+ },
+ "previous_published_record": {
+  "id": 25614183,
+  "doi": "10.5281/zenodo.25614183",
+  "version": "13.0.0",
+  "state": "done",
+  "version_relation": [
+   {
+    "index": 14,
+    "is_last": true,
+    "parent": {
+     "pid_type": "recid",
+     "pid_value": "25312341"
+    }
+   }
+  ]
+ },
+ "all_preserved": true
+}

@@ -1,0 +1,52 @@
+{
+ "validator": "v14_clean_room_validation",
+ "generated_utc": "2026-12-25T00:45:51Z",
+ "python_kind": "fresh research virtual environment (declared profile)",
+ "checks": {
+  "archive_integrity_and_extraction": true,
+  "all_seven_verification_scripts_exit_zero": true,
+  "all_workspace_tests_pass": true,
+  "no_caches_or_database_after_runs": true,
+  "no_local_paths_in_archived_workspaces": true
+ },
+ "script_results": {
+  "v14_u05a": {
+   "returncode": 0,
+   "tail": "ion of this script\",\n \"closed_form_note\": \"The spin and Dirac terms are positive multiples of Sigma^2 and J^2 respectively; J^2 is negative for a purely spatial axial current in (+---), so the Dirac contribution is negative. The cross-term orientation sign is fixed by eps^{0123}=+1; its magnitude and theta scaling are independent of that choice. All coefficients share the same factor theta=beta^2/(1+beta^2).\",\n \"all_swapped_channels_null\": true\n}\nwritten validation/HOLST_ELIMINATION_RESULTS.json"
+  },
+  "v15_u05b": {
+   "returncode": 0,
+   "tail": "heta_scaling\": true,\n \"all_dirac_rows_satisfy_theta_scaling\": true,\n \"all_baselines_match_prior_v12_1_v12_2\": true,\n \"all_spin_bounce_conditions_hold\": true,\n \"all_spin_energy_condition_pattern_unchanged\": true,\n \"all_dirac_energy_condition_pattern_unchanged\": true\n}\n{\n \"status\": \"PASS\",\n \"scope\": \"Effective homogeneous spin-fluid FLRW models M1-M4 and Poplawski-type Dirac temperature-law closure; not full torsionful PDE or regular bounce claim.\"\n}\nwritten validation/HOLST_COSMOLOGY_RESULTS.json"
+  },
+  "v16_u05c": {
+   "returncode": 0,
+   "tail": "{\n \"status\": \"PASS\",\n \"all_identity_checks\": true,\n \"all_constant_reduction_checks\": true,\n \"all_beta_checks\": true\n}\nwritten validation/NIEH_YAN_RESULTS.json"
+  },
+  "v17_u07a": {
+   "returncode": 0,
+   "tail": "s_conserved\": true,\n  \"torsion_operator_invertible_all_beta\": true,\n  \"holst_quartic_lower_order\": true,\n  \"acoustic_block_factorizes_with_theta\": true\n },\n \"summary\": {\n  \"status\": \"PASS\",\n  \"torsion_propagating_modes\": 0,\n  \"principal_speeds_for_massless_metric_and_dirac_sector\": \"null cone, |omega|=|k|, speed 1\",\n  \"holst_effect_on_principal_symbol\": \"none (theta enters only algebraic torsion solution and zero-derivative quartic coupling)\"\n }\n}\nwritten validation/PRINCIPAL_SYMBOL_RESULTS.json"
+  },
+  "v18_u06a": {
+   "returncode": 0,
+   "tail": "on remains dot S_ij + H S_ij = 0 and the a^-1 / a^-5 / a^-6 / a^-3 scalings are unchanged by torsion in this model.\",\n  \"negative_control\": \"An arbitrary external contortion produces nonzero Delta; cancellation is dynamical (from the Weyssenhoff torsion relation), not automatic for arbitrary torsion.\",\n  \"beta_effect\": \"beta changes the magnitude of contortion components but not the vanishing of Delta in the ideal Weyssenhoff rest frame.\"\n }\n}\nwritten validation/TORSIONFUL_TRANSPORT_RESULTS.json"
+  },
+  "v19_u05d": {
+   "returncode": 0,
+   "tail": "_rho S^{rho mu nu} equals the symmetric standard Belinfante tensor and is conserved; the spin current S^{rho mu nu} is totally antisymmetric. The torsion-eliminated Holst quartic axial-current term has derivative order 0, contributes only the symmetric -eta L_int term to canonical stress and zero to S, so it does not change the Belinfante bridge or introduce beta-dependence into the derivative/Noether structure.\",\n  \"bridge_beta_independence\": true\n }\n}\nwritten validation/BELINFANTE_RESULTS.json"
+  },
+  "v20_u08a": {
+   "returncode": 0,
+   "tail": "superluminal), has a pole at x=sqrt(3/2) (u=2/3), is negative (gradient instability) for sqrt(3/2)<x<sqrt(9/2), and only becomes a healthy 0<c_s^2<=1/3 for x>sqrt(9/2). A WKB estimate across the unstable band gives an amplification exponent G\\u22482.3824 k a_b.\",\n  \"holst_effect\": \"Holst theta rescales a_b (and thus K=k a_b) but does not remove the dimensionless pathologies; for any finite theta>0 high-k modes remain in the unstable band.\"\n }\n}\nwritten validation/SCALAR_PERTURBATION_RESULTS.json"
+  }
+ },
+ "pytest": {
+  "returncode": 0,
+  "output_tail": "......................................................................   [100%]\n70 passed in 11.17s"
+ },
+ "caches_or_forbidden_after_runs": [],
+ "local_path_hits": [],
+ "summary": {
+  "result": "PASS",
+  "all_passed": true
+ }
+}
