@@ -1,0 +1,7 @@
+{
+ "workspace": "research/v23_frontier_phase_III",
+ "programme": "Phase III Workstream E planar RC junction",
+ "python": "3.12.10",
+ "direct_dependencies": {"numpy": "2.5.4", "pytest": "9.2.0"},
+ "notes": "Finite-jump planar wall example only; no full horizon/junction solution claimed."
+}
