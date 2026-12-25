@@ -1,0 +1,19 @@
+{
+ "register_id": "PHASE_II_STATUS_REGISTER",
+ "baseline": {"published_version": "14.0.0", "doi": "10.5281/zenodo.25617486", "record_id": 25617486, "v14_archive_sha256": "5fd8935348f631a75306cc6d44de6f868396c1e8a211fcfdd26c423f3d00d916", "all_baseline_checks_pass": true},
+ "workstreams": {
+  "A_complete_fundamental_spin_fluid_action": {"classification": "NO-GO for tested candidate classes; OPEN", "complete": false, "key_result": "Algebraic spin-density action generates no spin transport; Dirac fundamental spin current is totally antisymmetric and differs from Weyssenhoff current; derivative spin-density toy produces second-order wave, not BHL.", "evidence": ["workstream_A/REPORT.md", "independent_verification/PHASE_II_VERIFICATION_RESULTS.json"], "blockers": ["no acceptable complete local covariant action", "no coarse-graining map to Weyssenhoff current"]},
+  "B_full_nonlinear_ec_constraint_closure": {"classification": "OPEN / BLOCKED", "complete": false, "key_result": "Toy algebraic spin has primary p_S=0 and secondary S=J/k second-class pair; torsion algebraic elimination conditional on invertible A(beta); full nonlinear brackets/DOF counts not computed.", "evidence": ["workstream_B/REPORT.md"], "blockers": ["Workstream A missing", "nonlinear Poisson-bracket algebra not computed"]},
+  "C_complete_nonideal_spin_transport": {"classification": "CONDITIONALLY ESTABLISHED minimal model; OPEN/NOT_DERIVED", "complete": false, "key_result": "Frenkel transverse projector idempotent; Maxwell-Cattaneo telegraph model hyperbolic for D/tau>0, causal for D<=tau, decaying modes; not derived from action.", "evidence": ["workstream_C/REPORT.md"], "blockers": ["no action/kinetic derivation", "viscosities/thermal-spin couplings undetermined", "nonlinear covariant Israel-Stewart system incomplete"]},
+  "D_full_inhomogeneous_ec_bounce": {"classification": "OPEN / conditional NO-GO for effective spin-fluid class", "complete": false, "key_result": "c_s^2=7/3>1 at bounce, pole x=sqrt(3/2), negative band to sqrt(9/2), WKB G~2.3824 k a_b; tensor speed 1; no full nonlinear inhomogeneous solution.", "evidence": ["workstream_D/REPORT.md"], "blockers": ["scalar UV pathology", "no action-derived perturbations", "no nonlinear solver"]},
+  "E_full_horizon_and_junction_conditions": {"classification": "OPEN / PARTIAL; distributional obstruction PROVEN", "complete": false, "key_result": "Delta spin layer gives delta torsion and undefined delta^2 curvature (regularized integral ~1/(2pi eps)); generalized RC extrinsic curvature antisymmetric part equals torsion projection; finite-jump formal conditions only.", "evidence": ["workstream_E/REPORT.md"], "blockers": ["no regularization-independent surface-spin prescription", "no nonlinear horizon/interior matching"]}
+ },
+ "unresolved_questions": [
+  "What complete local covariant action yields both spin transport and Weyssenhoff/Dirac limits?",
+  "What is the exact nonlinear constraint algebra and physical DOF count for that action?",
+  "Which causal non-ideal spin transport coefficients are derived vs independent?",
+  "Does any action in the class avoid scalar superluminality/gradient instability at a bounce?",
+  "Are Riemann-Cartan junction conditions with surface spin unique and regularization-independent?"
+ ],
+ "publication_status": "No new Zenodo version prepared or published in Phase II; v14.0.0 remains latest published baseline; new publication requires explicit authorization."
+}
