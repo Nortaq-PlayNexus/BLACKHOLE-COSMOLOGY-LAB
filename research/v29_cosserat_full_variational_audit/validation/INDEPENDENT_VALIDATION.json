@@ -1,0 +1,755 @@
+{
+ "experiment": "V29_C24_INDEPENDENT_VALIDATION",
+ "generated_utc": "2026-12-26T17:54:24Z",
+ "conventions": {
+  "signature": "(+---)",
+  "independent_operator": "24-component torsion basis built from scratch; contortion/curvature by explicit component sums",
+  "source": "b_k = Sigma^{mu nu} u^lambda K^{(k)}_{mu lambda nu}; canonical kinetic coefficient 1/2 gives torsion equation source beta_src=1/2",
+  "solution": "x=-(kappa16 beta_src/2) A(beta)^{-1}b, kappa16 set to 1 for residual/ratio checks",
+  "boost_frames": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   [
+    -0.25,
+    -0.35,
+    0.45
+   ]
+  ],
+  "beta_values": [
+   0.0001,
+   0.25,
+   0.5,
+   1.0,
+   2.0,
+   10.0,
+   1000000.0,
+   -1.0,
+   -2.0,
+   -10.0
+  ]
+ },
+ "independent_vs_v14_operator": {
+  "MR_max_abs_diff": 0.0,
+  "ME_max_abs_diff": 0.0,
+  "MR_symmetric": true,
+  "ME_symmetric": true,
+  "MR_rank": 24,
+  "ME_rank": 24
+ },
+ "rows": [
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 0.0001,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 6.803635829980646e-05,
+   "delta_workstreamB_max": 3.3881317890172014e-21,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 0.25,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.16662232267329308,
+   "delta_workstreamB_max": 1.734723475976807e-18,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 0.5,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.3142464792800889,
+   "delta_workstreamB_max": 3.469446951953614e-18,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 1.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.5196362715954544,
+   "delta_workstreamB_max": 2.7755575615628914e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 2.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.6848843232726779,
+   "delta_workstreamB_max": 6.938893903907228e-18,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 10.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.7807492630668089,
+   "delta_workstreamB_max": 5.551115123125783e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 1000000.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.7856161981997314,
+   "delta_workstreamB_max": 5.551115123125783e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": -1.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.5196362715954544,
+   "delta_workstreamB_max": 2.7755575615628914e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": -2.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.6848843232726779,
+   "delta_workstreamB_max": 6.938893903907228e-18,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": -10.0,
+   "source_norm": 2.721454341063773,
+   "torsion_norm": 0.7807492630668089,
+   "delta_workstreamB_max": 5.551115123125783e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 0.0001,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 8.986401497248051e-05,
+   "delta_workstreamB_max": 9.012413339958369e-21,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 0.25,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.2191693351989668,
+   "delta_workstreamB_max": 3.195227721904813e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 0.5,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.4094641655742145,
+   "delta_workstreamB_max": 5.150516172463523e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 1.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.6649925181023407,
+   "delta_workstreamB_max": 7.705508759444511e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 2.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.8628119990271015,
+   "delta_workstreamB_max": 1.0832931041711724e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 10.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.9748235559042718,
+   "delta_workstreamB_max": 1.4081456566886373e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 1000000.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.9804621722900941,
+   "delta_workstreamB_max": 7.151897702998609e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": -1.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.6649925181023406,
+   "delta_workstreamB_max": 8.284953321609039e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": -2.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.8628119990271015,
+   "delta_workstreamB_max": 8.081840175521417e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": -10.0,
+   "source_norm": 3.5945606134501427,
+   "torsion_norm": 0.9748235559042716,
+   "delta_workstreamB_max": 1.1622647289044608e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 0.0001,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 0.0001576888057574423,
+   "delta_workstreamB_max": 2.7980103045414174e-20,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 0.25,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 0.3836774191966588,
+   "delta_workstreamB_max": 6.301809409000943e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 0.5,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 0.7128619782016425,
+   "delta_workstreamB_max": 2.4195687460333003e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 1.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.1450520833483881,
+   "delta_workstreamB_max": 4.97167635627298e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 2.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.4707048907225795,
+   "delta_workstreamB_max": 3.9245938042826414e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 10.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.6516759410092312,
+   "delta_workstreamB_max": 3.823321899070298e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 1000000.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.6607230732565146,
+   "delta_workstreamB_max": 2.651768672877878e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": -1.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.1450520833483884,
+   "delta_workstreamB_max": 2.0784559041235502e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": -2.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.4707048907225795,
+   "delta_workstreamB_max": 2.9813572553911635e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": -10.0,
+   "source_norm": 6.307552258392912,
+   "torsion_norm": 1.6516759410092314,
+   "delta_workstreamB_max": 3.69688023844384e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 0.0001,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 0.00011839977918777001,
+   "delta_workstreamB_max": 3.9810548520952116e-20,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 0.25,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 0.28765606624159906,
+   "delta_workstreamB_max": 4.352032627608496e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 0.5,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 0.5325932100338736,
+   "delta_workstreamB_max": 6.546310775520411e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 1.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 0.8493874014914136,
+   "delta_workstreamB_max": 3.141371885284669e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 2.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 1.083534289029531,
+   "delta_workstreamB_max": 9.948253997624503e-17,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 10.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 1.2118114402389681,
+   "delta_workstreamB_max": 1.639302341273545e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": 1000000.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 1.2181892492052877,
+   "delta_workstreamB_max": 1.165379595491076e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": -1.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 0.8493874014914137,
+   "delta_workstreamB_max": 1.492463092666696e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": -2.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 1.0835342890295308,
+   "delta_workstreamB_max": 1.249000902703301e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    0.15,
+    0.55,
+    -0.2
+   ],
+   "beta": -10.0,
+   "source_norm": 4.735991189803352,
+   "torsion_norm": 1.2118114402389681,
+   "delta_workstreamB_max": 2.857673609924244e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 0.0001,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 0.00021285668193397227,
+   "delta_workstreamB_max": 1.2617507773999718e-19,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 0.25,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 0.5175801525408413,
+   "delta_workstreamB_max": 1.6352121990122465e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 0.5,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 0.9602171001406429,
+   "delta_workstreamB_max": 2.9329525550468143e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 1.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 1.5376956581074332,
+   "delta_workstreamB_max": 3.8113226310276825e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 2.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 1.969354686355362,
+   "delta_workstreamB_max": 4.1839676008675936e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 10.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 2.20784153158129,
+   "delta_workstreamB_max": 6.036569122420903e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": 1000000.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 2.219737597579245,
+   "delta_workstreamB_max": 6.336708268461613e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": -1.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 1.5376956581074332,
+   "delta_workstreamB_max": 5.702872907286235e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": -2.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 1.969354686355362,
+   "delta_workstreamB_max": 4.1181528354561044e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  },
+  {
+   "boost_v": [
+    -0.25,
+    -0.35,
+    0.45
+   ],
+   "beta": -10.0,
+   "source_norm": 8.514267316205297,
+   "torsion_norm": 2.20784153158129,
+   "delta_workstreamB_max": 2.5741634807800738e-16,
+   "helper_solution_rel_diff": 0.0,
+   "vanishes": true
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "result": "Independent 24x24 implementation reproduces the v14 U-05a operator matrices to machine precision, solves the Cartan-Holst torsion equation for five boost frames, general spatial Frenkel spin and ten beta values, and verifies Workstream-B Delta_{mu nu}=0 to <1e-15 for the canonical kinetic-sourced torsion. Helper and independent solutions agree. Torsion-free limit gives zero torsion/contortion; arbitrary external torsion is a nonvanishing negative control (Delta ~ 0.1-10); source-to-torsion map is linear in S.",
+  "max_Delta_workstreamB": 6.336708268461613e-16,
+  "max_helper_solution_rel_diff": 0.0,
+  "rest_source_vs_U05a_max_diff": 0.0,
+  "external_torsion_negative_control_Delta": 1.1257210156752273,
+  "torsion_free_limit_residual": 0.0,
+  "linearity_residual": 8.166602163711794e-23,
+  "aggregate_other_checks": {
+   "spin_models_commutators": {
+    "quadratic_isotropic": 1.5700924586837752e-16,
+    "nonlinear_isotropic": 0.0,
+    "anisotropic": 0.8950272497403521
+   },
+   "noether_continuity_residual": 0.0,
+   "weyssenhoff_q_ratio": 1.0,
+   "stability_hyperbolicity_unconditional": false,
+   "dirac_limit_status": "FAILED for direct identification; OPEN for a non-perturbative coarse-graining. The Weyssenhoff current is not totally antisymmetric (ratio ~1/sqrt(3)), whereas the Dirac spin current is totally antisymmetric. In the rest frame the Weyssenhoff current has mixed ij0 components S^{ij}, while the simple rest-frame Dirac spin current has spatial totally antisymmetric components; the Lorentz representations and derivative structure differ. No controlled Wigner/ensemble coarse-graining derives H_spin(S,n), the material triad field, or the anisotropic constitutive direction from Dirac matter.",
+   "workstream_A_max_R_norm": 3.974792247284383e-14
+  }
+ },
+ "torsion_free_limit": {
+  "torsion_norm": 0.0,
+  "max_contortion_abs": 0.0,
+  "omega_K_max_abs": 0.0,
+  "identity_residual_S_OmegaK": 0.0
+ },
+ "negative_controls": {
+  "external_non_cartan_torsion_Delta": 1.1257210156752273,
+  "expected_nonzero": true,
+  "passed_as_negative_control": true
+ },
+ "preserved_failures_and_corrections": {
+  "v28_provisional_dOmega_formula": "FAIL in 20/20 pure-rotation tests (MATERIAL_CONNECTION_CHECK.json)",
+  "torsion_double_counting": "v28 alpha=1/2 plus kinetic double-counts source (x2 torsion, x4 quartic); corrected by alpha=0",
+  "dirac_direct_identification": "FAILED structurally (current not totally antisymmetric); coarse-graining OPEN",
+  "stability_hyperbolicity": "No unconditional hyperbolicity; parameter-dependent failures and biaxial saddle instability recorded",
+  "workstream_A_retracted_counterexample": "ERR-04/ERR-13 preserved; corrected on-shell flat-space Dirac identity passes",
+  "workstream_B_boost_broadcast_correction": "ERR-14 preserved; corrected covariant contraction passes"
+ },
+ "limitations": [
+  "Independent validation covers algebraic torsion elimination, spin-triad transport/constitutive models, reduced constraint/stability sectors; it does not solve a nonlinear curved-spacetime Einstein-Cartan fluid solution.",
+  "Boosted Workstream-B cancellation is numerical over five frames, not a symbolic arbitrary-boost proof; exact beta=0 degenerate limit remains open.",
+  "No full curved-space Noether/Hilbert stress or Dirac coarse-graining validation is available."
+ ]
+}

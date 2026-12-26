@@ -1,0 +1,144 @@
+{
+ "schema": "BLACKHOLE-COSMOLOGY-LAB.v29.source_dependency_manifest.v1",
+ "workspace": "research/v29_cosserat_full_variational_audit",
+ "git": {
+  "branch": "research/v29-cosserat-full-variational-audit",
+  "starting_commit": "dd6ff22d46fed692eb4fb68bbdf07f262caf7b03",
+  "v28_branch": "research/v28-cosserat-action-screening",
+  "integration_branch_inspected": "research/integration-2026-12-25",
+  "integration_tip_inspected": "dfebe4dcfea70803e2448934777a6af6f717b1f3",
+  "integration_modified": false,
+  "force_push": false,
+  "publication": false
+ },
+ "runtime": {
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "pytest": "9.2.0",
+  "mpmath": "1.3.0",
+  "dependencies_file": "requirements_manifest.json"
+ },
+ "historical_sources_read": [
+  {
+   "path": "research/v28_cosserat_action_screening/REPORT.md",
+   "sha256": "f069d58b23c66402ca785342276f0b8b881651d36146efc4c1f351609e7963fc",
+   "use": "candidate action and provisional claims"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/scripts/verify_holst_elimination.py",
+   "sha256": "1116a76aa81826016d93cf9f9bf0298da13771b71c6cba5a823105010a196a78",
+   "use": "reusable U-05a 24x24 torsion operator helper; independently re-implemented in v29"
+  },
+  {
+   "path": "research/v14_u05_holst_torsion_elimination/REPORT.md",
+   "sha256": "648b1943fb881e2279544e88b025a6beb87465ae0257075b9025636385689416",
+   "use": "U-05a conventions, theta(beta), q_min normalization"
+  },
+  {
+   "path": "research/v16_u05c_nieh_yan_boundary/REPORT.md",
+   "sha256": "7a9a3a58e2f983857007e50ce34ecbe38189b06fdd1bfdbdd936232fc1fb7f90",
+   "use": "Nieh-Yan total derivative and boundary counterterm"
+  },
+  {
+   "path": "research/v18_u06a_torsionful_transport/REPORT.md",
+   "sha256": "7b8a708c67abe420c759db0cdc8db7079d0c91880ced708a696ac93a2f3ecb00",
+   "use": "U-06a ideal Weyssenhoff transport and FLRW scaling"
+  },
+  {
+   "path": "research/v19_u05d_belinfante_bridge/REPORT.md",
+   "sha256": "34e1717fbb6fa0a51ed7356b92beb3c69725115d363eb1335aca22c883e9bc55",
+   "use": "Dirac canonical/Belinfante conventions"
+  },
+  {
+   "path": "research/v22_frontier_phase_II/workstream_A/REPORT.md",
+   "sha256": "48d9c1914d3ffe436a02d78e6c192067a20359e0a3ffdf2329f4a5e2c385c301",
+   "use": "A1/A2/A3 obstruction and Weyssenhoff vs Dirac current norm ratio"
+  },
+  {
+   "path": "research/v26_u05d_interacting_counterexample/CORRECTION.md",
+   "sha256": "24d6fabe48192d3fbddb5033e2085050f990c5a0af94ee4fed5b9c8338e7c3f1",
+   "use": "ERR-04/ERR-13 preserved corrected interacting Belinfante result"
+  },
+  {
+   "path": "research/v26_u05d_interacting_counterexample/validation/INTERACTING_BELINFANTE_COUNTEREXAMPLE.json",
+   "sha256": "1ba8ce6d17cad6880f9ee28af0e62e29e4ec36763548f788b125828e880441e7",
+   "use": "Workstream-A residual values read by noether_currents.py"
+  },
+  {
+   "path": "research/v27_cartan_cancellation_proof/README.md",
+   "sha256": "ea8c2823e3faf2681dc8d1f9bd78c515809de299dddde4b57518798547db0f79",
+   "use": "Workstream-B rest-frame symbolic theorem and boosted covariance"
+  },
+  {
+   "path": "research/v27_cartan_cancellation_proof/validation/CARTAN_CANCELLATION_PROOF.json",
+   "sha256": "be1e0429c1c52db3f58e318b3e8603d9a86c735df3321854e7b81c6bad769820",
+   "use": "Workstream-B symbolic proof evidence"
+  },
+  {
+   "path": "research/v27_cartan_cancellation_proof/validation/BOOSTED_COVARIANCE_CHECK.json",
+   "sha256": "324907ce10a88b73bf94f52c4ad455991787723148821afbcfef2c97547496ac",
+   "use": "ERR-14 corrected boosted covariance evidence"
+  },
+  {
+   "path": "research/integration_2026-12-25/MASTER_CONVENTION_LEDGER.md",
+   "sha256": "168239a902201ea6549791b1d1327568c6cded657e6cb83fb70e1928a3a80553",
+   "use": "authoritative signature/index/Holst/kappa conventions"
+  },
+  {
+   "path": "research/integration_2026-12-25/ERRATA_AND_SUPERSESSION_REGISTER.json",
+   "sha256": "35ffd141bfa91ea4b21804d6a3cfdaa5f57fbcdbc9a515e47717fd43bd5aee2a",
+   "use": "ERR-04/ERR-13/ERR-14 and correction history"
+  }
+ ],
+ "external_sources": [
+  {
+   "reference": "de Berredo-Peixoto & de Souza, arXiv:1506.09071",
+   "use": "U-05a Holst torsion-elimination closed form (already verified in v14)"
+  },
+  {
+   "reference": "Kazmierczak, arXiv:0812.1298v4",
+   "use": "Dirac torsion coupling conventions (already verified in v14)"
+  },
+  {
+   "reference": "Nieh-Yan identity as verified in v16 (U-05c)",
+   "use": "Holst total derivative/boundary term"
+  }
+ ],
+ "scripts": [
+  "scripts/verify_material_connection.py",
+  "scripts/torsion_double_counting.py",
+  "scripts/cartan_holst_variation.py",
+  "scripts/spin_models.py",
+  "scripts/weyssenhoff_dirac_limits.py",
+  "scripts/noether_currents.py",
+  "scripts/constraint_dof_dirac.py",
+  "scripts/stability_hyperbolicity.py",
+  "scripts/independent_validation.py",
+  "scripts/run_all_validation.py"
+ ],
+ "tests": [
+  "tests/test_v29_audit.py"
+ ],
+ "evidence_outputs": [
+  "validation/MATERIAL_CONNECTION_CHECK.json",
+  "validation/TORSION_DOUBLE_COUNTING.json",
+  "validation/CARTAN_HOLST_VARIATION.json",
+  "validation/SPIN_MODELS.json",
+  "validation/WEYSSENHOFF_DIRAC_LIMITS.json",
+  "validation/NOETHER_CURRENTS.json",
+  "validation/CONSTRAINT_DOF.json",
+  "validation/STABILITY_HYPERBOLICITY.json",
+  "validation/INDEPENDENT_VALIDATION.json",
+  "validation/RUN_ALL_VALIDATION.json",
+  "validation/pytest_v29.log"
+ ],
+ "scope_limitations": [
+  "No nonlinear curved Einstein-Cartan-Holst fluid solution solved.",
+  "No full coupled matter+gravity Dirac-Bergmann closure or full cosmological principal symbol.",
+  "No controlled Dirac coarse-graining.",
+  "Boundary/junction prescription quoted from prior U-05c and conditional.",
+  "No human peer review."
+ ]
+}

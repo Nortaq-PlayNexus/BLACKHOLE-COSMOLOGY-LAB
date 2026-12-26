@@ -1,0 +1,217 @@
+{
+ "schema": "BLACKHOLE-COSMOLOGY-LAB.v29.gate_matrix.v1",
+ "generated_utc": "2026-12-27T00:00:00Z",
+ "branch": "research/v29-cosserat-full-variational-audit",
+ "starting_commit": "dd6ff22d46fed692eb4fb68bbdf07f262caf7b03",
+ "integration_branch": "research/integration-2026-12-25",
+ "integration_tip_inspected": "dfebe4dcfea70803e2448934777a6af6f717b1f3",
+ "status_values": [
+  "PASS",
+  "CONDITIONAL",
+  "FAIL",
+  "OPEN",
+  "NOT APPLICABLE"
+ ],
+ "status_scope": "Gate status assesses the v28 material-tetrad/Cosserat candidate against the C1-C25 requirement. An audit script can PASS (correctly establish a negative/corrected result) while the candidate gate is FAIL. Evidence paths are relative to this workspace unless prefixed research/.",
+ "gates": [
+  {
+   "id": "C1",
+   "title": "Complete action specification (variables, fluid, current, constraints)",
+   "status": "FAIL",
+   "finding": "v28 omits explicit J^mu/phi fluid-current completion, multipliers, boundary prescription, and leaves H_spin unspecified; reference completion is an audit device, not v28.",
+   "evidence": ["VARIATIONAL_DERIVATION.md", "ACTION_COMPLETE.md", "validation/CONSTRAINT_DOF.json"]
+  },
+  {
+   "id": "C2",
+   "title": "Genuine first-order spin-triad structure",
+   "status": "CONDITIONAL",
+   "finding": "The kinetic term is first order in triad velocity and not algebraic in S; but the corrected transport/constitutive equations require alpha=0 convention and explicit H_spin.",
+   "evidence": ["VARIATIONAL_DERIVATION.md", "validation/MATERIAL_CONNECTION_CHECK.json", "validation/SPIN_MODELS.json"]
+  },
+  {
+   "id": "C3",
+   "title": "Frenkel constraint preservation",
+   "status": "CONDITIONAL",
+   "finding": "automatic kinematically on triad surface, but variation-level constraints/multipliers and independent-spin variations are not fully solved; v28 triad metric sign was wrong.",
+   "evidence": ["CORRECTION_REGISTER.md", "VARIATIONAL_DERIVATION.md"]
+  },
+  {
+   "id": "C4",
+   "title": "Torsion-free limit",
+   "status": "CONDITIONAL",
+   "finding": "At K=0, Omega=Omega_LC and the spin-triad equations reduce consistently in the reference completion; full nonlinear gravity closure remains open.",
+   "evidence": ["validation/INDEPENDENT_VALIDATION.json", "VARIATIONAL_DERIVATION.md"]
+  },
+  {
+   "id": "C5",
+   "title": "Dust/spinless limit",
+   "status": "CONDITIONAL",
+   "finding": "S=0 decouples orientation and leaves reference fluid; v28 L_fluid/current equations not uniquely specified.",
+   "evidence": ["VARIATIONAL_DERIVATION.md", "validation/SPIN_MODELS.json"]
+  },
+  {
+   "id": "C6",
+   "title": "Weyssenhoff limit",
+   "status": "CONDITIONAL",
+   "finding": "Derived only for alpha=0, H_spin=0, closed/fixed boundary; matches U-05a q normalization and U-06a FLRW scaling, but v28 as written has alpha=1/2 double counting.",
+   "evidence": ["CONSTITUTIVE_AND_LIMITS.md", "validation/WEYSSENHOFF_DIRAC_LIMITS.json"]
+  },
+  {
+   "id": "C7",
+   "title": "Dirac limit/coarse-graining",
+   "status": "FAIL",
+   "finding": "No controlled coarse-graining; direct identification rejected by total-antisymmetry/representation mismatch (Weyssenhoff 1/sqrt(3) vs Dirac totally antisymmetric).",
+   "evidence": ["CONSTITUTIVE_AND_LIMITS.md", "validation/WEYSSENHOFF_DIRAC_LIMITS.json"]
+  },
+  {
+   "id": "C8",
+   "title": "Canonical stress/spin currents",
+   "status": "CONDITIONAL",
+   "finding": "Flat-space canonical stress and connection spin source derived; curved RC completion and Weyssenhoff contact terms not fully derived.",
+   "evidence": ["NOETHER_IDENTITIES.md", "validation/NOETHER_CURRENTS.json"]
+  },
+  {
+   "id": "C9",
+   "title": "Belinfante/Noether conservation correspondence",
+   "status": "OPEN",
+   "finding": "Dirac-type flat-space Belinfante algebra verified and Workstream A compatible; Weyssenhoff double divergence nonzero and curved RC identity open.",
+   "evidence": ["NOETHER_IDENTITIES.md", "validation/NOETHER_CURRENTS.json"]
+  },
+  {
+   "id": "C10",
+   "title": "Hyperbolicity and stability",
+   "status": "FAIL",
+   "finding": "Reduced spin sector is first-order non-propagating with parameter-dependent unbounded Hamiltonians and a biaxial real saddle; full coupled principal symbol not established.",
+   "evidence": ["STABILITY_HYPERBOLICITY.md", "validation/STABILITY_HYPERBOLICITY.json"]
+  },
+  {
+   "id": "C11",
+   "title": "Constraint closure and DOF count",
+   "status": "OPEN",
+   "finding": "Reduced spin-triad sector has 6 second-class constraints and 3 physical DOF; full coupled fluid+gravity+connection constraint closure not performed.",
+   "evidence": ["CONSTRAINT_AND_DOF_ANALYSIS.md", "validation/CONSTRAINT_DOF.json"]
+  },
+  {
+   "id": "C12",
+   "title": "Alternative Cosserat action comparison",
+   "status": "OPEN",
+   "finding": "No exhaustive comparison of alternative material-tetrad/Cosserat actions completed.",
+   "evidence": ["REPORT.md", "ACTION_COMPLETE.md"]
+  },
+  {
+   "id": "C13",
+   "title": "Provisional triad variation claim D_u s+[Omega,s]=0",
+   "status": "FAIL",
+   "finding": "Corrected constrained variation gives -D_u eta+[Omega,eta] plus boost/spatial/connection terms; transport has +theta S and commutator sign DS+theta S=[Omega,S] for alpha=0.",
+   "evidence": ["CORRECTION_REGISTER.md", "validation/MATERIAL_CONNECTION_CHECK.json", "validation/SPIN_MODELS.json"]
+  },
+  {
+   "id": "C14",
+   "title": "Provisional spin-density claim Omega_ij=d h/d s^ij",
+   "status": "CONDITIONAL",
+   "finding": "Correct only as reduced antisymmetric-component gradient and only if alpha=0; with v28 L_Sigma factor (1+2 alpha) on Omega^K appears; tensor derivative factor 2 must be stated.",
+   "evidence": ["CORRECTION_REGISTER.md", "VARIATIONAL_DERIVATION.md", "validation/SPIN_MODELS.json"]
+  },
+  {
+   "id": "C15",
+   "title": "Material-frame geometry and constrained variation",
+   "status": "FAIL",
+   "finding": "Candidate's provisional delta Omega formula is wrong (fails 20/20 pure-rotation tests) and omits boost/spatial-connection/connection terms; complete corrected connection derived by audit.",
+   "evidence": ["VARIATIONAL_DERIVATION.md", "validation/MATERIAL_CONNECTION_CHECK.json"]
+  },
+  {
+   "id": "C16",
+   "title": "Torsion double-counting coefficient audit",
+   "status": "FAIL",
+   "finding": "Kinetic contortion term equals U-05a source with coefficient 1/2; v28 simultaneous alpha=1/2 doubles torsion source and quadruples eliminated spin coefficient. Non-double-counted coexistence requires alpha=0 or renormalization.",
+   "evidence": ["TORSION_COEFFICIENT_AUDIT.md", "validation/TORSION_DOUBLE_COUNTING.json", "validation/CARTAN_HOLST_VARIATION.json"]
+  },
+  {
+   "id": "C17",
+   "title": "Independent Cartan variation, limits and boundary terms",
+   "status": "FAIL",
+   "finding": "Algebraic equation and limits derived/verified; as written Cartan equation is not identical to U-05a (source doubled). Becomes conditionally identical with alpha=0 on closed/fixed-boundary manifold; beta=0 singular, boundary prescription from U-05c.",
+   "evidence": ["CARTAN_HOLST_VARIATION.md", "validation/CARTAN_HOLST_VARIATION.json"]
+  },
+  {
+   "id": "C18",
+   "title": "Full constrained material variation",
+   "status": "FAIL",
+   "finding": "Complete constrained EOM derived only after introducing a reference fluid/current/multiplier completion not present in v28; v28 itself is incomplete and its provisional variations are wrong/double-counted.",
+   "evidence": ["VARIATIONAL_DERIVATION.md", "CORRECTION_REGISTER.md"]
+  },
+  {
+   "id": "C19",
+   "title": "Constitutive closure (three models)",
+   "status": "FAIL",
+   "finding": "Models analyzed: quadratic and nonlinear isotropic give trivial parallel transport (zero commutator); anisotropic gives precession only with undrived preferred material direction m. H_spin/microphysics unspecified.",
+   "evidence": ["CONSTITUTIVE_AND_LIMITS.md", "validation/SPIN_MODELS.json"]
+  },
+  {
+   "id": "C20",
+   "title": "Weyssenhoff and Dirac limits",
+   "status": "FAIL",
+   "finding": "Weyssenhoff only conditional alpha=0,H_spin=0; Dirac direct identification rejected and coarse-graining open. v28 as written does not automatically satisfy either.",
+   "evidence": ["CONSTITUTIVE_AND_LIMITS.md", "validation/WEYSSENHOFF_DIRAC_LIMITS.json"]
+  },
+  {
+   "id": "C21",
+   "title": "Canonical currents and Noether identities",
+   "status": "CONDITIONAL",
+   "finding": "Flat-space canonical stress, spin-source, Belinfante algebra, particle-number conservation derived/verified; curved RC diffeo/Lorentz contact terms and Weyssenhoff symmetric conserved tensor remain open.",
+   "evidence": ["NOETHER_IDENTITIES.md", "validation/NOETHER_CURRENTS.json"]
+  },
+  {
+   "id": "C22",
+   "title": "Dirac-Bergmann constraints and degrees of freedom",
+   "status": "CONDITIONAL",
+   "finding": "Reduced spin-triad sector: 6 second-class, 0 first-class, 3 physical rotational DOF; full coupled fluid/gravity constraint closure OPEN, not inferred by field count.",
+   "evidence": ["CONSTRAINT_AND_DOF_ANALYSIS.md", "validation/CONSTRAINT_DOF.json"]
+  },
+  {
+   "id": "C23",
+   "title": "Stability and hyperbolicity tests",
+   "status": "FAIL",
+   "finding": "Unconditional hyperbolicity not established: zero-frequency non-propagating spin modes, parameter-dependent ghost/Hessian failures, biaxial real saddle, EOS hyperbolicity/causality depends on unspecified fluid model.",
+   "evidence": ["STABILITY_HYPERBOLICITY.md", "validation/STABILITY_HYPERBOLICITY.json"]
+  },
+  {
+   "id": "C24",
+   "title": "Independent numerical validation",
+   "status": "PASS",
+   "finding": "Independent 24x24 implementation and symbolic/numeric checks pass with preserved negative controls; boosts, general Frenkel spin, beta values, torsion-free/nonzero torsion, constitutive comparisons and conservation residuals recorded. Scope is algebraic/reduced, not full nonlinear curved solution.",
+   "evidence": ["NUMERICAL_VALIDATION.md", "validation/INDEPENDENT_VALIDATION.json", "validation/RUN_ALL_VALIDATION.json"]
+  },
+  {
+   "id": "C25",
+   "title": "Action acceptance gate",
+   "status": "FAIL",
+   "finding": "Candidate is not a complete variational theory: fails C15-C20 as written, stability/hyperbolicity unconditional fails, C21/C22 conditional only, full coupled constraints/Noether open. Only reduced numerical validation C24 passes for the audit.",
+   "evidence": ["ACTION_COMPLETE.md", "REPORT.md"]
+  }
+ ],
+ "correction_register_status": {
+  "A": "REJECTED as written / CORRECTED",
+  "B": "CORRECTED / CONDITIONAL",
+  "C": "PARTIALLY CONFIRMED kinematically / CORRECTED at variation level",
+  "D": "REJECTED as written / CONDITIONAL after alpha=0 or renormalization",
+  "E": "CORRECTED / CONDITIONAL on alpha=0 + closed/fixed boundary"
+ },
+ "overall_verdict": {
+  "candidate_acceptance": "FAIL",
+  "complete_variational_theory": false,
+  "workstreams_D_to_G_may_begin": false,
+  "audit_completed": true,
+  "numerical_validation_audit_status": "PASS_WITH_PRESERVED_NEGATIVE_FINDINGS",
+  "primary_blockers": [
+   "v28 action incomplete: H_spin(S,n), fluid current/multipliers, boundary prescription unspecified",
+   "double counting: kinetic torsion source plus alpha=1/2 L_Sigma doubles source and quadruples quartic spin coefficient",
+   "provisional delta Omega and transport signs corrected",
+   "Dirac coarse-graining not established and representation mismatch",
+   "no unconditional hyperbolicity/stability; full coupled constraint/DOF count open",
+   "curved RC Noether/Belinfante completion and nonlinear EC solution absent"
+  ],
+  "publication_occurred": false,
+  "zenodo_authorization": "none requested or used"
+ }
+}

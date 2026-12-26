@@ -1,0 +1,164 @@
+{
+ "experiment": "V29_RUN_ALL_VALIDATION",
+ "generated_utc": "2026-12-26T17:54:24Z",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "all_scripts_exit_zero": true,
+ "rows": [
+  {
+   "script": "scripts/verify_material_connection.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"trials\": 20,",
+    " \"max_general_direct_vs_expanded\": 3.552713678800501e-15,",
+    " \"max_pure_rotation_direct_vs_corrected\": 4.440892098500626e-16,",
+    " \"provisional_v28_failed_trials\": 20,",
+    " \"connection_variation_term_residual\": 0.0,",
+    " \"verdict\": \"The complete constrained variation includes the corrected -D_u R commutator sign plus boost, spatial-connection and independent-connection contributions. The v28 expression D_u eta+[Omega,eta] fails in every pure-rotation test (its derivative term has the wrong sign; commutator convention cannot repair both terms simultaneously).\"",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/torsion_double_counting.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"finding\": \"The kinetic contortion term is algebraically identical to the U-05a Weyssenhoff source channel with coefficient 1/2. Adding the v28 independent L_Sigma with alpha=1/2 doubles the torsion source (T_new=2 T_U05a for the same S) and quadruples the torsion-eliminated spin quadratic coefficient. Non-double-counted coexistence requires alpha=0 (or a compensating cancellation/renormalization of S and L_Sigma). With alpha=0 the torsion equation is algebraically identical to U-05a for the same S; the statement that it remains identical after simply adding the kinetic term with the old L_Sigma is rejected.\",",
+    " \"covariant_identity_max_residual\": 3.552713678800501e-15,",
+    " \"quartic_spin_ratio_with_alpha_half\": 4.0,",
+    " \"limits\": \"beta->infinity: theta->1 minimal-EC; beta->0: A(beta) invertible with T=O(beta), effective spin=O(beta^2) for this channel, while 1/(2 beta) and the Holst boundary coefficient diverge; beta->-beta: effective source coefficients are even in beta for this physical channel (torsion norm is even here).\"",
+    "}",
+    "beta0 fit {'torsion_norm_power_law_exponent': 0.9999927626031098, 'effective_spin_coefficient_power_law_exponent': 1.9999782885330408, 'interpretation': 'T and K scale as O(beta) for fixed source as beta->0; the effective spin term scales as O(beta^2), because b^T M_E^{-1} b = 0 for this physical source channel. Weak-Holst (beta->infinity) is the minimal-EC limit; strong-Holst beta->0 makes the Holst coefficient 1/(2 beta) divergent but A(beta) remains invertible for every beta!=0 and T->0.'}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/cartan_holst_variation.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    " \"finding\": \"Independent connection variation gives the kinetic torsion source exactly (1/2) Sigma^{mu nu}u^lambda K_{mu lambda nu}. The Cartan-Holst equation is algebraic for every finite tested beta. With alpha=0 the torsion solution is algebraically identical to U-05a alpha_Sigma=1/2; with the v28 simultaneous alpha=1/2 it is doubled for the same S and the torsion-eliminated spin term is quadrupled. Workstream-B Delta vanishes for both because Delta is linear in K and the baseline Delta is zero. Adding the kinetic term therefore does not automatically leave the Cartan equation unchanged unless the independent L_Sigma is removed (alpha=0) or renormalized.\",",
+    " \"connection_variation_max_residual\": 4.440892098500626e-16,",
+    " \"torsion_ratio_min_max\": [",
+    "  2.0,",
+    "  2.0",
+    " ],",
+    " \"effective_spin_ratio_min_max\": [",
+    "  4.0,",
+    "  4.0",
+    " ],",
+    " \"workstreamB_delta_max\": 2.220446049250313e-16",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/spin_models.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"finding\": \"All three models are mathematically admissible constitutive energies. Both isotropic models yield Omega parallel to S and hence zero commutator: spin is only parallel transported / diluted by expansion (S^{ij} proportional to a^-3 in FLRW), with no intrinsic precession. Only the anisotropic model with a material direction m produces non-trivial spin precession relative to the material frame. The candidate does not derive which H (if any) is selected microscopically, and introducing m adds a preferred body-fixed direction not present in the minimal Weyssenhoff/Dirac spin density.\",",
+    " \"quadratic_commutator_norm\": 1.5700924586837752e-16,",
+    " \"nonlinear_commutator_norm\": 0.0,",
+    " \"anisotropic_commutator_norm\": 0.8950272497403521",
+    "}",
+    "quadratic_isotropic comm 1.5700924586837752e-16 drift 0.0 Qdrift 0.0",
+    "nonlinear_isotropic comm 0.0 drift 0.0 Qdrift 0.0",
+    "anisotropic comm 0.8950272497403521 drift 0.6965447189190473 Qdrift 1.8503717077085944e-15"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/weyssenhoff_dirac_limits.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"weyssenhoff\": \"Derived conditionally only with alpha=0 and H_spin=0; minimal-EC q normalization matches U-05a (ratio 1).\",",
+    " \"dirac\": \"No controlled Dirac coarse-graining established; direct identification rejected by current antisymmetry/representation mismatch.\"",
+    "}",
+    "q ratios 1.0 1.0 wey ratio 0.5773502691896257"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/noether_currents.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"finding\": \"The flat-space Belinfante algebra is verified: T_B=T_can+1/2 dS is symmetric iff the local Lorentz identity holds. For a totally antisymmetric Dirac-type current the double divergence vanishes identically; for a Weyssenhoff-type Sigma^{mu nu}u^rho current it is generically nonzero, so Belinfante symmetry alone does not yield a conserved symmetric tensor without the spin/contact equations. Workstream A's corrected interacting Dirac identity is compatible (on-shell flat-space R~1e-15) but it is not a proof of the curved-spacetime Weyssenhoff Belinfante bridge. Particle-number conservation is built into the reference fluid completion.\",",
+    " \"dirac_type_double_divergence\": 1.0748778164476773e-16,",
+    " \"weyssenhoff_type_double_divergence\": 0.6353140347802595,",
+    " \"workstream_A_max_R_norm\": 3.974792247284383e-14,",
+    " \"particle_number_continuity_residual\": 0.0",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/constraint_dof_dirac.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "{",
+    " \"status\": \"PASS\",",
+    " \"finding\": \"In the reduced spin-triad sector all six primary constraints are second-class (PB matrix full rank 6), with no first-class constraints and no secondary constraints. The reduced phase space is 12-6=6 dimensional, i.e. 3 canonical degrees of freedom: the material orientation has physical canonical momenta conjugate to it, not a hidden local SO(3) gauge redundancy. The full matter+gravity DOF count is OPEN and is not inferred from the number of fields.\",",
+    " \"reduced_physical_dof\": 3.0,",
+    " \"unphysical_rotational_gauge_modes_in_reduced_sector\": 0,",
+    " \"caveat\": \"The three rotational modes are physical microstructure modes of the Cosserat construction. If the intended fundamental theory is Dirac/spin-1/2 matter with fixed spin magnitude, additional microphysical constraints would be needed and are not present; generic H(S) allows continuous spin magnitude and orientation.\"",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/stability_hyperbolicity.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "  \"uniaxial anisotropic d<-2a: Hamiltonian Hessian indefinite/unbounded below (linear modes remain oscillatory on the aligned equilibrium in this model).\",",
+    "  \"biaxial anisotropy with opposite-sign coefficients: true saddle equilibrium with real exponentially growing linear mode.\",",
+    "  \"fluid c_s^2<0: gradient/elliptic instability; c_s^2>1: acausal propagation.\",",
+    "  \"no full coupled gravity/fluid principal-symbol analysis; unconditional hyperbolicity not established.\"",
+    " ]",
+    "}",
+    "quadratic_isotropic [5.551115123125783e-11, -5.551115123125783e-11, 0.0] [0.0, 0.0, 0.0]",
+    "nonlinear_isotropic [0.0, -5.551115123125783e-11, 0.0] [0.0, 0.0, 0.0]",
+    "anisotropic_positive [0.0, 0.0, 0.0] [1.759999999944238, -1.759999999944238, 0.0]",
+    "anisotropic_indefinite [0.0, 0.0, -5.271098971615262e-82] [3.9999999999563043, -3.9999999999563043, 0.0]",
+    "biaxial [1.5400000000000003, -1.5400000000000003, 0.0] [0.0, 0.0, 0.0]",
+    "aniso scan [(-4.0, -8.671381207553847e-17, 6.400000000007005), (-2.5, 0.0, 3.9999999999563043), (-1.6, 1.1102230246251565e-16, 2.559999999984798), (-1.0, 2.7755575615628914e-17, 1.5999999999536776), (0.0, -3.0463803145952504e-27, 9.614813431917823e-11), (1.0, 0.0, 1.6000000001940486), (3.0, 2.0934566115783675e-16, 4.799999999812952)]"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "script": "scripts/independent_validation.py",
+   "exit_code": 0,
+   "status": "PASS",
+   "stdout_tail": [
+    "  \"spin_models_commutators\": {",
+    "   \"quadratic_isotropic\": 1.5700924586837752e-16,",
+    "   \"nonlinear_isotropic\": 0.0,",
+    "   \"anisotropic\": 0.8950272497403521",
+    "  },",
+    "  \"noether_continuity_residual\": 0.0,",
+    "  \"weyssenhoff_q_ratio\": 1.0,",
+    "  \"stability_hyperbolicity_unconditional\": false,",
+    "  \"dirac_limit_status\": \"FAILED for direct identification; OPEN for a non-perturbative coarse-graining. The Weyssenhoff current is not totally antisymmetric (ratio ~1/sqrt(3)), whereas the Dirac spin current is totally antisymmetric. In the rest frame the Weyssenhoff current has mixed ij0 components S^{ij}, while the simple rest-frame Dirac spin current has spatial totally antisymmetric components; the Lorentz representations and derivative structure differ. No controlled Wigner/ensemble coarse-graining derives H_spin(S,n), the material triad field, or the anisotropic constitutive direction from Dirac matter.\",",
+    "  \"workstream_A_max_R_norm\": 3.974792247284383e-14",
+    " }",
+    "}"
+   ],
+   "stderr_tail": []
+  }
+ ]
+}
