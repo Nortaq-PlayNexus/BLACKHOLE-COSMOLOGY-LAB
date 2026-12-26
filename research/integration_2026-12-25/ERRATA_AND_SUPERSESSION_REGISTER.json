@@ -23,8 +23,8 @@
   {
    "id": "ERR-04",
    "target": "U-05d",
-   "issue": "Interacting quartic Belinfante/Noether extension inferred by derivative counting",
-   "correction": "free-field bridge PROVEN; interacting extension OPEN"
+   "issue": "v26 initial counterexample was implementation sign error in bar EOM; corrected calculation shows free flat-space Belinfante identity extends on-shell to quartic interaction",
+   "correction": "v26 retracted/corrected (CORRECTION.md): with correct EOM B dbar=src_bar-m bar, R=0 for lambda=0,0.1,1.0 (~1e-14); quartic contributes no spin current/asym stress improvement; flat-space canonical extension NUMERICALLY VERIFIED; curved Hilbert/noether open"
   },
   {
    "id": "ERR-05",
@@ -73,6 +73,12 @@
    "target": "Phase III planar wall / Phase IV",
    "issue": "Phase III torsion step was arbitrary and not Cartan-sourced",
    "correction": "Phase IV shows self-consistent tangential spin step gives zero delta-Einstein torsion contribution for tested beta; Phase III antisymmetric G_delta_xy is illustrative only; full surface spin-stress/covariant sign translation open"
+  },
+  {
+   "id": "ERR-13",
+   "target": "v26 initial counterexample",
+   "issue": "sign error in interacting barpsi Euler-Lagrange source term produced spurious nonzero R",
+   "correction": "retracted; correction trail preserved in v26 CORRECTION.md and Git history; corrected result passes R=0 on-shell"
   }
  ]
 }
