@@ -1,0 +1,301 @@
+{
+ "experiment": "V29_C17_CARTAN_HOLST_VARIATION",
+ "generated_utc": "2026-12-26T17:54:26Z",
+ "conventions": {
+  "gravitational_action": "(1/kappa16) integral sqrt(-g)[-R(Gamma)+(1/(2 beta)) eps^{mu nu rho sigma}R_{mu nu rho sigma}(Gamma)]",
+  "operator": "A(beta)=-M_R+(1/(2 beta))M_E; torsion equation (2/kappa16)A x + beta_src b_S=0",
+  "source_coefficient": "beta_src=alpha+1/2; kinetic term alone alpha=0 -> beta_src=1/2; v28 both alpha=1/2 -> beta_src=1",
+  "solution": "T(beta)=-(kappa16 beta_src/2) A(beta)^{-1} b_S"
+ },
+ "connection_variation_check": {
+  "rows": [
+   {
+    "boost_v": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_abs_bkin_minus_half_bcov": 0.0,
+    "rest_bkin_minus_half_bS": 0.0,
+    "b_kin_norm": 1.3569580111593722,
+    "half_bcov_norm": 1.3569580111593722
+   },
+   {
+    "boost_v": [
+     0.31,
+     -0.22,
+     0.14
+    ],
+    "max_abs_bkin_minus_half_bcov": 1.1102230246251565e-16,
+    "rest_bkin_minus_half_bS": null,
+    "b_kin_norm": 1.9440375015366584,
+    "half_bcov_norm": 1.9440375015366582
+   },
+   {
+    "boost_v": [
+     -0.4,
+     0.25,
+     0.1
+    ],
+    "max_abs_bkin_minus_half_bcov": 4.440892098500626e-16,
+    "rest_bkin_minus_half_bS": null,
+    "b_kin_norm": 2.389802899871261,
+    "half_bcov_norm": 2.389802899871261
+   }
+  ],
+  "max_abs_residual": 4.440892098500626e-16
+ },
+ "operator_scan": {
+  "generalized_eigenvalues_MEinv_MR_real_part_max": 1.5265566588595902e-16,
+  "generalized_eigenvalues_sample": [
+   [
+    0.0,
+    0.5
+   ],
+   [
+    -0.0,
+    -0.5
+   ],
+   [
+    0.0,
+    0.5
+   ],
+   [
+    0.0,
+    -0.5
+   ],
+   [
+    1.734723475976807e-18,
+    0.5
+   ],
+   [
+    1.734723475976807e-18,
+    -0.5
+   ],
+   [
+    1.1102230246251565e-16,
+    0.5000000000000002
+   ],
+   [
+    1.1102230246251565e-16,
+    -0.5000000000000002
+   ]
+  ],
+  "beta_grid_points": 60,
+  "minimum_singular_value": 0.5000000000003998,
+  "min_condition_number": 1.000001500001125,
+  "max_condition_number": 3.999999999997603,
+  "singular_betas_in_scan": [],
+  "invertibility_finding": "A(beta) has full rank at every tested beta in [-1e6,-1e-6] U [1e-6,1e6], including extreme limits. No finite real beta singularity was found in the scan."
+ },
+ "beta_rows": [
+  {
+   "beta": 0.0001,
+   "theta": 9.999999900000002e-09,
+   "operator_condition_number": 1.0001500112496722,
+   "torsion_norm_alpha0": 0.00019417854448011452,
+   "torsion_norm_alpha_half": 0.00038835708896022903,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.256843567024382e-08,
+   "effective_spin_coefficient_alpha_half": 5.027374268097528e-08,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 6.776263578034403e-21,
+   "workstreamB_delta_alpha_half": 1.3552527156068805e-20,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": 0.25,
+   "theta": 0.058823529411764705,
+   "operator_condition_number": 1.435949734137652,
+   "torsion_norm_alpha0": 0.4755469120205405,
+   "torsion_norm_alpha_half": 0.951093824041081,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.07393197527016576,
+   "effective_spin_coefficient_alpha_half": 0.29572790108066305,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.3877787807814457e-17,
+   "workstreamB_delta_alpha_half": 2.7755575615628914e-17,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25000000000000006
+  },
+  {
+   "beta": 0.5,
+   "theta": 0.2,
+   "operator_condition_number": 1.9325485849042454,
+   "torsion_norm_alpha0": 0.8968722824011249,
+   "torsion_norm_alpha_half": 1.7937445648022499,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.2513687159185635,
+   "effective_spin_coefficient_alpha_half": 1.005474863674254,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 5.551115123125783e-17,
+   "workstreamB_delta_alpha_half": 1.1102230246251565e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": 1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.7630857945186604,
+   "torsion_norm_alpha0": 1.4830631356376678,
+   "torsion_norm_alpha_half": 2.9661262712753356,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.6284217897964088,
+   "effective_spin_coefficient_alpha_half": 2.5136871591856353,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 0.0,
+   "workstreamB_delta_alpha_half": 0.0,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": 2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403524,
+   "torsion_norm_alpha0": 1.954687822124588,
+   "torsion_norm_alpha_half": 3.909375644249176,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.005474863674254,
+   "effective_spin_coefficient_alpha_half": 4.021899454697016,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": 10.0,
+   "theta": 0.9900990099009901,
+   "operator_condition_number": 3.9762281491066025,
+   "torsion_norm_alpha0": 2.2282902744173807,
+   "torsion_norm_alpha_half": 4.456580548834761,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.244399583755265,
+   "effective_spin_coefficient_alpha_half": 4.97759833502106,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": 1000000.0,
+   "theta": 0.999999999999,
+   "operator_condition_number": 3.999999999997601,
+   "torsion_norm_alpha0": 2.2421807060014114,
+   "torsion_norm_alpha_half": 4.484361412002823,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.256843579591561,
+   "effective_spin_coefficient_alpha_half": 5.027374318366244,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": -0.25,
+   "theta": 0.058823529411764705,
+   "operator_condition_number": 1.435949734137652,
+   "torsion_norm_alpha0": 0.4755469120205405,
+   "torsion_norm_alpha_half": 0.951093824041081,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.07393197527016576,
+   "effective_spin_coefficient_alpha_half": 0.29572790108066305,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.3877787807814457e-17,
+   "workstreamB_delta_alpha_half": 2.7755575615628914e-17,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25000000000000006
+  },
+  {
+   "beta": -0.5,
+   "theta": 0.2,
+   "operator_condition_number": 1.9325485849042463,
+   "torsion_norm_alpha0": 0.8968722824011249,
+   "torsion_norm_alpha_half": 1.7937445648022499,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.2513687159185635,
+   "effective_spin_coefficient_alpha_half": 1.005474863674254,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 5.551115123125783e-17,
+   "workstreamB_delta_alpha_half": 1.1102230246251565e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": -1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.76308579451866,
+   "torsion_norm_alpha0": 1.4830631356376678,
+   "torsion_norm_alpha_half": 2.9661262712753356,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 0.6284217897964088,
+   "effective_spin_coefficient_alpha_half": 2.5136871591856353,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 0.0,
+   "workstreamB_delta_alpha_half": 0.0,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": -2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403533,
+   "torsion_norm_alpha0": 1.954687822124588,
+   "torsion_norm_alpha_half": 3.909375644249176,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.005474863674254,
+   "effective_spin_coefficient_alpha_half": 4.021899454697016,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": -10.0,
+   "theta": 0.9900990099009901,
+   "operator_condition_number": 3.9762281491066043,
+   "torsion_norm_alpha0": 2.2282902744173807,
+   "torsion_norm_alpha_half": 4.456580548834761,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.244399583755265,
+   "effective_spin_coefficient_alpha_half": 4.97759833502106,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  },
+  {
+   "beta": -1000000.0,
+   "theta": 0.999999999999,
+   "operator_condition_number": 3.999999999997603,
+   "torsion_norm_alpha0": 2.2421807060014114,
+   "torsion_norm_alpha_half": 4.484361412002823,
+   "torsion_ratio_alphahalf_over_alpha0": 2.0,
+   "effective_spin_coefficient_alpha0": 1.256843579591561,
+   "effective_spin_coefficient_alpha_half": 5.027374318366244,
+   "effective_spin_ratio_alphahalf_over_alpha0": 4.0,
+   "workstreamB_delta_alpha0": 1.1102230246251565e-16,
+   "workstreamB_delta_alpha_half": 2.220446049250313e-16,
+   "effective_spin_alpha0_over_theta_quarter_sigma_sq": 0.25
+  }
+ ],
+ "limits": {
+  "beta_to_infinity": "A(beta)->-M_R; T tends to finite minimal-EC torsion; theta->1. Source/spin coefficients approach minimal-EC values.",
+  "beta_to_zero": "A(beta) is dominated by (1/(2 beta))M_E; for fixed source T=O(beta)->0 while 1/(2 beta) and the Holst boundary coefficient diverge. The effective spin quadratic coefficient is O(beta^2) for this channel; beta=0 is a singular parameter limit, not a regular action point.",
+  "beta_to_minus_beta": "Holst term changes sign, but for this physical source channel b^T M_E^{-1} b=0 makes the leading odd term vanish; the tested effective spin coefficient is even in beta. Torsion norms are also even in this sample; the torsion tensor itself need not equal its beta-positive counterpart.",
+  "boundary_terms": "U-05c (v16, verified separately) gives eps R = QT - d_c S^c, S^c=eps^{cabd}T_{abd}; hence bulk torsion variation is accompanied by boundary term -(1/(2 beta kappa16)) integral_boundary S^c dSigma_c. Free torsion on a boundary requires delta S^c|boundary=0 or a compensating counterterm +(1/(2 beta kappa16)) integral_boundary S^c dSigma_c. This is a prior verified result, not re-simulated here; at beta->0 the boundary coefficient diverges."
+ },
+ "summary": {
+  "status": "PASS",
+  "finding": "Independent connection variation gives the kinetic torsion source exactly (1/2) Sigma^{mu nu}u^lambda K_{mu lambda nu}. The Cartan-Holst equation is algebraic for every finite tested beta. With alpha=0 the torsion solution is algebraically identical to U-05a alpha_Sigma=1/2; with the v28 simultaneous alpha=1/2 it is doubled for the same S and the torsion-eliminated spin term is quadrupled. Workstream-B Delta vanishes for both because Delta is linear in K and the baseline Delta is zero. Adding the kinetic term therefore does not automatically leave the Cartan equation unchanged unless the independent L_Sigma is removed (alpha=0) or renormalized.",
+  "connection_variation_max_residual": 4.440892098500626e-16,
+  "torsion_ratio_min_max": [
+   2.0,
+   2.0
+  ],
+  "effective_spin_ratio_min_max": [
+   4.0,
+   4.0
+  ],
+  "workstreamB_delta_max": 2.220446049250313e-16
+ },
+ "limitations": [
+  "Algebraic constant-torsion elimination on a fixed metric background, using the U-05a 24x24 operator; nonlinear torsion derivatives and propagating torsion are absent in this action.",
+  "Boundary term is quoted from verified U-05c; its curved-boundary densitized form and junction prescription remain outside this script.",
+  "No Dirac source is included in the candidate kinetic term; adding one would introduce a separate source vector and mixed parity terms.",
+  "Operator scan is numerical over a finite grid, not an exact proof of invertibility for all real beta; no singular beta was found."
+ ]
+}

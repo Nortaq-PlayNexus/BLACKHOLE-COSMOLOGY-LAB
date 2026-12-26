@@ -1,0 +1,173 @@
+{
+ "experiment": "V29_C15_MATERIAL_FRAME_CONNECTION",
+ "generated_utc": "2026-12-26T17:54:16Z",
+ "conventions": {
+  "signature": "(+---)",
+  "frame": "E_0=u, E_i=e_i; E_a.E_b=eta_ab=diag(1,-1,-1,-1) so e_i.e_j=-delta_ij",
+  "connection_coefficients": "G[a,b,c]=E_a . nabla_{E_c} E_b, antisymmetric in (a,b)",
+  "Omega": "Omega_ij=E_i . nabla_u E_j=G[i,j,0]; antisymmetric",
+  "variation": "delta u=v^k e_k, delta e_j=v_j u+R^k_j e_k, R_ij=delta_ik R^k_j antisymmetric"
+ },
+ "formula": {
+  "corrected": "delta Omega_ij = -D_u R_ij + [Omega,R]_ij + v^k A_{ijk} + (v_j a_i - v_i a_j) + e_i.deltaGamma(u,.).e_j",
+  "definitions": "A_{ijk}=e_i.nabla_{e_k}e_j, a_i=e_i.nabla_u u, [Omega,R]=Omega R-R Omega",
+  "provisional_v28": "delta Omega_ij = D_u eta_ij + [Omega,eta]_ij (sign of D_u term opposite; boost/spatial-connection/connection terms absent)",
+  "pure_rotation_special_case": "delta Omega_ij = -D_u R_ij + [Omega,R]_ij"
+ },
+ "rows": [
+  {
+   "trial": 0,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.6073599233655615,
+   "pure_rotation_Rdot_norm": 2.6023464607810753
+  },
+  {
+   "trial": 1,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.6767294289945918,
+   "pure_rotation_Rdot_norm": 2.0581528724014673
+  },
+  {
+   "trial": 2,
+   "general_direct_vs_expanded_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 1.677056536896124,
+   "pure_rotation_Rdot_norm": 1.2854046213160832
+  },
+  {
+   "trial": 3,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_provisional_max": 0.8048526158427114,
+   "pure_rotation_Rdot_norm": 0.7317452459511528
+  },
+  {
+   "trial": 4,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.3877787807814457e-17,
+   "pure_rotation_direct_vs_provisional_max": 1.310487872680293,
+   "pure_rotation_Rdot_norm": 1.3231849164571747
+  },
+  {
+   "trial": 5,
+   "general_direct_vs_expanded_max": 6.661338147750939e-16,
+   "pure_rotation_direct_vs_corrected_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_provisional_max": 1.6856299520348204,
+   "pure_rotation_Rdot_norm": 1.4630418125805198
+  },
+  {
+   "trial": 6,
+   "general_direct_vs_expanded_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_corrected_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.287493690053225,
+   "pure_rotation_Rdot_norm": 1.789948624683165
+  },
+  {
+   "trial": 7,
+   "general_direct_vs_expanded_max": 3.885780586188048e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 1.4048383338463946,
+   "pure_rotation_Rdot_norm": 1.1648397242729718
+  },
+  {
+   "trial": 8,
+   "general_direct_vs_expanded_max": 8.881784197001252e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.7755575615628914e-17,
+   "pure_rotation_direct_vs_provisional_max": 1.032402031223472,
+   "pure_rotation_Rdot_norm": 0.8168644296634163
+  },
+  {
+   "trial": 9,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.33882989526414,
+   "pure_rotation_Rdot_norm": 1.9110014221383036
+  },
+  {
+   "trial": 10,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 5.551115123125783e-17,
+   "pure_rotation_direct_vs_provisional_max": 1.0774845249499707,
+   "pure_rotation_Rdot_norm": 0.8382232382719608
+  },
+  {
+   "trial": 11,
+   "general_direct_vs_expanded_max": 1.7763568394002505e-15,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 0.6195426399741957,
+   "pure_rotation_Rdot_norm": 0.6382051553919892
+  },
+  {
+   "trial": 12,
+   "general_direct_vs_expanded_max": 8.881784197001252e-16,
+   "pure_rotation_direct_vs_corrected_max": 0.0,
+   "pure_rotation_direct_vs_provisional_max": 3.0545654355030907,
+   "pure_rotation_Rdot_norm": 2.3173789312291255
+  },
+  {
+   "trial": 13,
+   "general_direct_vs_expanded_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 4.021158274744989,
+   "pure_rotation_Rdot_norm": 3.192870497482015
+  },
+  {
+   "trial": 14,
+   "general_direct_vs_expanded_max": 8.881784197001252e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.39131050878083,
+   "pure_rotation_Rdot_norm": 2.140439541999747
+  },
+  {
+   "trial": 15,
+   "general_direct_vs_expanded_max": 3.552713678800501e-15,
+   "pure_rotation_direct_vs_corrected_max": 5.551115123125783e-17,
+   "pure_rotation_direct_vs_provisional_max": 1.0973296331588067,
+   "pure_rotation_Rdot_norm": 0.8016069645575358
+  },
+  {
+   "trial": 16,
+   "general_direct_vs_expanded_max": 4.440892098500626e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 0.9262637893979182,
+   "pure_rotation_Rdot_norm": 0.8557701734594881
+  },
+  {
+   "trial": 17,
+   "general_direct_vs_expanded_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.6240189021410294,
+   "pure_rotation_Rdot_norm": 2.3938191730771265
+  },
+  {
+   "trial": 18,
+   "general_direct_vs_expanded_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_corrected_max": 1.1102230246251565e-16,
+   "pure_rotation_direct_vs_provisional_max": 1.4326156321856183,
+   "pure_rotation_Rdot_norm": 1.3275446049443589
+  },
+  {
+   "trial": 19,
+   "general_direct_vs_expanded_max": 8.881784197001252e-16,
+   "pure_rotation_direct_vs_corrected_max": 2.220446049250313e-16,
+   "pure_rotation_direct_vs_provisional_max": 2.103200946307737,
+   "pure_rotation_Rdot_norm": 1.499801710495125
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "trials": 20,
+  "max_general_direct_vs_expanded": 3.552713678800501e-15,
+  "max_pure_rotation_direct_vs_corrected": 4.440892098500626e-16,
+  "provisional_v28_failed_trials": 20,
+  "connection_variation_term_residual": 0.0,
+  "verdict": "The complete constrained variation includes the corrected -D_u R commutator sign plus boost, spatial-connection and independent-connection contributions. The v28 expression D_u eta+[Omega,eta] fails in every pure-rotation test (its derivative term has the wrong sign; commutator convention cannot repair both terms simultaneously)."
+ },
+ "limitations": [
+  "Pointwise first-jet verification, not a global PDE variation; no boundary terms from integration by parts are included here.",
+  "Uses +--- signature and the eta-orthonormal frame convention e_i.e_j=-delta_ij; v28 wrote e_i.e_j=delta_ij which is inconsistent with real spacelike vectors in +---.",
+  "Connection variation term is tested as a linear contraction; the independent connection/Cartan derivation is in cartan_holst_variation.py."
+ ]
+}

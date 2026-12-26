@@ -1,0 +1,500 @@
+{
+ "experiment": "V29_C16_TORSION_DOUBLE_COUNTING_AUDIT",
+ "generated_utc": "2026-12-26T17:54:26Z",
+ "conventions": {
+  "signature": "(+---)",
+  "Omega_K": "Omega^K_ij=e_{i mu}u^nu e_j^rho K^mu_{nu rho}",
+  "identity": "S^{ij} Omega^K_ij = Sigma^{mu nu} u^lambda K_{mu lambda nu}, Sigma^{mu nu}=e_i^mu e_j^nu S^{ij}",
+  "kinetic_torsion_part": "(1/2) S^{ij} Omega^K_ij = (1/2) Sigma^{mu nu}u^lambda K_{mu lambda nu}",
+  "U05a_reference": "L_Sigma = alpha_Sigma Sigma^{ij}U^0 K_{i0j} with alpha_Sigma=1/2; U05a operator A(beta)=-M_R+(1/(2 beta))M_E"
+ },
+ "covariant_identity": {
+  "rows": [
+   {
+    "boost_v": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "lhs": -2.1372747979716538,
+    "rhs": -2.1372747979716538,
+    "abs_residual": 0.0
+   },
+   {
+    "boost_v": [
+     0.31,
+     -0.22,
+     0.14
+    ],
+    "lhs": 8.511601289838637,
+    "rhs": 8.511601289838634,
+    "abs_residual": 3.552713678800501e-15
+   },
+   {
+    "boost_v": [
+     -0.4,
+     0.25,
+     0.1
+    ],
+    "lhs": -0.2824651791127895,
+    "rhs": -0.28246517911278984,
+    "abs_residual": 3.3306690738754696e-16
+   }
+  ],
+  "max_abs_residual": 3.552713678800501e-15
+ },
+ "beta_rows": [
+  {
+   "beta": 0.0001,
+   "theta": 9.999999900000002e-09,
+   "operator_condition_number": 1.0001500112496722,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.0001373049655628226,
+    "torsion_tensor_norm": 0.00019417854448011452,
+    "omega_K_matrix_norm": 1.1210903417905027e-08,
+    "commutator_OmegaK_S_norm": 2.680371530353175e-24,
+    "effective_spin_coefficient_kappa16_1": 1.256843567024382e-08,
+    "spin_term_theta_times_c0": 1.2568435670243822e-08
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 0.0002746099311256452,
+    "torsion_tensor_norm": 0.00038835708896022903,
+    "omega_K_matrix_norm": 2.2421806835810053e-08,
+    "commutator_OmegaK_S_norm": 5.36074306070635e-24,
+    "effective_spin_coefficient_kappa16_1": 5.027374268097528e-08,
+    "spin_term_theta_times_c0": 5.027374268097529e-08
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 0.01,
+   "theta": 9.999000099990002e-05,
+   "operator_condition_number": 1.0151121606131663,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.013730038934087134,
+    "torsion_tensor_norm": 0.019417207272496656,
+    "omega_K_matrix_norm": 0.00011209782551758885,
+    "commutator_OmegaK_S_norm": 9.583083854271089e-21,
+    "effective_spin_coefficient_kappa16_1": 0.00012567179078020374,
+    "spin_term_theta_times_c0": 0.00012567179078020374
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 0.027460077868174268,
+    "torsion_tensor_norm": 0.03883441454499331,
+    "omega_K_matrix_norm": 0.0002241956510351777,
+    "commutator_OmegaK_S_norm": 1.9166167708542177e-20,
+    "effective_spin_coefficient_kappa16_1": 0.000502687163120815,
+    "spin_term_theta_times_c0": 0.000502687163120815
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 0.25,
+   "theta": 0.058823529411764705,
+   "operator_condition_number": 1.435949734137652,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.3362624462620467,
+    "torsion_tensor_norm": 0.4755469120205405,
+    "omega_K_matrix_norm": 0.0659464913530239,
+    "commutator_OmegaK_S_norm": 4.9065389333867974e-18,
+    "effective_spin_coefficient_kappa16_1": 0.07393197527016576,
+    "spin_term_theta_times_c0": 0.07393197527016576
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 0.6725248925240934,
+    "torsion_tensor_norm": 0.951093824041081,
+    "omega_K_matrix_norm": 0.1318929827060478,
+    "commutator_OmegaK_S_norm": 9.813077866773595e-18,
+    "effective_spin_coefficient_kappa16_1": 0.29572790108066305,
+    "spin_term_theta_times_c0": 0.29572790108066305
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 0.5,
+   "theta": 0.2,
+   "operator_condition_number": 1.9325485849042454,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.6341844727440917,
+    "torsion_tensor_norm": 0.8968722824011249,
+    "omega_K_matrix_norm": 0.22421807060028126,
+    "commutator_OmegaK_S_norm": 4.3885418357208765e-17,
+    "effective_spin_coefficient_kappa16_1": 0.2513687159185635,
+    "spin_term_theta_times_c0": 0.2513687159185635
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 1.2683689454881835,
+    "torsion_tensor_norm": 1.7937445648022499,
+    "omega_K_matrix_norm": 0.4484361412005625,
+    "commutator_OmegaK_S_norm": 8.777083671441753e-17,
+    "effective_spin_coefficient_kappa16_1": 1.005474863674254,
+    "spin_term_theta_times_c0": 1.005474863674254
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.7630857945186604,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.0486840001371793,
+    "torsion_tensor_norm": 1.4830631356376678,
+    "omega_K_matrix_norm": 0.5605451765007031,
+    "commutator_OmegaK_S_norm": 0.0,
+    "effective_spin_coefficient_kappa16_1": 0.6284217897964088,
+    "spin_term_theta_times_c0": 0.6284217897964088
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 2.0973680002743587,
+    "torsion_tensor_norm": 2.9661262712753356,
+    "omega_K_matrix_norm": 1.1210903530014062,
+    "commutator_OmegaK_S_norm": 0.0,
+    "effective_spin_coefficient_kappa16_1": 2.5136871591856353,
+    "spin_term_theta_times_c0": 2.5136871591856353
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403524,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.3821730141270603,
+    "torsion_tensor_norm": 1.954687822124588,
+    "omega_K_matrix_norm": 0.896872282401125,
+    "commutator_OmegaK_S_norm": 1.7554167342883506e-16,
+    "effective_spin_coefficient_kappa16_1": 1.005474863674254,
+    "spin_term_theta_times_c0": 1.005474863674254
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 2.7643460282541206,
+    "torsion_tensor_norm": 3.909375644249176,
+    "omega_K_matrix_norm": 1.79374456480225,
+    "commutator_OmegaK_S_norm": 3.510833468576701e-16,
+    "effective_spin_coefficient_kappa16_1": 4.021899454697016,
+    "spin_term_theta_times_c0": 4.021899454697016
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 10.0,
+   "theta": 0.9900990099009901,
+   "operator_condition_number": 3.9762281491066025,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.575639163492563,
+    "torsion_tensor_norm": 2.2282902744173807,
+    "omega_K_matrix_norm": 1.109990448516244,
+    "commutator_OmegaK_S_norm": 1.5700924586837752e-16,
+    "effective_spin_coefficient_kappa16_1": 1.244399583755265,
+    "spin_term_theta_times_c0": 1.244399583755265
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 3.151278326985126,
+    "torsion_tensor_norm": 4.456580548834761,
+    "omega_K_matrix_norm": 2.219980897032488,
+    "commutator_OmegaK_S_norm": 3.1401849173675503e-16,
+    "effective_spin_coefficient_kappa16_1": 4.97759833502106,
+    "spin_term_theta_times_c0": 4.97759833502106
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": 1000000.0,
+   "theta": 0.999999999999,
+   "operator_condition_number": 3.999999999997601,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.5854611818592386,
+    "torsion_tensor_norm": 2.2421807060014114,
+    "omega_K_matrix_norm": 1.1210903530002851,
+    "commutator_OmegaK_S_norm": 1.5700924586837752e-16,
+    "effective_spin_coefficient_kappa16_1": 1.256843579591561,
+    "spin_term_theta_times_c0": 1.256843579591561
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 3.170922363718477,
+    "torsion_tensor_norm": 4.484361412002823,
+    "omega_K_matrix_norm": 2.2421807060005703,
+    "commutator_OmegaK_S_norm": 3.1401849173675503e-16,
+    "effective_spin_coefficient_kappa16_1": 5.027374318366244,
+    "spin_term_theta_times_c0": 5.027374318366244
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -0.25,
+   "theta": 0.058823529411764705,
+   "operator_condition_number": 1.435949734137652,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.3362624462620467,
+    "torsion_tensor_norm": 0.4755469120205405,
+    "omega_K_matrix_norm": 0.0659464913530239,
+    "commutator_OmegaK_S_norm": 4.9065389333867974e-18,
+    "effective_spin_coefficient_kappa16_1": 0.07393197527016576,
+    "spin_term_theta_times_c0": 0.07393197527016576
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 0.6725248925240934,
+    "torsion_tensor_norm": 0.951093824041081,
+    "omega_K_matrix_norm": 0.1318929827060478,
+    "commutator_OmegaK_S_norm": 9.813077866773595e-18,
+    "effective_spin_coefficient_kappa16_1": 0.29572790108066305,
+    "spin_term_theta_times_c0": 0.29572790108066305
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -0.5,
+   "theta": 0.2,
+   "operator_condition_number": 1.9325485849042463,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 0.6341844727440917,
+    "torsion_tensor_norm": 0.8968722824011249,
+    "omega_K_matrix_norm": 0.22421807060028126,
+    "commutator_OmegaK_S_norm": 4.3885418357208765e-17,
+    "effective_spin_coefficient_kappa16_1": 0.2513687159185635,
+    "spin_term_theta_times_c0": 0.2513687159185635
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 1.2683689454881835,
+    "torsion_tensor_norm": 1.7937445648022499,
+    "omega_K_matrix_norm": 0.4484361412005625,
+    "commutator_OmegaK_S_norm": 8.777083671441753e-17,
+    "effective_spin_coefficient_kappa16_1": 1.005474863674254,
+    "spin_term_theta_times_c0": 1.005474863674254
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -1.0,
+   "theta": 0.5,
+   "operator_condition_number": 2.76308579451866,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.0486840001371793,
+    "torsion_tensor_norm": 1.4830631356376678,
+    "omega_K_matrix_norm": 0.5605451765007031,
+    "commutator_OmegaK_S_norm": 0.0,
+    "effective_spin_coefficient_kappa16_1": 0.6284217897964088,
+    "spin_term_theta_times_c0": 0.6284217897964088
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 2.0973680002743587,
+    "torsion_tensor_norm": 2.9661262712753356,
+    "omega_K_matrix_norm": 1.1210903530014062,
+    "commutator_OmegaK_S_norm": 0.0,
+    "effective_spin_coefficient_kappa16_1": 2.5136871591856353,
+    "spin_term_theta_times_c0": 2.5136871591856353
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -2.0,
+   "theta": 0.8,
+   "operator_condition_number": 3.5155494421403533,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.3821730141270603,
+    "torsion_tensor_norm": 1.954687822124588,
+    "omega_K_matrix_norm": 0.896872282401125,
+    "commutator_OmegaK_S_norm": 1.7554167342883506e-16,
+    "effective_spin_coefficient_kappa16_1": 1.005474863674254,
+    "spin_term_theta_times_c0": 1.005474863674254
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 2.7643460282541206,
+    "torsion_tensor_norm": 3.909375644249176,
+    "omega_K_matrix_norm": 1.79374456480225,
+    "commutator_OmegaK_S_norm": 3.510833468576701e-16,
+    "effective_spin_coefficient_kappa16_1": 4.021899454697016,
+    "spin_term_theta_times_c0": 4.021899454697016
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -10.0,
+   "theta": 0.9900990099009901,
+   "operator_condition_number": 3.9762281491066043,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.575639163492563,
+    "torsion_tensor_norm": 2.2282902744173807,
+    "omega_K_matrix_norm": 1.109990448516244,
+    "commutator_OmegaK_S_norm": 1.5700924586837752e-16,
+    "effective_spin_coefficient_kappa16_1": 1.244399583755265,
+    "spin_term_theta_times_c0": 1.244399583755265
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 3.151278326985126,
+    "torsion_tensor_norm": 4.456580548834761,
+    "omega_K_matrix_norm": 2.219980897032488,
+    "commutator_OmegaK_S_norm": 3.1401849173675503e-16,
+    "effective_spin_coefficient_kappa16_1": 4.97759833502106,
+    "spin_term_theta_times_c0": 4.97759833502106
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  },
+  {
+   "beta": -1000000.0,
+   "theta": 0.999999999999,
+   "operator_condition_number": 3.999999999997603,
+   "kinetic_only_alpha0": {
+    "alpha": 0.0,
+    "torsion_source_coefficient": 0.5,
+    "torsion_norm": 1.5854611818592386,
+    "torsion_tensor_norm": 2.2421807060014114,
+    "omega_K_matrix_norm": 1.1210903530002851,
+    "commutator_OmegaK_S_norm": 1.5700924586837752e-16,
+    "effective_spin_coefficient_kappa16_1": 1.256843579591561,
+    "spin_term_theta_times_c0": 1.256843579591561
+   },
+   "v28_implied_alpha_half": {
+    "alpha": 0.5,
+    "torsion_source_coefficient": 1.0,
+    "torsion_norm": 3.170922363718477,
+    "torsion_tensor_norm": 4.484361412002823,
+    "omega_K_matrix_norm": 2.2421807060005703,
+    "commutator_OmegaK_S_norm": 3.1401849173675503e-16,
+    "effective_spin_coefficient_kappa16_1": 5.027374318366244,
+    "spin_term_theta_times_c0": 5.027374318366244
+   },
+   "torsion_solution_ratio_v28_over_alpha0": 2.0,
+   "effective_spin_ratio_v28_over_alpha0": 4.0
+  }
+ ],
+ "exact_coefficient_comparison": {
+  "kinetic_source_coefficient": 0.5,
+  "U05a_source_coefficient_alpha_Sigma_half": 0.5,
+  "v28_both_source_coefficient": 1.0,
+  "kinetic_equals_U05a": true,
+  "v28_source_is_double_U05a": true,
+  "effective_quartic_ratio_v28_over_U05a": 4.0,
+  "effective_quartic_ratio_v28_over_U05a_numeric_beta1": 4.0,
+  "non_double_counted_choice": "alpha = 0: omit independent L_Sigma, or replace 1/2 S Omega^K by (1/2) S Omega^K with alpha absorbed so total coefficient remains 1/2"
+ },
+ "beta_zero_limit_fit": {
+  "torsion_norm_power_law_exponent": 0.9999927626031098,
+  "effective_spin_coefficient_power_law_exponent": 1.9999782885330408,
+  "interpretation": "T and K scale as O(beta) for fixed source as beta->0; the effective spin term scales as O(beta^2), because b^T M_E^{-1} b = 0 for this physical source channel. Weak-Holst (beta->infinity) is the minimal-EC limit; strong-Holst beta->0 makes the Holst coefficient 1/(2 beta) divergent but A(beta) remains invertible for every beta!=0 and T->0."
+ },
+ "beta_reflection": [
+  {
+   "beta": 0.25,
+   "effective_spin_plus": 0.07393197527016576,
+   "effective_spin_minus": 0.07393197527016576,
+   "effective_spin_abs_difference": 0.0,
+   "torsion_norm_plus": 0.3362624462620467,
+   "torsion_norm_minus": 0.3362624462620467,
+   "torsion_norm_abs_difference": 0.0
+  },
+  {
+   "beta": 0.5,
+   "effective_spin_plus": 0.2513687159185635,
+   "effective_spin_minus": 0.2513687159185635,
+   "effective_spin_abs_difference": 0.0,
+   "torsion_norm_plus": 0.6341844727440917,
+   "torsion_norm_minus": 0.6341844727440917,
+   "torsion_norm_abs_difference": 0.0
+  },
+  {
+   "beta": 1.0,
+   "effective_spin_plus": 0.6284217897964088,
+   "effective_spin_minus": 0.6284217897964088,
+   "effective_spin_abs_difference": 0.0,
+   "torsion_norm_plus": 1.0486840001371793,
+   "torsion_norm_minus": 1.0486840001371793,
+   "torsion_norm_abs_difference": 0.0
+  },
+  {
+   "beta": 2.0,
+   "effective_spin_plus": 1.005474863674254,
+   "effective_spin_minus": 1.005474863674254,
+   "effective_spin_abs_difference": 0.0,
+   "torsion_norm_plus": 1.3821730141270603,
+   "torsion_norm_minus": 1.3821730141270603,
+   "torsion_norm_abs_difference": 0.0
+  },
+  {
+   "beta": 10.0,
+   "effective_spin_plus": 1.244399583755265,
+   "effective_spin_minus": 1.244399583755265,
+   "effective_spin_abs_difference": 0.0,
+   "torsion_norm_plus": 1.575639163492563,
+   "torsion_norm_minus": 1.575639163492563,
+   "torsion_norm_abs_difference": 0.0
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "finding": "The kinetic contortion term is algebraically identical to the U-05a Weyssenhoff source channel with coefficient 1/2. Adding the v28 independent L_Sigma with alpha=1/2 doubles the torsion source (T_new=2 T_U05a for the same S) and quadruples the torsion-eliminated spin quadratic coefficient. Non-double-counted coexistence requires alpha=0 (or a compensating cancellation/renormalization of S and L_Sigma). With alpha=0 the torsion equation is algebraically identical to U-05a for the same S; the statement that it remains identical after simply adding the kinetic term with the old L_Sigma is rejected.",
+  "covariant_identity_max_residual": 3.552713678800501e-15,
+  "quartic_spin_ratio_with_alpha_half": 4.0,
+  "limits": "beta->infinity: theta->1 minimal-EC; beta->0: A(beta) invertible with T=O(beta), effective spin=O(beta^2) for this channel, while 1/(2 beta) and the Holst boundary coefficient diverge; beta->-beta: effective source coefficients are even in beta for this physical channel (torsion norm is even here)."
+ },
+ "limitations": [
+  "Uses the U-05a constant-torsion quadratic operator and physical Weyssenhoff source channel; algebraic torsion elimination on a fixed metric background.",
+  "Alpha=0 choice eliminates double counting but leaves H_spin(S,n) and fluid completion unspecified.",
+  "The beta-even outcome is checked for this source channel; generic torsion sources with nonvanishing b^T M_E^{-1} b can be odd in beta."
+ ]
+}
