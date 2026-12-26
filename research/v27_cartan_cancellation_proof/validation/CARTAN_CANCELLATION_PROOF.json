@@ -1,0 +1,51 @@
+{
+ "experiment": "WORKSTREAM_B_CARTAN_CANCELLATION_SYMBOLIC_PROOF",
+ "generated_utc": "2026-12-26T04:06:06Z",
+ "assumptions": [
+  "signature (+---)",
+  "ideal Weyssenhoff rest-frame spin U=(1,0,0,0), S^{0i}=0, general spatial S^{ij}",
+  "algebraic U-05a Cartan operator A(beta) invertible for beta != 0",
+  "source coupling channel K_{i0j}"
+ ],
+ "symbolic_solve": {
+  "spin_symbols": [
+   "S12",
+   "S13",
+   "S23"
+  ],
+  "beta_symbol": "beta",
+  "A_shape": [
+   24,
+   24
+  ]
+ },
+ "trace_K_u": "0",
+ "Delta_components": {
+  "00": "0",
+  "01": "0",
+  "02": "0",
+  "03": "0",
+  "10": "0",
+  "11": "0",
+  "12": "0",
+  "13": "0",
+  "20": "0",
+  "21": "0",
+  "22": "0",
+  "23": "0",
+  "30": "0",
+  "31": "0",
+  "32": "0",
+  "33": "0"
+ },
+ "nonzero_component_count": 0,
+ "summary": {
+  "status": "PASS",
+  "result": "Exact symbolic proof: for general spatial Frenkel spin (S12,S13,S23) and arbitrary beta (rational function identity), trace(K.u)=0 and Delta_{mu nu}=0 identically for all 16 components. The contortion correction to the RC-extended BHL transport vanishes in the fluid rest frame for ideal Weyssenhoff torsion generated through U-05a A(beta)."
+ },
+ "limitations": [
+  "Proof in fluid rest frame; Lorentz covariance of tensor identity follows only if the U-05a source coupling is promoted covariantly; boosted numerical tests exist in U-06a but full covariant source mapping/boost proof remains open.",
+  "Assumes beta != 0 and invertible A(beta); exceptional beta=0 requires separate limit.",
+  "Does not address non-ideal spin transport, derivative stress or full nonlinear constraints."
+ ]
+}
