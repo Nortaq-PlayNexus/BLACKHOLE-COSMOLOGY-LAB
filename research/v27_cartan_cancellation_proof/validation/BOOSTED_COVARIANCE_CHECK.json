@@ -1,0 +1,270 @@
+{
+ "experiment": "WORKSTREAM_B_BOOSTED_COVARIANCE",
+ "generated_utc": "2026-12-26T04:10:10Z",
+ "covariant_coupling": "alpha Sigma^{mu nu} u^{lambda} K_{mu lambda nu}",
+ "rows": [
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 0.0001,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 0.5,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 2.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": -1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 10.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beta": 10000.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 0.0,
+   "max_abs_delta": 0.0,
+   "vanishes_1e-9": true
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 0.0001,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 7.587061327059893e-05,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 0.5,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.3049746651564951,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.4227573879352059,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 2.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.674560969620178,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": -1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.41813026024482775,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 10.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.8330201593555159,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    0.31,
+    -0.22,
+    0.14
+   ],
+   "beta": 10000.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.6883057536160649e-16,
+   "max_abs_delta": 0.840888102483921,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 0.0001,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 9.665596040978546e-05,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 0.5,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 0.6344876246109349,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 1.1030012329860568,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 2.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 1.378227709944666,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": -1.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 0.6959583912520708,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 10.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 1.3345705832279413,
+   "vanishes_1e-9": false
+  },
+  {
+   "boost_v": [
+    -0.4,
+    0.25,
+    0.1
+   ],
+   "beta": 10000.0,
+   "u_sq": 1.0,
+   "frenkel_norm": 1.1527756336890508e-16,
+   "max_abs_delta": 1.3056725630603399,
+   "vanishes_1e-9": false
+  }
+ ],
+ "summary": {
+  "status": "FAIL",
+  "result": "NEGATIVE RESULT: using the naive covariant source coupling Sigma^{mu nu} u^lambda K_{mu lambda nu}, Delta_{mu nu}=0 holds in the rest frame but FAILS in boosted frames for beta=0.5..1e4 and beta=-1 (max|Delta| up to 1.38); beta=1e-4 residual ~1e-4. Thus the rest-frame symbolic theorem does not automatically extend to Lorentz-boosted configurations with the naive covariant promotion; the correct covariant Weyssenhoff source coupling/field definition must be derived separately.",
+  "beta_zero_limit": "beta->0 residual scales down towards zero in this sample but exact beta=0 is degenerate; boosted covariance failure persists at finite beta."
+ },
+ "limitations": [
+  "Numerical counterexample to naive covariant promotion, not symbolic proof for arbitrary boosts.",
+  "The covariant source coupling used is a plausible but unverified promotion of U-05a rest-frame channel; failure may indicate wrong coupling rather than physical frame dependence.",
+  "Full action-level boost covariance of fluid variables not derived.",
+  "beta=0 exact degenerate limit not resolved."
+ ]
+}

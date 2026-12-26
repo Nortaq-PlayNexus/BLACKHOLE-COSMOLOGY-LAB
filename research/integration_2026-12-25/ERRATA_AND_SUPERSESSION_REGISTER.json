@@ -79,6 +79,12 @@
    "target": "v26 initial counterexample",
    "issue": "sign error in interacting barpsi Euler-Lagrange source term produced spurious nonzero R",
    "correction": "retracted; correction trail preserved in v26 CORRECTION.md and Git history; corrected result passes R=0 on-shell"
+  },
+  {
+   "id": "ERR-14",
+   "target": "U-06a covariant promotion",
+   "issue": "naive covariant source coupling Sigma^{mu nu}u^lambda K_{mu lambda nu} gives nonzero Delta in boosted frames (max ~1.38) despite rest-frame symbolic cancellation",
+   "correction": "rest-frame symbolic proof remains valid; boosted covariance with naive coupling FAILED; correct covariant source coupling/field content OPEN"
   }
  ]
 }
