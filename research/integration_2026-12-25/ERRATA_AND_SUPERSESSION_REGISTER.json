@@ -83,8 +83,8 @@
   {
    "id": "ERR-14",
    "target": "U-06a covariant promotion",
-   "issue": "naive covariant source coupling Sigma^{mu nu}u^lambda K_{mu lambda nu} gives nonzero Delta in boosted frames (max ~1.38) despite rest-frame symbolic cancellation",
-   "correction": "rest-frame symbolic proof remains valid; boosted covariance with naive coupling FAILED; correct covariant source coupling/field content OPEN"
+   "issue": "earlier boosted-covariance failure was caused by NumPy broadcasting bug in source contraction (multiplied spin by U_nu instead of U_lambda)",
+   "correction": "corrected einsum contraction Sigma^{mu nu} u^lambda K_{mu lambda nu} gives Delta=0 in rest and boosted frames for beta=1e-4..1e4; v27 coupling_variants_check confirms all proper U^lambda contractions covariant; rest-frame symbolic proof + boosted numerical covariance PASS; full symbolic boost proof/beta=0 limit open"
   }
  ]
 }

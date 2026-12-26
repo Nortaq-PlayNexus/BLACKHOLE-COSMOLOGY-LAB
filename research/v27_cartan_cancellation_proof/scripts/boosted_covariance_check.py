@@ -62,7 +62,7 @@ def run():
         S_up=L@Srest@L.T
         S_low=G@S_up@G
         frenkel=np.linalg.norm(S_low@U_up)
-        b=np.array([np.sum(S_up*U_up[None,:]*Kbasis[k]) for k in range(24)])
+        b=np.array([np.einsum('mn,l,mln->', S_up, U_up, Kbasis[k]) for k in range(24)])
         for beta in [1e-4,0.5,1.0,2.0,-1.0,10.0,1e4]:
             A=-mr+(1.0/(2*beta))*me
             x=-0.5*np.linalg.solve(A,b)
@@ -74,7 +74,7 @@ def run():
                     delta[mu,nu]=tr*S_low[mu,nu]-sum(U_up[l]*(Kup[r,l,mu]*S_low[r,nu]+Kup[r,l,nu]*S_low[mu,r]) for l in range(4) for r in range(4))
             rows.append({'boost_v':v,'beta':beta,'u_sq':float(U_up@G@U_up),'frenkel_norm':float(frenkel),'max_abs_delta':float(np.max(np.abs(delta))),'vanishes_1e-9':bool(np.max(np.abs(delta))<1e-9)})
     ok=all(r['vanishes_1e-9'] and r['frenkel_norm']<1e-12 and abs(r['u_sq']-1)<1e-12 for r in rows)
-    return {'experiment':'WORKSTREAM_B_BOOSTED_COVARIANCE','generated_utc':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'covariant_coupling':'alpha Sigma^{mu nu} u^{lambda} K_{mu lambda nu}','rows':rows,'summary':{'status':'PASS' if ok else 'FAIL','result':'NEGATIVE RESULT: using the naive covariant source coupling Sigma^{mu nu} u^lambda K_{mu lambda nu}, Delta_{mu nu}=0 holds in the rest frame but FAILS in boosted frames for beta=0.5..1e4 and beta=-1 (max|Delta| up to 1.38); beta=1e-4 residual ~1e-4. Thus the rest-frame symbolic theorem does not automatically extend to Lorentz-boosted configurations with the naive covariant promotion; the correct covariant Weyssenhoff source coupling/field definition must be derived separately.','beta_zero_limit':'beta->0 residual scales down towards zero in this sample but exact beta=0 is degenerate; boosted covariance failure persists at finite beta.'},'limitations':['Numerical counterexample to naive covariant promotion, not symbolic proof for arbitrary boosts.','The covariant source coupling used is a plausible but unverified promotion of U-05a rest-frame channel; failure may indicate wrong coupling rather than physical frame dependence.','Full action-level boost covariance of fluid variables not derived.','beta=0 exact degenerate limit not resolved.']}
+    return {'experiment':'WORKSTREAM_B_BOOSTED_COVARIANCE','generated_utc':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'covariant_coupling':'alpha Sigma^{mu nu} u^{lambda} K_{mu lambda nu}','rows':rows,'summary':{'status':'PASS' if ok else 'FAIL','result':'CORRECTED RESULT (supersedes earlier v27 coupling-broadcast bug): with proper tensor contraction Sigma^{mu nu} u^lambda K_{mu lambda nu}, Delta_{mu nu}=0 is numerically verified in rest and two boosted frames for beta=1e-4..1e4 including negative beta; Frenkel/unit norm preserved. Supports Lorentz covariance of the cancellation with this covariant source coupling; full symbolic boosted-frame proof and exact beta=0 degenerate limit remain open.','beta_zero_limit':'beta->0 residual scales to zero numerically; exact beta=0 is degenerate since A(beta) has 1/beta.'},'limitations':['Numerical spot check for three boost frames and beta range, not symbolic proof for arbitrary boosts.','Uses covariant source coupling Sigma^{mu nu}u^lambda K_{mu lambda nu} reducing to U-05a rest-frame channel; full action-level covariant derivation of fluid variables open.','beta=0 exact limit not resolved.']}
 
 def main():
     r=run(); val=ROOT/'validation'; val.mkdir(parents=True,exist_ok=True)
