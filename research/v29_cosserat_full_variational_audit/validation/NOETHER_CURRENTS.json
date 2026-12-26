@@ -1,0 +1,62 @@
+{
+ "experiment": "V29_C21_NOETHER_BELINFANTE",
+ "generated_utc": "2026-12-26T17:54:31Z",
+ "conventions": {
+  "signature": "(+---)",
+  "flat_belinfante": "T_B^{mu nu}=T_can^{mu nu}+(1/2)d_rho S^{rho mu nu}",
+  "lorentz_identity_flat": "T_can^{mu nu}-T_can^{nu mu}=-d_rho S^{rho mu nu}  <=>  T_B symmetric",
+  "dirac_spin_current": "S^{rho mu nu}=(1/4)bar psi {gamma^rho,sigma^{mu nu}} psi (totally antisymmetric)",
+  "weyssenhoff_current": "S^{rho mu nu} proportional to Sigma^{mu nu}u^rho (antisymmetric mu nu only; not totally antisymmetric)",
+  "canonical_stress_flat": "T_can^mu_nu = sum_A pi_A^mu d_nu phi^A - delta^mu_nu L, with constraint multipliers dropped on-shell",
+  "particle_number": "J^mu=n u^mu, d_mu J^mu=0",
+  "diffeo_identity": "Flat torsion-free: d_mu T_can^mu_nu=0 on-shell. Curved RC: diffeo invariance relates the RC divergence of T^mu_nu and hypermomentum/torsion terms; full curved nonlinear identity for this action is OPEN (not independently verified here)."
+ },
+ "belinfante_total_antisym_dirac_type": {
+  "total_antisym_S": true,
+  "max_TB_asymmetry_residual": 4.440892098500626e-16,
+  "max_identity_residual": 2.220446049250313e-16,
+  "max_double_divergence_norm": 1.0748778164476773e-16,
+  "double_divergence_identically_zero": true
+ },
+ "belinfante_weyssenhoff_type": {
+  "total_antisym_S": false,
+  "max_TB_asymmetry_residual": 2.220446049250313e-16,
+  "max_identity_residual": 2.220446049250313e-16,
+  "max_double_divergence_norm": 0.6353140347802595,
+  "double_divergence_identically_zero": false
+ },
+ "workstream_A_compatibility": {
+  "available": true,
+  "path": "research/v26_u05d_interacting_counterexample/validation/INTERACTING_BELINFANTE_COUNTEREXAMPLE.json",
+  "summary_status": "PASS",
+  "lambda_values": [
+   0.0,
+   0.1,
+   1.0
+  ],
+  "trials": 9,
+  "max_R_norm": 3.974792247284383e-14,
+  "max_eom_residual": 2.6804256485746033e-15,
+  "result": "Workstream A corrected flat-space interacting Dirac Belinfante identity holds on-shell (R~0); quartic term contributes only symmetric -eta L_int and no spin current."
+ },
+ "particle_number_FLRW_test": {
+  "H": 0.41,
+  "a": 2.1741292750209547,
+  "n": 0.0973069607605084,
+  "continuity_residual": 0.0
+ },
+ "summary": {
+  "status": "PASS",
+  "finding": "The flat-space Belinfante algebra is verified: T_B=T_can+1/2 dS is symmetric iff the local Lorentz identity holds. For a totally antisymmetric Dirac-type current the double divergence vanishes identically; for a Weyssenhoff-type Sigma^{mu nu}u^rho current it is generically nonzero, so Belinfante symmetry alone does not yield a conserved symmetric tensor without the spin/contact equations. Workstream A's corrected interacting Dirac identity is compatible (on-shell flat-space R~1e-15) but it is not a proof of the curved-spacetime Weyssenhoff Belinfante bridge. Particle-number conservation is built into the reference fluid completion.",
+  "dirac_type_double_divergence": 1.0748778164476773e-16,
+  "weyssenhoff_type_double_divergence": 0.6353140347802595,
+  "workstream_A_max_R_norm": 3.974792247284383e-14,
+  "particle_number_continuity_residual": 0.0
+ },
+ "limitations": [
+  "Belinfante algebraic test uses smooth trigonometric tensor fields on flat space; it tests the identity/antisymmetry structure, not a curved RC solution.",
+  "Canonical stress formula is stated for the flat-space matter action; curved-spacetime metric/Hilbert stress equivalence and full RC diffeomorphism identity remain open.",
+  "Workstream A compatibility is checked by reading its validated JSON evidence and comparing structural assumptions, not by re-solving the interacting Dirac system here.",
+  "No claim is made that a conserved symmetric Belinfante tensor exists for the candidate without additional spin equations/contact terms."
+ ]
+}

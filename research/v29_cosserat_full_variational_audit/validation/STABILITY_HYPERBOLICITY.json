@@ -1,0 +1,749 @@
+{
+ "experiment": "V29_C23_STABILITY_HYPERBOLICITY",
+ "generated_utc": "2026-12-26T17:54:31Z",
+ "conventions": {
+  "signature": "(+---)",
+  "reduced_spin_sector": "dx/dt + theta x = [Omega(x),S(x)], theta=3H in homogeneous FLRW; flat static theta=0",
+  "linearization": "Jacobian of RHS at a stationary homogeneous background (rhs(x_bg)=0); first-order in time, no second-order spin wave operator",
+  "energy": "Hamiltonian = H(S); ghost/unbounded if H has negative Hessian/unbounded directions"
+ },
+ "minkowski_spinless": [
+  {
+   "model": "quadratic_isotropic",
+   "Hessian_H_at_zero": [
+    [
+     3.2,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.2,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "Hessian_eigenvalues": [
+    3.2,
+    3.2,
+    3.2
+   ],
+   "Hamiltonian_positive_definite_at_zero": true,
+   "linearized_RHS_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "linearized_eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "dispersion": "omega(k)=0 for all spatial k in fixed-u reduction (first-order in time, no spatial derivatives in spin-triad sector): no wave propagation, no gradient instability, but also no hyperbolic wave modes."
+  },
+  {
+   "model": "nonlinear_isotropic",
+   "Hessian_H_at_zero": [
+    [
+     2.80000000048,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.80000000048,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.80000000048
+    ]
+   ],
+   "Hessian_eigenvalues": [
+    2.80000000048,
+    2.80000000048,
+    2.80000000048
+   ],
+   "Hamiltonian_positive_definite_at_zero": true,
+   "linearized_RHS_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "linearized_eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "dispersion": "omega(k)=0 for all spatial k in fixed-u reduction (first-order in time, no spatial derivatives in spin-triad sector): no wave propagation, no gradient instability, but also no hyperbolic wave modes."
+  },
+  {
+   "model": "anisotropic_positive",
+   "Hessian_H_at_zero": [
+    [
+     3.933333333333334,
+     -0.7333333333333336,
+     0.7333333333333336
+    ],
+    [
+     -0.7333333333333336,
+     3.933333333333334,
+     -0.7333333333333336
+    ],
+    [
+     0.7333333333333336,
+     -0.7333333333333336,
+     3.933333333333334
+    ]
+   ],
+   "Hessian_eigenvalues": [
+    3.1999999999999993,
+    3.2,
+    5.399999999999999
+   ],
+   "Hamiltonian_positive_definite_at_zero": true,
+   "linearized_RHS_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "linearized_eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "dispersion": "omega(k)=0 for all spatial k in fixed-u reduction (first-order in time, no spatial derivatives in spin-triad sector): no wave propagation, no gradient instability, but also no hyperbolic wave modes."
+  },
+  {
+   "model": "anisotropic_indefinite",
+   "Hessian_H_at_zero": [
+    [
+     1.5333333333333332,
+     1.666666666666667,
+     -1.666666666666667
+    ],
+    [
+     1.666666666666667,
+     1.5333333333333332,
+     1.666666666666667
+    ],
+    [
+     -1.666666666666667,
+     1.666666666666667,
+     1.5333333333333332
+    ]
+   ],
+   "Hessian_eigenvalues": [
+    -1.800000000000001,
+    3.2,
+    3.2
+   ],
+   "Hamiltonian_positive_definite_at_zero": false,
+   "linearized_RHS_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "linearized_eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "dispersion": "omega(k)=0 for all spatial k in fixed-u reduction (first-order in time, no spatial derivatives in spin-triad sector): no wave propagation, no gradient instability, but also no hyperbolic wave modes."
+  },
+  {
+   "model": "biaxial",
+   "Hessian_H_at_zero": [
+    [
+     5.4,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.2,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0000000000000002
+    ]
+   ],
+   "Hessian_eigenvalues": [
+    1.0000000000000002,
+    3.2,
+    5.4
+   ],
+   "Hamiltonian_positive_definite_at_zero": true,
+   "linearized_RHS_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "linearized_eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "dispersion": "omega(k)=0 for all spatial k in fixed-u reduction (first-order in time, no spatial derivatives in spin-triad sector): no wave propagation, no gradient instability, but also no hyperbolic wave modes."
+  }
+ ],
+ "homogeneous_finite_spin": [
+  {
+   "model": "quadratic_isotropic",
+   "background_x": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "background_rhs_norm": 1.1102230246251565e-16,
+   "linearized_jacobian": [
+    [
+     0.0,
+     1.1102230246251565e-10,
+     0.0
+    ],
+    [
+     2.7755575615628914e-11,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "eigenvalues": {
+    "eigenvalues_real": [
+     5.551115123125783e-11,
+     -5.551115123125783e-11,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 5.551115123125783e-11,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "flrw_H": 0.3,
+   "flrw_growth_rates_real_parts": [
+    -0.8999999999444888,
+    -0.9000000000555111,
+    -0.8999999999999999
+   ],
+   "flrw_max_growth_rate": -0.8999999999444888,
+   "flrw_growing_mode": false
+  },
+  {
+   "model": "nonlinear_isotropic",
+   "background_x": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "background_rhs_norm": 0.0,
+   "linearized_jacobian": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     -5.551115123125783e-11,
+     -5.551115123125783e-11,
+     0.0
+    ],
+    [
+     0.0,
+     5.551115123125783e-11,
+     0.0
+    ]
+   ],
+   "eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     -5.551115123125783e-11,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": false
+   },
+   "flrw_H": 0.3,
+   "flrw_growth_rates_real_parts": [
+    -0.8999999999999999,
+    -0.9000000000555111,
+    -0.8999999999999999
+   ],
+   "flrw_max_growth_rate": -0.8999999999999999,
+   "flrw_growing_mode": false
+  },
+  {
+   "model": "anisotropic_positive",
+   "background_x": [
+    0.4618802153517007,
+    -0.4618802153517007,
+    0.4618802153517007
+   ],
+   "background_rhs_norm": 0.0,
+   "linearized_jacobian": [
+    [
+     0.0,
+     1.0161364737415468,
+     1.0161364737415468
+    ],
+    [
+     -1.0161364737415468,
+     0.0,
+     1.0161364737415468
+    ],
+    [
+     -1.0161364737415468,
+     -1.0161364737415468,
+     0.0
+    ]
+   ],
+   "eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     1.759999999944238,
+     -1.759999999944238,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 1.759999999944238,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": true
+   },
+   "flrw_H": 0.3,
+   "flrw_growth_rates_real_parts": [
+    -0.8999999999999999,
+    -0.8999999999999999,
+    -0.8999999999999999
+   ],
+   "flrw_max_growth_rate": -0.8999999999999999,
+   "flrw_growing_mode": false
+  },
+  {
+   "model": "anisotropic_indefinite",
+   "background_x": [
+    0.4618802153517007,
+    -0.4618802153517007,
+    0.4618802153517007
+   ],
+   "background_rhs_norm": 0.0,
+   "linearized_jacobian": [
+    [
+     0.0,
+     -2.309401076733275,
+     -2.309401076733275
+    ],
+    [
+     2.309401076733275,
+     0.0,
+     -2.309401076733275
+    ],
+    [
+     2.309401076733275,
+     2.309401076733275,
+     0.0
+    ]
+   ],
+   "eigenvalues": {
+    "eigenvalues_real": [
+     0.0,
+     0.0,
+     -5.271098971615262e-82
+    ],
+    "eigenvalues_imag": [
+     3.9999999999563043,
+     -3.9999999999563043,
+     0.0
+    ],
+    "max_real_part": 0.0,
+    "max_abs_imag_part": 3.9999999999563043,
+    "asymptotically_stable_flat": true,
+    "unstable_real_mode": false,
+    "oscillatory": true
+   },
+   "flrw_H": 0.3,
+   "flrw_growth_rates_real_parts": [
+    -0.8999999999999999,
+    -0.8999999999999999,
+    -0.8999999999999999
+   ],
+   "flrw_max_growth_rate": -0.8999999999999999,
+   "flrw_growing_mode": false
+  },
+  {
+   "model": "biaxial",
+   "background_x": [
+    0.0,
+    -0.7,
+    0.0
+   ],
+   "background_rhs_norm": 0.0,
+   "linearized_jacobian": [
+    [
+     0.0,
+     0.0,
+     1.5400000000000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.5400000000000003,
+     0.0,
+     0.0
+    ]
+   ],
+   "eigenvalues": {
+    "eigenvalues_real": [
+     1.5400000000000003,
+     -1.5400000000000003,
+     0.0
+    ],
+    "eigenvalues_imag": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_real_part": 1.5400000000000003,
+    "max_abs_imag_part": 0.0,
+    "asymptotically_stable_flat": false,
+    "unstable_real_mode": true,
+    "oscillatory": false
+   },
+   "flrw_H": 0.3,
+   "flrw_growth_rates_real_parts": [
+    0.6400000000000003,
+    -2.4400000000000004,
+    -0.8999999999999999
+   ],
+   "flrw_max_growth_rate": 0.6400000000000003,
+   "flrw_growing_mode": true
+  }
+ ],
+ "anisotropic_parameter_scan": [
+  {
+   "d": -4.0,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": -4.800000000049209,
+   "Hamiltonian_positive_definite_locally": false,
+   "max_real_eigenvalue": -8.671381207553847e-17,
+   "max_abs_imag_eigenvalue": 6.400000000007005,
+   "unstable_real_mode": false
+  },
+  {
+   "d": -2.5,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": -1.7999999999629421,
+   "Hamiltonian_positive_definite_locally": false,
+   "max_real_eigenvalue": 0.0,
+   "max_abs_imag_eigenvalue": 3.9999999999563043,
+   "unstable_real_mode": false
+  },
+  {
+   "d": -1.6,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": 2.220446049250313e-11,
+   "Hamiltonian_positive_definite_locally": true,
+   "max_real_eigenvalue": 1.1102230246251565e-16,
+   "max_abs_imag_eigenvalue": 2.559999999984798,
+   "unstable_real_mode": false
+  },
+  {
+   "d": -1.0,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": 1.1999999999900979,
+   "Hamiltonian_positive_definite_locally": true,
+   "max_real_eigenvalue": 2.7755575615628914e-17,
+   "max_abs_imag_eigenvalue": 1.5999999999536776,
+   "unstable_real_mode": false
+  },
+  {
+   "d": 0.0,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": 3.2000000000032,
+   "Hamiltonian_positive_definite_locally": true,
+   "max_real_eigenvalue": -3.0463803145952504e-27,
+   "max_abs_imag_eigenvalue": 9.614813431917823e-11,
+   "unstable_real_mode": false
+  },
+  {
+   "d": 1.0,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": 3.200000000003199,
+   "Hamiltonian_positive_definite_locally": true,
+   "max_real_eigenvalue": 0.0,
+   "max_abs_imag_eigenvalue": 1.6000000001940486,
+   "unstable_real_mode": false
+  },
+  {
+   "d": 3.0,
+   "background_rhs_norm": 0.0,
+   "hessian_min_eigenvalue_at_x0": 3.200000000003198,
+   "Hamiltonian_positive_definite_locally": true,
+   "max_real_eigenvalue": 2.0934566115783675e-16,
+   "max_abs_imag_eigenvalue": 4.799999999812952,
+   "unstable_real_mode": false
+  }
+ ],
+ "biaxial_saddle_test": {
+  "model": "biaxial_opposite_signs",
+  "background_x": [
+   0.0,
+   -0.7,
+   0.0
+  ],
+  "background_rhs_norm": 0.0,
+  "terms": [
+   [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    1.1
+   ],
+   [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    -1.1
+   ]
+  ],
+  "eigenvalues": {
+   "eigenvalues_real": [
+    1.5400000000000003,
+    -1.5400000000000003,
+    0.0
+   ],
+   "eigenvalues_imag": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_real_part": 1.5400000000000003,
+   "max_abs_imag_part": 0.0,
+   "asymptotically_stable_flat": false,
+   "unstable_real_mode": true,
+   "oscillatory": false
+  },
+  "interpretation": "Intermediate-axis equilibrium is a saddle of H on the spin sphere; linearized real growth is a genuine parametric instability of the anisotropic constitutive model."
+ },
+ "flrw_background": {
+  "spin_perturbation_isotropic": "delta S^{ij} ~ a^{-3} (decaying; no oscillation)",
+  "residual_decay_identity": 0.0,
+  "anisotropic_growth": "eigenvalues shifted by -3H; a positive Jacobian real part exceeding 3H overcomes expansion.",
+  "metric_fluid_perturbations": "Barotropic sound speed c_s^2 depends on the unspecified L_fluid; full coupled spin-torsion-metric hyperbolicity is OPEN."
+ },
+ "fluid_eos_scan": [
+  {
+   "eos": "dust",
+   "c_s2": 0.0,
+   "hyperbolic": true,
+   "causal": true
+  },
+  {
+   "eos": "radiation",
+   "c_s2": 0.3333333333333333,
+   "hyperbolic": true,
+   "causal": true
+  },
+  {
+   "eos": "stiff",
+   "c_s2": 1.0,
+   "hyperbolic": true,
+   "causal": true
+  },
+  {
+   "eos": "negative_squared_speed",
+   "c_s2": -0.2,
+   "hyperbolic": false,
+   "causal": true
+  },
+  {
+   "eos": "superluminal",
+   "c_s2": 1.4,
+   "hyperbolic": true,
+   "causal": false
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "finding": "The reduced spin-triad sector is first order in time and has zero-frequency modes on Minkowski spinless backgrounds; it is not a second-order hyperbolic wave system in this fixed-u reduction. Isotropic finite-spin backgrounds have neutral zero-frequency linearized modes (no precession). Uniaxial anisotropic positive/indefinite quadratic models on the stationary spin-aligned background show purely imaginary precession modes; indefinite Hessians (d sufficiently negative) make the Hamiltonian unbounded below even though linear modes remain imaginary. A biaxial anisotropic model with opposite-sign anisotropies has a genuine saddle equilibrium and a real linear growing mode, demonstrating parameter-dependent instability. In FLRW, isotropic spin perturbations decay as a^-3, while a real growing spin mode can overcome expansion if its rate exceeds 3H. Kinetic signs depend on H: quadratic a<0 or nonlinear b<0 give unbounded Hamiltonians. Fluid sound speed hyperbolicity/causality depends on the unspecified equation of state; superluminal/negative c_s^2 cases fail causality/hyperbolicity.",
+  "spinless_all_max_real_le_zero": true,
+  "all_finite_spin_backgrounds_stationary": true,
+  "quadratic_finite_spin_neutral": true,
+  "nonlinear_isotropic_finite_spin_neutral": true,
+  "anisotropic_positive_oscillatory": true,
+  "anisotropic_indefinite_oscillatory_but_hamiltonian_unbounded": true,
+  "biaxial_opposite_signs_real_growth": true,
+  "biaxial_max_real_eigenvalue": 1.5400000000000003,
+  "hyperbolicity_unconditional": false,
+  "parameter_dependent_failures": [
+   "a<0 in H=aQ: Hamiltonian unbounded below (negative Hessian).",
+   "b<0 in H=bQ^2+cQ: unbounded below as Q->infinity.",
+   "uniaxial anisotropic d<-2a: Hamiltonian Hessian indefinite/unbounded below (linear modes remain oscillatory on the aligned equilibrium in this model).",
+   "biaxial anisotropy with opposite-sign coefficients: true saddle equilibrium with real exponentially growing linear mode.",
+   "fluid c_s^2<0: gradient/elliptic instability; c_s^2>1: acausal propagation.",
+   "no full coupled gravity/fluid principal-symbol analysis; unconditional hyperbolicity not established."
+  ]
+ },
+ "limitations": [
+  "Fixed flat background and fixed u for the spin-triad linearization; spatial metric/fluid/gravity perturbations are not solved.",
+  "Zero frequencies mean non-propagating first-order modes, not a proof of full nonlinear stability or well-posedness.",
+  "Anisotropic parameter scan is a representative sample, not an exhaustive nonlinear stability proof.",
+  "Fluid EOS sound speeds are representative; L_fluid and equation of state are not specified by v28."
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "experiment": "V29_C19_CONSTITUTIVE_MODELS",
+ "generated_utc": "2026-12-26T17:54:30Z",
+ "conventions": {
+  "signature": "(+---), internal spatial Euclidean delta_ij",
+  "spin_components": "x=(S12,S13,S23); Q=S_ij S^{ij}=2(x1^2+x2^2+x3^2)",
+  "reduced_gradient": "h_a=dH/dx_a; Omega_ij entries h_a in the spin-density equation (factor 2 relative to formal full-tensor derivative of Q)",
+  "constitutive_equation": "Omega_LC_ij + (1+2 alpha) Omega^K_ij = h_ij",
+  "transport_equation": "D_u S^{ij} + theta S^{ij} = [Omega,S]^{ij}"
+ },
+ "models": {
+  "quadratic_isotropic": "H=a(n) Q; Omega=4a S (parallel to S)",
+  "nonlinear_isotropic": "H=b(n) Q^2+c(n)Q; Omega=4(2bQ+c)S (parallel to S)",
+  "anisotropic": "H=a(n)Q+d(n)(m.s)^2 with fixed unit material direction m; s=(S23,-S13,S12); Omega=4a x+2d(m.s)b, generally not parallel to S"
+ },
+ "rows": [
+  {
+   "model": {
+    "name": "quadratic_isotropic",
+    "a": 0.8
+   },
+   "x0": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "H_initial": 1.2480000000000002,
+   "gradient_finite_difference_max_residual": 1.179036868137473e-09,
+   "Omega_matrix_norm": 3.9967987189749747,
+   "commutator_Omega_S_norm": 1.5700924586837752e-16,
+   "Omega_parallel_S": true,
+   "x_final_static_theta0": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "static_drift_norm": 0.0,
+   "Q_initial": 1.56,
+   "Q_final": 1.56,
+   "Q_relative_drift": 0.0,
+   "H_relative_drift": 0.0,
+   "rhs_norm_final": 1.1102230246251565e-16,
+   "trajectory_rhs_jacobian_probe_norm": 2.7755575615628914e-11,
+   "nontrivial_precession": false,
+   "classification": "parallel transport / trivial co-rotation (Omega parallel S)"
+  },
+  {
+   "model": {
+    "name": "nonlinear_isotropic",
+    "b": 0.3,
+    "c": 0.7
+   },
+   "x0": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "H_initial": 1.8220799999999997,
+   "gradient_finite_difference_max_residual": 2.8996280931892215e-09,
+   "Omega_matrix_norm": 8.173453380303823,
+   "commutator_Omega_S_norm": 0.0,
+   "Omega_parallel_S": true,
+   "x_final_static_theta0": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "static_drift_norm": 0.0,
+   "Q_initial": 1.56,
+   "Q_final": 1.56,
+   "Q_relative_drift": 0.0,
+   "H_relative_drift": 0.0,
+   "rhs_norm_final": 0.0,
+   "trajectory_rhs_jacobian_probe_norm": 5.551115123125783e-11,
+   "nontrivial_precession": false,
+   "classification": "parallel transport / trivial co-rotation (Omega parallel S)"
+  },
+  {
+   "model": {
+    "name": "anisotropic",
+    "a": 0.8,
+    "d": 1.1,
+    "m": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "x0": [
+    0.2,
+    -0.5,
+    0.7
+   ],
+   "H_initial": 1.966666666666667,
+   "gradient_finite_difference_max_residual": 1.719429043589571e-09,
+   "Omega_matrix_norm": 6.379383460283081,
+   "commutator_Omega_S_norm": 0.8950272497403521,
+   "Omega_parallel_S": false,
+   "x_final_static_theta0": [
+    0.6641658365786298,
+    -0.5525217721884648,
+    0.18331239123290513
+   ],
+   "static_drift_norm": 0.6965447189190473,
+   "Q_initial": 1.56,
+   "Q_final": 1.5599999999999972,
+   "Q_relative_drift": 1.8503717077085944e-15,
+   "H_relative_drift": 1.241944400428141e-15,
+   "rhs_norm_final": 0.6328798376381456,
+   "trajectory_rhs_jacobian_probe_norm": 1.7901435775787833,
+   "nontrivial_precession": true,
+   "classification": "non-trivial material-frame spin precession (Omega not parallel S)"
+  }
+ ],
+ "expansion_checks": [
+  {
+   "model": "quadratic_isotropic",
+   "commutator_on_any_x_norm": 0.0,
+   "consequence": "D_u S^{ij}+theta S^{ij}=0; in FLRW theta=3H this gives S^{ij} proportional to a^-3.",
+   "a_minus3_scaling_identity_residual": 0.0
+  },
+  {
+   "model": "nonlinear_isotropic",
+   "commutator_on_any_x_norm": 0.0,
+   "consequence": "D_u S^{ij}+theta S^{ij}=0; in FLRW theta=3H this gives S^{ij} proportional to a^-3.",
+   "a_minus3_scaling_identity_residual": 0.0
+  },
+  {
+   "model": "FLRW expansion test theta=3H",
+   "H": 0.5,
+   "a": 1.4918246976412703,
+   "residual_dxdt_plus_theta_x_for_a_minus3": 0.0,
+   "scaling_exponent": -3.0
+  }
+ ],
+ "summary": {
+  "status": "PASS",
+  "finding": "All three models are mathematically admissible constitutive energies. Both isotropic models yield Omega parallel to S and hence zero commutator: spin is only parallel transported / diluted by expansion (S^{ij} proportional to a^-3 in FLRW), with no intrinsic precession. Only the anisotropic model with a material direction m produces non-trivial spin precession relative to the material frame. The candidate does not derive which H (if any) is selected microscopically, and introducing m adds a preferred body-fixed direction not present in the minimal Weyssenhoff/Dirac spin density.",
+  "quadratic_commutator_norm": 1.5700924586837752e-16,
+  "nonlinear_commutator_norm": 0.0,
+  "anisotropic_commutator_norm": 0.8950272497403521
+ },
+ "limitations": [
+  "Flat static transport integration for the precession test; FLRW expansion checked analytically for isotropic models only.",
+  "Anisotropic material direction m is treated as a fixed body-fixed structure, not as a derived dynamical field; no microphysical interpretation is asserted.",
+  "Constitutive model classification is kinematic/algebraic and does not establish stability or full curved-spacetime hyperbolicity (see stability_hyperbolicity.py).",
+  "Factor conventions: h_a uses reduced antisymmetric components x=(S12,S13,S23); formal tensor partial derivative differs by a factor 2."
+ ]
+}
